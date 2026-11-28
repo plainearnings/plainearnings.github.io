@@ -1,0 +1,153 @@
+{
+  "company": "ServiceNow",
+  "flow": {
+    "costOfRevenueM": 631,
+    "costOfRevenueNote": "What it cost to run the cloud platform and deliver services \u2014 hosting, support and implementation.",
+    "grossProfitM": 2326,
+    "grossProfitNote": "Revenue left after the direct cost of running the platform \u2014 78.7% of revenue, about flat vs 78.8% a year ago.",
+    "netIncomeM": 384,
+    "netIncomeNote": "The bottom line: $384M kept as profit, 13.0% of revenue \u2014 GAAP profit is held down because $454M of stock-based pay sits inside the costs above.",
+    "operatingIncomeM": 374,
+    "operatingIncomeNote": "A $374M operating profit \u2014 a 12.6% margin, up from $270M a year ago. On a non-GAAP basis, excluding stock-based pay and other items, it was $872M.",
+    "opex": [
+      {
+        "amountM": 1027,
+        "name": "Sales & marketing",
+        "note": "Selling the platform to big enterprises \u2014 the largest running cost, up from $847M a year ago."
+      },
+      {
+        "amountM": 668,
+        "name": "Research & development",
+        "note": "Building the AI platform, including Now Assist and agentic AI; up from $562M a year ago."
+      },
+      {
+        "amountM": 257,
+        "name": "General & administrative",
+        "note": "Running the company day to day; up from $242M a year ago."
+      }
+    ],
+    "otherIncomeM": 89,
+    "otherIncomeNote": "$106M of interest income on the cash pile, less $17M of other expense, net.",
+    "revenueM": 2957,
+    "revenueNote": "Money from software subscriptions and professional services.",
+    "taxM": 79,
+    "taxNote": "A $79M tax provision on $463M of pre-tax income \u2014 a 17.1% effective rate."
+  },
+  "follow100": [
+    {
+      "amount": 96.92,
+      "label": "Subscription"
+    },
+    {
+      "amount": 3.08,
+      "label": "Professional services & other"
+    },
+    {
+      "amount": -21.34,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -34.73,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -22.59,
+      "label": "Research & development"
+    },
+    {
+      "amount": -8.69,
+      "label": "General & administrative"
+    },
+    {
+      "amount": 3.01,
+      "label": "Other income, net"
+    },
+    {
+      "amount": -2.67,
+      "label": "Income taxes"
+    },
+    {
+      "amount": 12.99,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows are rounded to the nearest cent; the rounded rows sum exactly to the $12.99 of profit per $100 shown. Stock-based compensation of $454M is spread across the cost and expense rows above \u2014 it is a real cost to shareholders through dilution, even though no cash leaves the bank.",
+  "footerNote": "Subscription revenue up 21% to $2.87B; net income $384M.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+21.3% YoY",
+      "value": "$2.96B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "diluted; non-GAAP EPS was $3.67",
+      "value": "$1.83"
+    },
+    {
+      "label": "Current remaining performance obligations",
+      "note": "+19% YoY; revenue contracted for the next 12 months",
+      "value": "$10.27B"
+    },
+    {
+      "label": "Subscription revenue",
+      "note": "+21% YoY; 97% of total revenue",
+      "value": "$2.87B"
+    }
+  ],
+  "oneTimers": [
+    "Stock-based compensation of $454M (up from $413M a year ago) is the largest non-GAAP add-back and the main reason GAAP operating income of $374M trails non-GAAP operating income of $872M. It is excluded from non-GAAP results, but it is a real cost \u2014 it dilutes existing shareholders.",
+    "Legal settlements of $17M, excluded from non-GAAP results.",
+    "Amortization of purchased intangibles of $23M and business combination and other related costs of $4M, both excluded from non-GAAP results.",
+    "A year ago, Q4 2023 net income included a $65M release of a valuation allowance on deferred tax assets; Q4 2024 had no such release, so the 30% net-income growth is on a clean comparison."
+  ],
+  "otherDetail": "Other income of $89M is $106M of interest income on ServiceNow's cash and investments, less $17M of other expense, net.",
+  "periodEnd": "2024-12-31",
+  "pngFooterNote": "Subscription revenue grew 21% to $2.87B.",
+  "quarterLabel": "Q4 2024",
+  "quarterSlug": "2024-q4",
+  "reportedDate": "2025-01-29",
+  "revenueYoY": "+21.3%",
+  "segments": [
+    {
+      "amountM": 2866,
+      "name": "Subscription",
+      "note": "The AI platform, sold by subscription \u2014 97% of all revenue; up 21% YoY. Subscription gross profit was $2,330M, an 81.3% margin.",
+      "yoy": "+21%"
+    },
+    {
+      "amountM": 91,
+      "name": "Professional services & other",
+      "note": "Implementation and consulting help for customers; up 26% YoY. Gross profit was a $4M loss \u2014 this work is nearly break-even by design.",
+      "yoy": "+26%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000007/erq4fy24.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$2.87B",
+      "statColor": "#3d7bc8",
+      "text": "Subscription revenue grew 21% to $2.87B \u2014 97% of all revenue. The customer base keeps moving upmarket: 2,109 customers now spend more than $1M a year, up 12%, and nearly 500 spend more than $5M a year, up 21%.",
+      "title": "Subscriptions did the growing"
+    },
+    {
+      "stat": "$10.27B",
+      "statColor": "#3d7bc8",
+      "text": "Current remaining performance obligations \u2014 revenue already contracted for the next 12 months \u2014 grew 19% to $10.27B, and total remaining obligations reached $22.3B, up 23%. The contracted backlog keeps pace with the 21% revenue growth, which is what funds the next quarters.",
+      "title": "The backlog is keeping pace with sales"
+    },
+    {
+      "stat": "$872M",
+      "statColor": "#b8443c",
+      "text": "GAAP operating income was $374M, a 12.6% margin, while non-GAAP operating income was $872M at a 29.5% margin. The $498M gap is mostly $454M of stock-based pay. Non-GAAP free cash flow was $1,400M, a 47.5% margin, ServiceNow bought back $296M of its own stock, and the board authorized another $3B of repurchases.",
+      "title": "The GAAP profit is less than half the adjusted one"
+    }
+  ],
+  "ticker": "NOW",
+  "verdict": "ServiceNow grew revenue 21% to $2.96 billion, with subscription sales up 21% and $10.3 billion of revenue already contracted for the next twelve months."
+}

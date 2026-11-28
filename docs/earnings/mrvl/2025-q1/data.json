@@ -1,0 +1,184 @@
+{
+  "company": "Marvell Technology",
+  "flow": {
+    "costOfRevenueM": 633.1,
+    "grossProfitM": 527.8,
+    "netIncomeM": -215.6,
+    "operatingIncomeM": -152.3,
+    "opex": [
+      {
+        "amountM": 476.1,
+        "name": "Research and development",
+        "note": "Designing new data-infrastructure chips and platforms; down 1% YoY.",
+        "short": "R&D"
+      },
+      {
+        "amountM": 199.9,
+        "name": "Selling, general and administrative",
+        "note": "Selling the chips and running the company; flat YoY.",
+        "short": "SG&A"
+      },
+      {
+        "amountM": 4.1,
+        "name": "Restructuring related charges",
+        "note": "Severance and facilities charges from the ongoing restructuring; down from $59.9M a year ago.",
+        "short": "Restructuring"
+      }
+    ],
+    "otherIncomeM": -45.5,
+    "revenueM": 1160.9,
+    "taxM": 17.8
+  },
+  "follow100": [
+    {
+      "amount": 70.33,
+      "label": "Data center"
+    },
+    {
+      "amount": 13.19,
+      "label": "Enterprise networking"
+    },
+    {
+      "amount": 6.18,
+      "label": "Carrier infrastructure"
+    },
+    {
+      "amount": 3.62,
+      "label": "Consumer"
+    },
+    {
+      "amount": 6.68,
+      "label": "Automotive/industrial"
+    },
+    {
+      "amount": -54.54,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -41.01,
+      "label": "R&D"
+    },
+    {
+      "amount": -17.22,
+      "label": "SG&A"
+    },
+    {
+      "amount": -0.35,
+      "label": "Restructuring"
+    },
+    {
+      "amount": -3.92,
+      "label": "Other income"
+    },
+    {
+      "amount": -1.53,
+      "label": "Tax"
+    },
+    {
+      "amount": -18.57,
+      "label": "Net loss"
+    }
+  ],
+  "footerNote": "Marvell guided Q2 FY25 revenue to $1.250B \u00b15% \u2014 8% sequential growth at the midpoint, fueled by ramping custom AI silicon.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "-12%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $0.24 non-GAAP; -$0.20 a year ago",
+      "value": "-$0.25"
+    },
+    {
+      "label": "Data Center revenue",
+      "note": "+87% YoY, 70% of revenue",
+      "value": "$816M"
+    },
+    {
+      "label": "Cash flow from operations",
+      "note": "in Q1; capex was $92M",
+      "value": "$325M"
+    }
+  ],
+  "oneTimers": [
+    "GAAP results include $136.5M of stock-based compensation and $264.9M of amortization of acquired intangible assets, both excluded from non-GAAP \u2014 that is why non-GAAP net income ($206.7M) is $422.3M above the GAAP net loss (-$215.6M).",
+    "Restructuring-related charges were $4.1M this quarter, down from $59.9M a year ago; the big restructuring charges hit in earlier quarters.",
+    "Marvell recorded a $17.8M tax provision despite a $197.8M pre-tax loss \u2014 the tax line adds to the loss rather than softening it, unlike a year ago when it was a $63.4M benefit."
+  ],
+  "otherDetail": "Interest expense of $48.8M, partly offset by $3.3M of interest income and other, net, makes up the $45.5M outside operations.",
+  "periodEnd": "2024-05-04",
+  "pngFooterNote": "Marvell guided Q2 FY25 revenue to $1.25B \u00b15%.",
+  "quarterLabel": "Q1 FY25",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2024-05-30",
+  "revenueYoY": "-12%",
+  "segments": [
+    {
+      "amountM": 816.4,
+      "name": "Data center",
+      "note": "Chips for AI data centers \u2014 custom silicon, optics and Ethernet switches; 70% of all revenue.",
+      "yoy": "+87%"
+    },
+    {
+      "amountM": 153.1,
+      "name": "Enterprise networking",
+      "note": "Campus and small-business routers, switches and wireless access points; 13% of revenue.",
+      "yoy": "-58%"
+    },
+    {
+      "amountM": 71.8,
+      "compact": true,
+      "name": "Carrier infrastructure",
+      "note": "Broadband access, optical transport and wireless radio gear for carriers; 6% of revenue.",
+      "yoy": "-75%"
+    },
+    {
+      "amountM": 42.0,
+      "compact": true,
+      "name": "Consumer",
+      "note": "Broadband gateways, gaming consoles, home storage and PCs; 4% of revenue.",
+      "yoy": "-70%"
+    },
+    {
+      "amountM": 77.6,
+      "compact": true,
+      "name": "Automotive/industrial",
+      "note": "Driver-assistance, in-vehicle networking and industrial Ethernet; 7% of revenue.",
+      "yoy": "-13%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000060/q125_8kx542024ex-991.htm"
+    },
+    {
+      "label": "Quarterly report on Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000063/mrvl-20240504.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+87%",
+      "statColor": "#3d7bc8",
+      "text": "Data Center revenue hit $816.4M \u2014 70% of the company \u2014 up 87% YoY as custom AI programs began to ramp alongside a substantial electro-optics base. Revenue came in $11.0M above the midpoint of guidance, driven by stronger-than-forecast AI demand.",
+      "title": "Data Center nearly doubled on AI"
+    },
+    {
+      "stat": "-$216M",
+      "statColor": "#b8443c",
+      "text": "GAAP net loss was $215.6M, or -$0.25 per share, versus a $168.9M loss a year ago. Operating loss was $152.3M, as R&D and SG&A alone ($676.0M) exceeded gross profit of $527.8M \u2014 but non-GAAP net income was $206.7M, or $0.24 per share.",
+      "title": "Still a GAAP loss"
+    },
+    {
+      "stat": "$1.25B",
+      "statColor": "#3d7bc8",
+      "text": "Marvell guided Q2 FY25 revenue to $1.250B \u00b15% \u2014 8% sequential growth at the midpoint, fueled by ramping custom AI silicon \u2014 and said it sees a favorable setup for the second half, driven by continued data-center growth and the beginning of a recovery in enterprise networking and carrier infrastructure.",
+      "title": "Guided up for Q2, recovery in H2"
+    }
+  ],
+  "ticker": "MRVL",
+  "verdict": "Data-center sales jumped 87% on AI demand, but every other market shrank so steeply that total revenue fell 12% \u2014 and on a GAAP basis Marvell still lost $216M."
+}

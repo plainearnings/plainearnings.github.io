@@ -1,0 +1,155 @@
+{
+  "company": "CrowdStrike",
+  "flow": {
+    "costOfRevenueM": 255.087,
+    "grossProfitM": 755.091,
+    "netIncomeM": -16.819,
+    "operatingIncomeM": -55.723,
+    "opex": [
+      {
+        "amountM": 408.267,
+        "name": "Sales & marketing",
+        "note": "Selling Falcon to enterprises \u2014 the biggest running cost, up 43% on the year."
+      },
+      {
+        "amountM": 275.602,
+        "name": "Research & development",
+        "note": "Building the Falcon platform and its AI defenses."
+      },
+      {
+        "amountM": 126.945,
+        "name": "General & administrative",
+        "note": "Running the company day to day."
+      }
+    ],
+    "otherIncomeM": 45.185,
+    "revenueM": 1010.178,
+    "taxM": 6.281
+  },
+  "follow100": [
+    {
+      "amount": 95.3,
+      "label": "Subscription"
+    },
+    {
+      "amount": 4.7,
+      "label": "Professional services"
+    },
+    {
+      "amount": -25.25,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -40.42,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -27.28,
+      "label": "Research & development"
+    },
+    {
+      "amount": -12.57,
+      "label": "General & administrative"
+    },
+    {
+      "amount": 4.52,
+      "label": "Net interest income"
+    },
+    {
+      "amount": -0.04,
+      "label": "Other expense"
+    },
+    {
+      "amount": -0.62,
+      "label": "Tax"
+    },
+    {
+      "amount": -1.66,
+      "label": "Net loss"
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference. Kept as profit is negative \u2014 the quarter lost money, so each $100 of revenue ended $1.66 in the red.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago; first $1B+ quarter",
+      "value": "+29%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs +$0.11 a year ago; $0.93 non-GAAP",
+      "value": "-$0.07"
+    },
+    {
+      "label": "Net new ARR",
+      "note": "ARR $4.02B, +27% YoY",
+      "value": "$153M"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "vs $239M a year ago",
+      "value": "$231M"
+    }
+  ],
+  "oneTimers": [
+    "Share-based compensation, $208.9M (up from $159.6M a year ago): the largest non-GAAP add-back and the main reason GAAP operating income is a $55.7M loss while non-GAAP operating income is $194.9M. It is excluded from non-GAAP results, but it is a real cost \u2014 it dilutes existing shareholders.",
+    "July 19 Incident costs, net, $33.9M (vs $0 a year ago): legal fees, remediation, sensor testing and related costs from the July 2024 outage, net of insurance receivables. A new charge this year; excluded from non-GAAP results.",
+    "Amortization of acquired intangible assets, $6.3M (vs $4.6M a year ago), and acquisition-related expenses, $1.4M (vs $3.7M a year ago): small, recurring non-GAAP add-backs as acquisitions flow in."
+  ],
+  "otherDetail": "Interest income of $52.201M, less $6.587M of interest expense, plus other expense of $0.429M \u2014 net $45.185M. The tax line is a $6.281M charge on a $10.538M pre-tax loss, so the tax line deepened the loss instead of softening it.",
+  "periodEnd": "2024-10-31",
+  "quarterLabel": "Q3 FY25",
+  "quarterSlug": "2025-q3",
+  "reportedDate": "2024-11-26",
+  "revenueYoY": "+29%",
+  "segments": [
+    {
+      "amountM": 962.735,
+      "name": "Subscription",
+      "note": "The Falcon security platform, sold by subscription \u2014 95% of all revenue.",
+      "yoy": "+31%"
+    },
+    {
+      "amountM": 47.443,
+      "name": "Professional services",
+      "note": "Security experts for hire \u2014 incident response and setup help.",
+      "yoy": "-10%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552724000024/crwd-20241126xex991.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552724000024/crwd-20241126.htm"
+    },
+    {
+      "label": "CrowdStrike investor relations",
+      "url": "https://ir.crowdstrike.com"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$1.01B",
+      "statColor": "#3d7bc8",
+      "text": "Total revenue passed $1B for the first time, up 29% to $1.01B, and ending ARR passed $4B, up 27% to $4.02B, with $153.0M of net new ARR in the quarter. Subscription revenue grew 31% to $962.7M. Customers stayed loyal after the July outage: dollar-based gross retention was over 97%, and module adoption kept climbing \u2014 66% of customers now use five or more modules.",
+      "title": "Two milestones in one quarter"
+    },
+    {
+      "stat": "-$56M",
+      "statColor": "#b8443c",
+      "text": "The GAAP operating loss was $55.7M, against a $3.2M profit a year ago \u2014 sales and marketing alone jumped 43% to $408.3M. Stock-based compensation of $208.9M is the whole gap: excluding it and smaller add-backs, operating income was $194.9M, a 19% margin. The July 19 Incident added $33.9M of net costs on top. The underlying profit is real; shareholders pay for it in dilution.",
+      "title": "Operations lost money on a GAAP basis"
+    },
+    {
+      "stat": "$231M",
+      "statColor": "#3e8e5a",
+      "text": "Operating cash flow of $326.1M and free cash flow of $230.6M still flowed \u2014 customers pay subscriptions upfront, so cash arrives long before the revenue is counted \u2014 and cash ended at $4.26B. The net loss was only $16.8M because $45.2M of net interest income nearly covered the operating loss; a $6.3M tax charge on a pre-tax loss deepened it slightly. Non-GAAP EPS was $0.93; GAAP EPS was -$0.07.",
+      "title": "Cash flowed, interest nearly covered the loss"
+    }
+  ],
+  "ticker": "CRWD",
+  "verdict": "CrowdStrike passed $1B in quarterly revenue and $4B in ARR in the same quarter, but $209M of stock-based pay and $34M of July-outage costs pushed the core business to a $56M operating loss \u2014 a $17M net loss, even as the business still generated $231M of free cash flow."
+}
