@@ -91,6 +91,22 @@
         {
           "label": "Motley Fool — Anthropic stock fell even as the Nasdaq had its best day since April 2025",
           "url": "https://www.fool.com/investing/2026/11/23/the-nasdaq-just-had-its-best-day-since-april-2025-anthropic-stock-fell-anyway/"
+        },
+        {
+          "label": "Motley Fool — Anthropic jumps 11% on Nov 27, reclaiming its $83 IPO price",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"
+        },
+        {
+          "label": "Mingtiandi — Anthropic's Queensland data centre gets federal environmental nod (Nov 28)",
+          "url": "https://www.mingtiandi.com/real-estate/data-centres/anthropic-queensland-data-centre-gets-environmental-nod/"
+        },
+        {
+          "label": "TheStreet — Anthropic's $900B AI bet: revenue, profit and IPO risks",
+          "url": "https://www.thestreet.com/investing/anthropic-150-wall-street-target-comes-with-900b-catch"
+        },
+        {
+          "label": "TradingView / Benzinga — Anthropic surges as tech rebounds; JERA talks reported (Nov 27)",
+          "url": "https://www.tradingview.com/news/benzinga:4bc1356f9094b:0-anthropic-stock-surges-as-tech-rebounds-from-selling-pressure/"
         }
       ],
       "status": "listed",
@@ -98,6 +114,11 @@
       "ticker": "ANT",
       "valuation": "~$1.5T fully diluted (press reports)",
       "watchNotes": [
+        "Reported Nov 28 (Mingtiandi / ABC): Australia's federal environment regulator cleared the A$32B Western Downs Digital Park data-centre project (1.44 GW) in Queensland, where Anthropic is anchor tenant under a lease signed in Sep 2026; state and local approvals and foreign-investment clearance are still pending, with Anthropic hoping to start using the site in 2027",
+        "Market data (Motley Fool, Nov 27): shares jumped 11% on Fri Nov 27, closing at $91.88 — back above the $83 IPO price after two straight closes below it, in a broad AI rebound",
+        "Reported Nov 27 (Nikkei Asia): Japan's JERA, the country's largest power producer, is in talks with Anthropic about data centres beside power plants near Tokyo",
+        "Lock-up expiries begin Dec 15: up to 303M shares could become tradable then, the first release ahead of the larger Feb 2 unlock (Stockrow, Nov 27)",
+        "Prospectus disclosed about $900.9B in future purchase and lease commitments, mostly for computing infrastructure — about $451.6B of it expected before the end of 2030 — now the central scrutiny point for the stock (TheStreet, Nov 25)",
         "TeraWulf 8-K (Nov 4): Google agreed to backstop Anthropic's 20-year lease for ~401 MW at TeraWulf's Kentucky data-centre campus — about $19B of contracted rent over the term, with capacity delivered from late 2027; the lease itself was signed in July 2026",
         "Prospectus lockups (reported Nov 26): about 1.3B shares become eligible to trade by Feb 2, 2027, with up to 1.7B more unlocked after 2026 results — the tradable float could roughly triple",
         "Market data (reported Nov 26): Anthropic is in line for additions to major stock indexes, including the Nasdaq-100, though its small free float is expected to keep initial weights low",
@@ -110,7 +131,7 @@
         "Priced at $83 on Nov 18, above the $70–$78 range, and upsized from 825M to 980M shares — the largest IPO ever by proceeds",
         "Underwriters fully exercised their option for 147M extra shares, lifting the offering to 1,127M shares and ~$93.5B gross proceeds (company announcement, Nov 19)",
         "Market data (Reuters/WSJ): shares fell 8.5% on the second day, Fri Nov 20, closing at $88.91 — still 7% above the $83 IPO price, after briefly touching $83.05 in a broad AI sell-off",
-        "Market data (Reuters, Nov 22): five brokerages outside the underwriting syndicate initiated coverage after the debut, with price targets averaging $134 (range $105–$155); the deal's banks cannot publish research until the quiet period ends around Nov 30",
+        "Market data (Motley Fool, Nov 27): 10 of the 15 analysts covering Anthropic rate it a buy and 3 a strong buy, with an average price target of $136.33 — about 48% above the $91.88 close; the deal's banks cannot publish research until the quiet period ends around Nov 30",
         "Market data (Reuters): shares opened at $111.50 and closed the first day at $97.17, up 17% on the $83 IPO price",
         "Reported about 6× oversubscribed (Bloomberg), with an unusually large ~20% of the deal aimed at retail investors",
         "Seven of its suppliers — Google, Nvidia, AMD, Broadcom, Micron, Microsoft and TSMC — agreed to buy $26B of stock alongside the IPO",
@@ -230,6 +251,10 @@
         {
           "label": "Reuters — Rezera launches US IPO; GSK to buy up to $25M of shares",
           "url": "https://mymixfm.com/2026/11/05/rezera-launches-us-ipo-as-biotech-listings-wave-continues/"
+        },
+        {
+          "label": "The Pharmaletter — Rezera profile: postponed IPO, cash into Jan 2027, going-concern warning",
+          "url": "https://www.thepharmaletter.com/ones-to-watch/nodthera"
         }
       ],
       "status": "filed",
@@ -238,6 +263,7 @@
       "valuation": "~$254M fully diluted at the $12 midpoint (Renaissance Capital)",
       "watchNotes": [
         "Postponed its planned Nov 12 pricing — no new date yet; a postponement can mean weak demand or a wait for better market conditions",
+        "Cash was only $3.9M at Jun 30, 2026, with July financing funding operations into Jan 2027; the prospectus carries a going-concern warning, so the postponed IPO leaves a tight runway (The Pharmaletter)",
         "Lead drug ruvonoflast targets the NLRP3 inflammasome, a new approach to treating inflammation-driven heart disease; Phase 3 trial planned for the first half of 2027",
         "Backed by Novo Ventures, 5AM Ventures, F-Prime Capital and Sofinnova; GSK indicated it would buy up to $25M of the IPO",
         "Pre-revenue biotech: $66.3M net loss in the year to June 30, 2026 — the IPO money would fund the Phase 3 trial and extend cash into early 2029"
@@ -267,6 +293,10 @@
         {
           "label": "Admirals — upcoming IPOs 2026 (Nscale: NYSE planned, up to $3B raise)",
           "url": "https://admiralmarkets.com/education/articles/general-trading/upcoming-ipos-2026-calendar"
+        },
+        {
+          "label": "CTOL Digital — Nscale's reported hiring pause before planned IPO (Nov 22, summarising the Financial Times)",
+          "url": "https://www.ctol.digital/news/nscale-ipo-2026-commitment-trap/"
         }
       ],
       "status": "filed",
@@ -274,6 +304,7 @@
       "ticker": "NSCL",
       "valuation": "Up to ~$35B (reported)",
       "watchNotes": [
+        "Reported Nov 22 (Financial Times): Nscale has paused most hiring ahead of the planned listing, against $28.9B in infrastructure commitments and about $1.5B of cash; the report expects it to enter 2027 without a priced IPO",
         "Reported Nov 10 (Telegraph/Reuters): executives weighing delaying the listing until 2027 amid the tech sell-off; Microsoft declined an option to expand its Texas data-centre agreement",
         "Amended filing Nov 12: Nscale said it had yet to obtain binding financing commitments for its Anthropic agreements",
         "One of the largest pure AI-infrastructure IPOs in the pipeline"
@@ -561,5 +592,5 @@
     }
   ],
   "note": "Curated upcoming US IPOs for Plain Earnings: companies with a scheduled listing date, plus notable companies that have publicly filed and are waiting for a date. After a company lists, its status becomes 'listed' (with listedDate and finalPrice) and it stays on the page for 10 days before being removed. Terms come from SEC filings as summarised by StockAnalysis and press reports; dates and terms can change. Maintained alongside company-list.md.",
-  "updated": "2026-11-27"
+  "updated": "2026-11-29"
 }
