@@ -1,0 +1,153 @@
+{
+  "company": "Super Micro Computer",
+  "flow": {
+    "costOfRevenueM": 3252.698,
+    "costOfRevenueNote": "What it cost to build the servers and racks sold \u2014 mostly hardware components.",
+    "equityM": 0.373,
+    "grossProfitM": 597.368,
+    "grossProfitNote": "Revenue left after the direct cost of the hardware \u2014 15.5% of revenue, down from 17.6% a year ago.",
+    "netIncomeM": 402.459,
+    "netIncomeNote": "The bottom line: $402M of net income, up 369% from $86M a year ago \u2014 including a $20M tax benefit.",
+    "operatingIncomeM": 378.314,
+    "operatingIncomeNote": "$378M of operating income \u2014 $597M of gross profit minus $219M of operating expenses.",
+    "opex": [
+      {
+        "amountM": 116.226,
+        "name": "Research and development",
+        "note": "Designing next-generation servers, racks and Data Center Building Block Solutions; up 50% YoY."
+      },
+      {
+        "amountM": 49.691,
+        "name": "Sales and marketing",
+        "note": "Sales teams and marketing; up 96% YoY as Supermicro chased larger data-center deals."
+      },
+      {
+        "amountM": 53.137,
+        "name": "General and administrative",
+        "note": "Back office, legal and facilities; up 117% YoY."
+      }
+    ],
+    "otherIncomeM": 3.789,
+    "otherIncomeNote": "$10.0M of other income, net, less $6.2M of interest expense.",
+    "revenueM": 3850.066,
+    "revenueNote": "Money from selling servers, racks and related systems to data-center customers.",
+    "taxM": -19.983,
+    "taxNote": "A $20.0M tax benefit \u2014 not a bill \u2014 on $382M of pre-tax income, a -5.2% effective rate, reflecting stock-based compensation deductions and R&D tax credits."
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Total net sales"
+    },
+    {
+      "amount": -84.49,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -3.02,
+      "label": "R&D"
+    },
+    {
+      "amount": -1.29,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -1.38,
+      "label": "G&A"
+    },
+    {
+      "amount": 0.1,
+      "label": "Other income"
+    },
+    {
+      "amount": 0.01,
+      "label": "Equity investee income"
+    },
+    {
+      "amount": 0.52,
+      "label": "Tax benefit"
+    },
+    {
+      "amount": 10.45,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Supermicro keeps $10.45 of every $100 \u2014 but $0.52 of it is a tax benefit, not operating profit: the hardware itself costs $84.49. Rows are rounded to the nearest cent; they sum exactly to the rounded profit of $10.45 per $100.",
+  "footerNote": "Q4 FY24 guidance (Apr 30, 2024, pre-split): net sales $5.1\u20135.5B, GAAP EPS $7.20\u20138.05; FY24 revenue guidance raised to $14.7\u201315.1B. A 10-for-1 stock split was authorized Aug 6, 2024; trading began on a split-adjusted basis Oct 1, 2024.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "Net sales $3.85B vs $1.28B a year ago",
+      "value": "+200.0%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "diluted, split-adjusted; the Apr 30 release reported $6.56 pre-split (non-GAAP $6.65 pre-split)",
+      "value": "$0.66"
+    },
+    {
+      "label": "Gross margin",
+      "note": "vs 17.6% a year ago; non-GAAP gross margin 15.6%",
+      "value": "15.5%"
+    },
+    {
+      "label": "Cash and equivalents",
+      "note": "vs $1,863M of bank debt and convertible notes at Mar 31, 2024; operations used $1,520M of cash in the quarter",
+      "value": "$2.1B"
+    }
+  ],
+  "oneTimers": [],
+  "otherDetail": "Other income of $3.8M combines $10.0M of other income, net, less $6.2M of interest expense. A separate $0.4M share of income from an equity investee is shown as equityM. The $20.0M tax benefit is a -5.2% effective rate (10-Q MD&A: stock-based compensation tax deductions and R&D tax credits). Stock-based compensation was $56.1M in the quarter (cost of sales $3.2M, R&D $24.9M, sales and marketing $5.0M, G&A $23.0M). Non-GAAP gross margin was 15.6% and non-GAAP diluted EPS $6.65 pre-split ($0.67 split-adjusted). Two customers accounted for 21.2% and 16.8% of net sales in the quarter; one supplier accounted for 69.8% of purchases. Inventories were $4,125M at March 31, 2024, up from $1,446M at June 30, 2023. Operating activities used $1,520M of cash in the quarter and capital expenditures were $93M. Cash and equivalents were $2,115M against $1,863M of bank debt and convertible notes.",
+  "periodEnd": "2024-03-31",
+  "pngFooterNote": "Sales tripled to $3.85B on AI demand; profit hit $402M.",
+  "quarterLabel": "Q3 FY24",
+  "quarterSlug": "2024-q3",
+  "reportedDate": "2024-04-30",
+  "revenueYoY": "+200.0%",
+  "segments": [
+    {
+      "amountM": 3698.446,
+      "name": "Server and storage systems",
+      "note": "Complete server and rack systems for AI and cloud data centers. Two customers were 21.2% and 16.8% of net sales in the quarter.",
+      "yoy": "+217.8%"
+    },
+    {
+      "amountM": 151.62,
+      "name": "Subsystems and accessories",
+      "note": "Server boards, chassis and accessories.",
+      "yoy": "+26.8%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000021/exhibit991_20240331.htm"
+    },
+    {
+      "label": "Form 10-Q for the quarter ended Mar 31, 2024 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000022/smci-20240331.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+200.0%",
+      "statColor": "#3d7bc8",
+      "text": "Net sales hit $3.85B, up from $1.28B a year ago, as server and storage systems grew 218% to $3.70B on demand for GPU servers and rack-scale AI solutions. Supermicro raised its fiscal 2024 revenue outlook to $14.7\u201315.1B, from $14.3\u201314.7B.",
+      "title": "Sales tripled on AI demand"
+    },
+    {
+      "stat": "15.5%",
+      "statColor": "#3e8e5a",
+      "text": "Gross margin narrowed to 15.5% from 17.6% a year ago as hardware costs ate $3.25B of sales, though operating margin improved to 9.8% from 7.7% as operating income nearly quadrupled to $378M. Operating expenses rose 72% to $219M, with G&A up 117%.",
+      "title": "Margins thinner than a year ago"
+    },
+    {
+      "stat": "$1,520M",
+      "statColor": "#5b6b7c",
+      "text": "Operations used $1,520M of cash in the quarter as inventories nearly tripled to $4.12B from $1.45B at June 30, 2023, to feed the AI server ramp. Cash ended at $2.12B against $1.86B of bank debt and convertible notes.",
+      "title": "Cash burned as inventory piled up"
+    }
+  ],
+  "ticker": "SMCI",
+  "verdict": "Supermicro's sales tripled to $3.85 billion on AI server demand and net income nearly quintupled to $402 million, though the profit got a $20 million lift from a tax benefit and operations burned $1.52 billion of cash as inventories piled up."
+}

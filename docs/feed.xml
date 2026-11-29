@@ -686,11 +686,11 @@
       <pubDate>2025-05-29</pubDate>
     </item>
     <item>
-      <title>CrowdStrike — Q1 FY27 earnings, explained</title>
+      <title>CrowdStrike — Q1 FY26 earnings, explained</title>
       <link>https://plainearnings.github.io/earnings/crwd/2026-q1/</link>
       <guid>https://plainearnings.github.io/earnings/crwd/2026-q1/</guid>
-      <description>CrowdStrike grew revenue 26% to $1.39B and signed a record $256M of net new subscriptions, but the core business still lost $31M — $318M of stock pay ate the operating profit — and investment gains plus interest on its cash pile flipped the quarter to a $46M profit, only $28M of which belonged to CrowdStrike shareholders.</description>
-      <pubDate>2026-06-03</pubDate>
+      <description>CrowdStrike grew revenue 20% to $1.10B and added $194M of net new subscriptions, but $272M of stock-based pay and $40M of July 2024 incident costs pushed the core business to a $125M operating loss — and a $21M tax charge on a pre-tax loss turned it into a $111M net loss, even as the business generated a record $384M of operating cash flow.</description>
+      <pubDate>2025-06-03</pubDate>
     </item>
     <item>
       <title>Texas Instruments — Q2 2025 earnings, explained</title>
@@ -901,6 +901,41 @@
       <guid>https://plainearnings.github.io/earnings/crwd/2025-q3/</guid>
       <description>CrowdStrike passed $1B in quarterly revenue and $4B in ARR in the same quarter, but $209M of stock-based pay and $34M of July-outage costs pushed the core business to a $56M operating loss — a $17M net loss, even as the business still generated $231M of free cash flow.</description>
       <pubDate>2024-11-26</pubDate>
+    </item>
+    <item>
+      <title>Super Micro Computer — Q3 FY24 earnings, explained</title>
+      <link>https://plainearnings.github.io/earnings/smci/2024-q3/</link>
+      <guid>https://plainearnings.github.io/earnings/smci/2024-q3/</guid>
+      <description>Supermicro&#x27;s sales tripled to $3.85 billion on AI server demand and net income nearly quintupled to $402 million, though the profit got a $20 million lift from a tax benefit and operations burned $1.52 billion of cash as inventories piled up.</description>
+      <pubDate>2024-04-30</pubDate>
+    </item>
+    <item>
+      <title>Qualcomm — Q3 FY24 earnings, explained</title>
+      <link>https://plainearnings.github.io/earnings/qcom/2024-q3/</link>
+      <guid>https://plainearnings.github.io/earnings/qcom/2024-q3/</guid>
+      <description>Qualcomm grew revenue 11% to $9.4B with pre-tax profit up 30%, as car chips surged 87% — though handset chips still did most of the work and IoT slipped 8%.</description>
+      <pubDate>2024-07-31</pubDate>
+    </item>
+    <item>
+      <title>Texas Instruments — Q3 2024 earnings, explained</title>
+      <link>https://plainearnings.github.io/earnings/txn/2024-q3/</link>
+      <guid>https://plainearnings.github.io/earnings/txn/2024-q3/</guid>
+      <description>Texas Instruments earned $1.36 billion on $4.15 billion of revenue as sales fell 8% from a year ago, with operating profit down 18% as Embedded Processing dropped 27%.</description>
+      <pubDate>2024-10-22</pubDate>
+    </item>
+    <item>
+      <title>ServiceNow — Q3 2024 earnings, explained</title>
+      <link>https://plainearnings.github.io/earnings/now/2024-q3/</link>
+      <guid>https://plainearnings.github.io/earnings/now/2024-q3/</guid>
+      <description>ServiceNow grew revenue 22% to $2.80 billion, with subscription sales up 23% and $9.4 billion of revenue already contracted for the next twelve months.</description>
+      <pubDate>2024-10-23</pubDate>
+    </item>
+    <item>
+      <title>Marvell Technology — Q4 FY24 earnings, explained</title>
+      <link>https://plainearnings.github.io/earnings/mrvl/2024-q4/</link>
+      <guid>https://plainearnings.github.io/earnings/mrvl/2024-q4/</guid>
+      <description>Data-center sales surged 54% on AI demand and lifted total revenue 1%, but a $305M tax charge — mostly a one-time IRS item — turned a small operating loss into a $393M net loss.</description>
+      <pubDate>2024-03-07</pubDate>
     </item>
   </channel>
 </rss>

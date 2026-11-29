@@ -1,0 +1,191 @@
+{
+  "company": "Marvell Technology",
+  "flow": {
+    "costOfRevenueM": 762.4,
+    "costOfRevenueNote": "What it cost to make and ship the chips \u2014 materials, manufacturing and packaging.",
+    "grossProfitM": 664.1,
+    "grossProfitNote": "Revenue left after the direct cost of making the chips; 46.6% of revenue.",
+    "netIncomeM": -392.7,
+    "netIncomeNote": "What was left after all costs, interest and a $305.4M tax charge \u2014 a loss this quarter.",
+    "operatingIncomeM": -33.3,
+    "operatingIncomeNote": "Gross profit minus the cost of running the business; a small loss this quarter.",
+    "opex": [
+      {
+        "amountM": 459.6,
+        "name": "Research and development",
+        "note": "Designing new data-infrastructure chips and platforms; up 4% YoY.",
+        "short": "R&D"
+      },
+      {
+        "amountM": 212.0,
+        "name": "Selling, general and administrative",
+        "note": "Selling the chips and running the company; up 4% YoY.",
+        "short": "SG&A"
+      },
+      {
+        "amountM": 25.8,
+        "name": "Restructuring related charges",
+        "note": "Severance and facilities charges from the ongoing restructuring; up from $3.5M a year ago.",
+        "short": "Restructuring"
+      }
+    ],
+    "otherIncomeM": -54.0,
+    "otherIncomeNote": "Mostly interest on Marvell's debt, minus a little interest earned on cash.",
+    "revenueM": 1426.5,
+    "revenueNote": "Money from selling chips into five end markets \u2014 data center is now more than half.",
+    "taxM": 305.4,
+    "taxNote": "Income tax charged this quarter \u2014 far larger than usual because of a $289M one-time IRS item."
+  },
+  "follow100": [
+    {
+      "amount": 53.65,
+      "label": "Data center"
+    },
+    {
+      "amount": 18.58,
+      "label": "Enterprise networking"
+    },
+    {
+      "amount": 11.92,
+      "label": "Carrier infrastructure"
+    },
+    {
+      "amount": 10.09,
+      "label": "Consumer"
+    },
+    {
+      "amount": 5.76,
+      "label": "Automotive/industrial"
+    },
+    {
+      "amount": -53.45,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -32.22,
+      "label": "R&D"
+    },
+    {
+      "amount": -14.86,
+      "label": "SG&A"
+    },
+    {
+      "amount": -1.81,
+      "label": "Restructuring"
+    },
+    {
+      "amount": -3.79,
+      "label": "Other income"
+    },
+    {
+      "amount": -21.4,
+      "label": "Tax"
+    },
+    {
+      "amount": -27.53,
+      "label": "Net loss"
+    }
+  ],
+  "footerNote": "Marvell guided Q1 FY25 revenue to $1.150B \u00b15% \u2014 about 19% below Q4 \u2014 with soft demand outside data center, but a recovery projected in the second half.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+1%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $0.46 non-GAAP; -$0.02 a year ago",
+      "value": "-$0.45"
+    },
+    {
+      "label": "Data Center revenue",
+      "note": "+54% YoY, 54% of revenue",
+      "value": "$765M"
+    },
+    {
+      "label": "Cash flow from operations",
+      "note": "in Q4; capex was $71M",
+      "value": "$547M"
+    }
+  ],
+  "oneTimers": [
+    "A $289M non-recurring income tax expense from IRS guidance issued Dec 22, 2023 clarifying that certain U.S. R&D costs must be capitalized, retroactive to fiscal 2023 \u2014 the main reason the $305.4M tax provision dwarfs the $87.3M pre-tax loss. Non-GAAP results exclude it (non-GAAP tax rate 6.0%).",
+    "GAAP results include $155.3M of stock-based compensation and $286.3M of amortization of acquired intangible assets, both excluded from non-GAAP \u2014 that is why non-GAAP net income ($401.6M) is $794.3M above the GAAP net loss (-$392.7M).",
+    "Restructuring-related charges were $25.8M this quarter, up from $3.5M a year ago, and $42.3M of other cost of goods sold included product-claim charges that were fully resolved in Q4."
+  ],
+  "otherDetail": "Interest expense of $52.6M, partly offset by $3.0M of interest income and $4.4M of other expense, net, makes up the $54.0M outside operations.",
+  "periodEnd": "2024-02-03",
+  "pngFooterNote": "Marvell guided Q1 FY25 revenue to $1.15B \u00b15%.",
+  "quarterLabel": "Q4 FY24",
+  "quarterSlug": "2024-q4",
+  "reportedDate": "2024-03-07",
+  "revenueYoY": "+1%",
+  "segments": [
+    {
+      "amountM": 765.3,
+      "name": "Data center",
+      "note": "Chips for AI data centers \u2014 custom silicon, optics and Ethernet switches; 54% of all revenue.",
+      "yoy": "+54%"
+    },
+    {
+      "amountM": 265.0,
+      "name": "Enterprise networking",
+      "note": "Campus and small-business routers, switches and wireless access points; 19% of revenue.",
+      "yoy": "-28%"
+    },
+    {
+      "amountM": 170.0,
+      "compact": true,
+      "name": "Carrier infrastructure",
+      "note": "Broadband access, optical transport and wireless radio gear for carriers; 12% of revenue.",
+      "yoy": "-38%"
+    },
+    {
+      "amountM": 143.9,
+      "compact": true,
+      "name": "Consumer",
+      "note": "Broadband gateways, gaming consoles, home storage and PCs; 10% of revenue.",
+      "yoy": "-20%"
+    },
+    {
+      "amountM": 82.3,
+      "compact": true,
+      "name": "Automotive/industrial",
+      "note": "Driver-assistance, in-vehicle networking and industrial Ethernet; 6% of revenue.",
+      "yoy": "-17%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000004/q424_8kx232024ex-991.htm"
+    },
+    {
+      "label": "Annual report on Form 10-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000009/mrvl-20240203.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+54%",
+      "statColor": "#3d7bc8",
+      "text": "Data Center revenue hit $765.3M \u2014 54% of the company \u2014 up 54% YoY and 38% sequentially as AI demand ramped. Revenue came in above the midpoint of guidance, and Marvell said initial shipments of cloud-optimized AI silicon programs begin in Q1 FY25.",
+      "title": "Data Center surged on AI"
+    },
+    {
+      "stat": "-$393M",
+      "statColor": "#b8443c",
+      "text": "GAAP net loss was $392.7M, or -$0.45 per share, versus a $15.4M loss a year ago. The operating loss was only $33.3M \u2014 but a $305.4M tax provision, including a $289M one-time charge from new IRS guidance on capitalizing U.S. R&D costs, swamped it. Non-GAAP net income was $401.6M, or $0.46 per share.",
+      "title": "A tax charge turned a small loss into a big one"
+    },
+    {
+      "stat": "$1.15B",
+      "statColor": "#3d7bc8",
+      "text": "Marvell guided Q1 FY25 revenue to $1.150B \u00b15% \u2014 about 19% below Q4 \u2014 with soft demand in consumer, carrier infrastructure and enterprise networking, but said those declines should be behind it after Q1 and projected a recovery in the second half of the fiscal year.",
+      "title": "Guided down for Q1, recovery in H2"
+    }
+  ],
+  "ticker": "MRVL",
+  "verdict": "Data-center sales surged 54% on AI demand and lifted total revenue 1%, but a $305M tax charge \u2014 mostly a one-time IRS item \u2014 turned a small operating loss into a $393M net loss."
+}

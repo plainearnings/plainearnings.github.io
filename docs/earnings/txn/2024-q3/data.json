@@ -1,0 +1,160 @@
+{
+  "company": "Texas Instruments",
+  "flow": {
+    "costOfRevenueM": 1677,
+    "costOfRevenueNote": "What it cost to make the chips \u2014 factories, materials and running the 300mm fabs.",
+    "grossProfitM": 2474,
+    "grossProfitNote": "Revenue left after the direct cost of making the chips \u2014 59.6% of revenue, down from 62.1% a year ago.",
+    "netIncomeM": 1362,
+    "netIncomeNote": "The bottom line: $1,362M kept as profit, 32.8% of revenue.",
+    "operatingIncomeM": 1554,
+    "operatingIncomeNote": "A $1,554M operating profit \u2014 37.4% of revenue, down from $1,892M and a 41.7% margin a year ago.",
+    "opex": [
+      {
+        "amountM": 492,
+        "name": "Research & development",
+        "note": "Designing new analog and embedded chips; up from $471M a year ago."
+      },
+      {
+        "amountM": 428,
+        "name": "Selling, general & administrative",
+        "note": "Selling the chips and running the company; down from $452M a year ago."
+      }
+    ],
+    "otherIncomeM": 0,
+    "otherIncomeNote": "Other income of $131M, exactly offset by $131M of interest and debt expense \u2014 a net zero.",
+    "revenueM": 4151,
+    "revenueNote": "Money from selling analog and embedded processing chips.",
+    "taxM": 192,
+    "taxNote": "A $192M tax provision on $1,554M of pre-tax income \u2014 a 12.4% effective rate, helped by a $35M discrete tax benefit."
+  },
+  "follow100": [
+    {
+      "amount": 77.64,
+      "label": "Analog"
+    },
+    {
+      "amount": 15.73,
+      "label": "Embedded Processing"
+    },
+    {
+      "amount": 6.62,
+      "label": "Other"
+    },
+    {
+      "amount": -40.4,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -11.85,
+      "label": "Research & development"
+    },
+    {
+      "amount": -10.31,
+      "label": "Selling, general & administrative"
+    },
+    {
+      "amount": 0.0,
+      "label": "Other income, net of interest"
+    },
+    {
+      "amount": -4.63,
+      "label": "Income taxes"
+    },
+    {
+      "amount": 32.81,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows are rounded to the nearest cent, so the rounded rows sum to $32.80 of profit per $100, a cent below the rounded $32.81 kept. Other income of $131M was exactly offset by $131M of interest expense, so its row is $0.00.",
+  "footerNote": "Revenue down 8% to $4.15B; net income $1.36B.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "-8% YoY; +9% sequentially",
+      "value": "$4.15B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "diluted; -21% YoY; includes a 3-cent benefit not in guidance",
+      "value": "$1.47"
+    },
+    {
+      "label": "Operating profit",
+      "note": "-18% YoY; 37.4% operating margin",
+      "value": "$1.55B"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "trailing 12 months; 9.3% of revenue",
+      "value": "$1.47B"
+    }
+  ],
+  "oneTimers": [
+    "A $35M discrete tax benefit (about 3 cents of EPS) that was not in the company's original guidance \u2014 operating taxes were $227M, less $35M of discrete items, for a $192M provision.",
+    "A $220M cash benefit in the quarter from the U.S. CHIPS and Science Act investment tax credit used to reduce income taxes payable ($532M for the trailing 12 months) \u2014 a cash benefit, not a reduction in the tax provision."
+  ],
+  "otherDetail": "Other income (expense), net of $131M, less $131M of interest and debt expense \u2014 a net $0. The $192M tax provision is $227M of operating taxes less a $35M discrete tax benefit.",
+  "periodEnd": "2024-09-30",
+  "pngFooterNote": "Revenue down 8% to $4.15B as Embedded Processing fell 27%.",
+  "quarterLabel": "Q3 2024",
+  "quarterSlug": "2024-q3",
+  "reportedDate": "2024-10-22",
+  "revenueYoY": "-8%",
+  "segments": [
+    {
+      "amountM": 3223,
+      "name": "Analog",
+      "note": "Analog chips \u2014 the workhorse of industrial and automotive electronics; down 4% YoY. Segment operating profit was $1,316M, down 13%.",
+      "yoy": "-4%"
+    },
+    {
+      "amountM": 653,
+      "name": "Embedded Processing",
+      "note": "Microcontrollers and processors for connected devices; down 27% YoY. Segment operating profit was $109M, down 58%.",
+      "yoy": "-27%"
+    },
+    {
+      "amountM": 275,
+      "name": "Other",
+      "note": "Smaller product lines, including DLP and calculators; down 5% YoY. Segment operating profit was $129M, down 1%.",
+      "yoy": "-5%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747624000040/q32024txnex99-er1.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747624000040/txn-20241022.htm"
+    },
+    {
+      "label": "Form 10-Q for Q3 2024 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747624000042/txn-20240930.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "-8%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue fell 8% to $4.15B from a year ago but rose 9% sequentially. Analog fell 4% to $3.22B, Embedded Processing fell 27% to $653M, and Other fell 5% to $275M. CEO Haviv Ilan said Industrial continued to decline sequentially, while all other end markets grew.",
+      "title": "Sales fell again, led by Embedded Processing"
+    },
+    {
+      "stat": "37.4%",
+      "statColor": "#3e8e5a",
+      "text": "Operating profit fell 18% to $1.55B, a 37.4% operating margin, down from 41.7% a year ago, as gross margin narrowed to 59.6% from 62.1% while R&D rose to $492M. Net income fell 20% to $1.36B and EPS fell 21% to $1.47, helped by a 3-cent benefit from items not in the original guidance.",
+      "title": "Profit fell faster than sales"
+    },
+    {
+      "stat": "$1.47B",
+      "statColor": "#3d7bc8",
+      "text": "Free cash flow for the trailing 12 months was $1.47B, 9.3% of revenue, after $4.78B of capital spending on new factories. TI still returned $1.51B to owners in the quarter \u2014 $1.19B in dividends and $318M in buybacks. Q4 guidance is $3.70\u2013$4.00B of revenue and EPS of $1.07\u2013$1.29, with a Q4 effective tax rate of about 13%.",
+      "title": "Cash is tight while factories get built"
+    }
+  ],
+  "ticker": "TXN",
+  "verdict": "Texas Instruments earned $1.36 billion on $4.15 billion of revenue as sales fell 8% from a year ago, with operating profit down 18% as Embedded Processing dropped 27%."
+}

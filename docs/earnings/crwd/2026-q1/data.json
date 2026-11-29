@@ -1,136 +1,135 @@
 {
   "company": "CrowdStrike",
   "flow": {
-    "costOfRevenueM": 342.277,
-    "grossProfitM": 1043.352,
-    "netIncomeM": 45.966,
-    "operatingIncomeM": -30.6,
+    "costOfRevenueM": 289.143,
+    "grossProfitM": 814.291,
+    "netIncomeM": -110.993,
+    "operatingIncomeM": -124.656,
     "opex": [
       {
-        "amountM": 488.674,
+        "amountM": 439.617,
         "name": "Sales & marketing",
-        "note": "Selling Falcon to enterprises \u2014 the biggest running cost."
+        "note": "Selling Falcon to enterprises \u2014 the biggest running cost, up 26% on the year."
       },
       {
-        "amountM": 408.326,
+        "amountM": 334.129,
         "name": "Research & development",
-        "note": "Building the Falcon platform and its AI defenses."
+        "note": "Building the Falcon platform and its AI defenses \u2014 up 42% on the year."
       },
       {
-        "amountM": 176.952,
+        "amountM": 165.201,
         "name": "General & administrative",
-        "note": "Running the company day to day."
+        "note": "Running the company day to day \u2014 up 59% on the year, including $38.7M of July 19 Incident costs."
       }
     ],
-    "otherIncomeM": 69.663,
-    "revenueM": 1385.629,
-    "taxM": -6.903
+    "otherIncomeM": 34.769,
+    "revenueM": 1103.434,
+    "taxM": 21.106
   },
   "follow100": [
     {
-      "amount": 95.32,
+      "amount": 95.23,
       "label": "Subscription"
     },
     {
-      "amount": 4.68,
+      "amount": 4.77,
       "label": "Professional services"
     },
     {
-      "amount": -24.7,
+      "amount": -26.2,
       "label": "Cost of revenue"
     },
     {
-      "amount": -35.27,
+      "amount": -39.84,
       "label": "Sales & marketing"
     },
     {
-      "amount": -29.47,
+      "amount": -30.28,
       "label": "Research & development"
     },
     {
-      "amount": -12.77,
+      "amount": -14.97,
       "label": "General & administrative"
     },
     {
-      "amount": 2.48,
+      "amount": 3.5,
       "label": "Net interest income"
     },
     {
-      "amount": 2.54,
-      "label": "Other income"
+      "amount": -0.35,
+      "label": "Other expense"
     },
     {
-      "amount": 0.5,
-      "label": "Tax benefit"
+      "amount": -1.91,
+      "label": "Tax"
     },
     {
-      "amount": 3.32,
-      "label": "Kept as profit"
+      "amount": -10.06,
+      "label": "Net loss"
     }
   ],
-  "follow100Note": "Rows add up with a small rounding difference.",
+  "follow100Note": "Rows add up with a small rounding difference. Kept as profit is negative \u2014 the quarter lost money, so each $100 of revenue ended $10.06 in the red.",
   "kpis": [
     {
       "label": "Revenue growth",
       "note": "vs a year ago",
-      "value": "+26%"
+      "value": "+20%"
     },
     {
       "label": "EPS (GAAP)",
-      "note": "vs $1.10 non-GAAP",
-      "value": "$0.11"
+      "note": "vs +$0.17 a year ago; $0.73 non-GAAP",
+      "value": "-$0.44"
     },
     {
       "label": "Net new ARR",
-      "note": "record; +32% YoY; ARR $5.51B, +24%",
-      "value": "$256M"
+      "note": "ARR $4.44B, +22% YoY",
+      "value": "$194M"
     },
     {
       "label": "Free cash flow",
-      "note": "a Q1 record",
-      "value": "$469M"
+      "note": "vs $323M a year ago; record operating cash flow $384M",
+      "value": "$279M"
     }
   ],
   "oneTimers": [
-    "Strategic investment gains, $36.4M: realized gains on investments held by the Falcon Funds, booked in other income. They are what turned an operating loss into a profit \u2014 but $18.2M of the gain belonged to outside investors in those funds (non-controlling interest), so only $27.8M of the $46.0M net income was attributable to CrowdStrike (GAAP EPS $0.11).",
-    "Share-based compensation and related employer payroll taxes, $317.6M (up from $265.6M a year ago): the largest non-GAAP add-back and the entire reason GAAP operating income is negative while non-GAAP is $325.7M. It is excluded from non-GAAP results, but it is a real cost \u2014 it dilutes existing shareholders.",
-    "Costs associated with the July 19 Incident, $18.1M (vs $39.7M a year ago): legal fees, remediation, sensor testing and related costs from the July 2024 outage, net of insurance receivables. Fading, but still recurring two years on. Excluded from non-GAAP results.",
-    "Amortization of acquired intangible assets, $12.4M (vs $7.6M a year ago): rising as acquisitions flow in. Excluded from non-GAAP results; it will recur for years as the acquired intangibles amortize.",
-    "Acquisition-related expenses, $7.6M: transaction and integration costs for SGNL (acquired Feb 20, 2026 for $627.9M cash) and Seraphic (remaining 90.6% acquired Feb 3, 2026). Excluded from non-GAAP results. The two deals added $886.6M of goodwill.",
-    "Four-for-one stock split: announced with these results; shareholders of record June 25, 2026 receive three extra shares per share held, with trading on a split-adjusted basis from July 2, 2026. It changes the share count, not the business."
+    "Share-based compensation and related employer payroll taxes, $271.6M (up from $197.7M a year ago): the largest non-GAAP add-back and the entire reason GAAP operating income is a $124.7M loss while non-GAAP operating income is $201.1M. It is excluded from non-GAAP results, but it is a real cost \u2014 it dilutes existing shareholders.",
+    "July 19 Incident costs, net, $39.7M (vs $0 a year ago): legal fees, remediation, sensor testing and related costs from the July 2024 outage, net of insurance receivables \u2014 mostly in general and administrative ($38.7M). A new charge this year; excluded from non-GAAP results.",
+    "Strategic plan related charges, $6.6M (vs $0 a year ago): in general and administrative; excluded from non-GAAP results.",
+    "Amortization of acquired intangible assets, $7.6M (vs $6.0M a year ago), and acquisition-related expenses, $0.5M (vs $2.6M a year ago): small, recurring non-GAAP add-backs as acquisitions flow in.",
+    "Strategic investment losses, $1.6M (vs a $6.9M gain a year ago): a small swing inside other income."
   ],
-  "otherDetail": "Interest income of $40.542M, less $6.116M of interest expense, plus $35.237M of other income (mostly $36.384M of gains on strategic investments) \u2014 net $69.663M. The tax line is a $6.903M benefit, not a charge.",
-  "periodEnd": "2026-04-30",
-  "quarterLabel": "Q1 FY27",
+  "otherDetail": "Interest income of $45.380M, less $6.715M of interest expense, plus other expense of $3.896M \u2014 net $34.769M. The tax line is a $21.106M charge on an $89.887M pre-tax loss, so the tax line deepened the loss instead of softening it. Net loss attributable to CrowdStrike was $110.207M after a $0.786M loss attributable to non-controlling interest.",
+  "periodEnd": "2025-04-30",
+  "quarterLabel": "Q1 FY26",
   "quarterSlug": "2026-q1",
-  "reportedDate": "2026-06-03",
-  "revenueYoY": "+26%",
+  "reportedDate": "2025-06-03",
+  "revenueYoY": "+20%",
   "segments": [
     {
-      "amountM": 1320.853,
+      "amountM": 1050.768,
       "name": "Subscription",
       "note": "The Falcon security platform, sold by subscription \u2014 95% of all revenue.",
-      "yoy": "+26%"
+      "yoy": "+20%"
     },
     {
-      "amountM": 64.776,
+      "amountM": 52.666,
       "name": "Professional services",
       "note": "Security experts for hire \u2014 incident response and setup help.",
-      "yoy": "+23%"
+      "yoy": "+8%"
     }
   ],
   "sources": [
     {
       "label": "Official earnings release (SEC EDGAR)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000022/crwd-20260603xex991.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552725000017/crwd-20250603xex991.htm"
     },
     {
       "label": "Form 8-K (SEC EDGAR)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000022/crwd-20260603.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552725000017/crwd-20250603.htm"
     },
     {
-      "label": "Form 10-Q for the quarter ended April 30, 2026 (SEC EDGAR)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000025/crwd-20260430.htm"
+      "label": "Form 10-Q for the quarter ended April 30, 2025 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552725000019/crwd-20250430.htm"
     },
     {
       "label": "CrowdStrike investor relations",
@@ -139,24 +138,24 @@
   ],
   "takeaways": [
     {
-      "stat": "$256M",
+      "stat": "$194M",
       "statColor": "#3d7bc8",
-      "text": "Net new ARR \u2014 new subscription value signed in the quarter \u2014 hit a record $256M, up 32%, taking total ARR to $5.51B (+24% YoY). Management raised full-year net new ARR growth guidance by 520 basis points to 27.7% at the midpoint. Adoption keeps deepening: 51% of customers now use six or more Falcon modules.",
-      "title": "Record new business"
+      "text": "Net new ARR \u2014 new subscription value signed in the quarter \u2014 was $193.8M, taking total ARR to $4.44B (+22% YoY). Subscription revenue grew 20% to $1.05B. Falcon Flex is the growth engine: accounts on Flex deals passed $3.2B in total deal value, up more than 6x year-over-year, and gross retention held at 97%. Customers keep consolidating on Falcon: 48% use six or more modules.",
+      "title": "New business held up"
     },
     {
-      "stat": "-$31M",
+      "stat": "-$125M",
       "statColor": "#b8443c",
-      "text": "The GAAP operating loss was $30.6M \u2014 much better than the $118.7M loss a year ago, but still a loss. Stock-based compensation of $317.6M is the whole gap: excluding it, operating income was $325.7M, a 24% margin. The profit is real; shareholders pay for it in dilution.",
-      "title": "Operations still lose money on a GAAP basis"
+      "text": "The GAAP operating loss was $124.7M, against a $6.9M profit a year ago \u2014 sales and marketing jumped 26% to $439.6M and R&D 42% to $334.1M. Stock-based compensation of $271.6M is the whole gap: excluding it and smaller add-backs, operating income was $201.1M, an 18% margin. The underlying profit is real; shareholders pay for it in dilution.",
+      "title": "Operations lost money on a GAAP basis"
     },
     {
-      "stat": "$469M",
+      "stat": "$384M",
       "statColor": "#3e8e5a",
-      "text": "Operating cash flow of $590.9M and free cash flow of $468.5M were both Q1 records \u2014 customers pay subscriptions upfront, so cash arrives long before the revenue is counted. Cash and equivalents still ended at $4.55B even after $881M spent on two acquisitions and $176M of buybacks, and the board approved a four-for-one stock split.",
-      "title": "Cash flow is the real story"
+      "text": "Operating cash flow of $384.1M was a Q1 record and free cash flow was $279.4M \u2014 customers pay subscriptions upfront, so cash arrives long before the revenue is counted \u2014 and cash ended at a record $4.61B, with a new $1B buyback authorized. But the $111.0M net loss was deepened by a $21.1M tax charge on a pre-tax loss. Non-GAAP EPS was $0.73; GAAP EPS was -$0.44.",
+      "title": "Cash flowed, but tax deepened the loss"
     }
   ],
   "ticker": "CRWD",
-  "verdict": "CrowdStrike grew revenue 26% to $1.39B and signed a record $256M of net new subscriptions, but the core business still lost $31M \u2014 $318M of stock pay ate the operating profit \u2014 and investment gains plus interest on its cash pile flipped the quarter to a $46M profit, only $28M of which belonged to CrowdStrike shareholders."
+  "verdict": "CrowdStrike grew revenue 20% to $1.10B and added $194M of net new subscriptions, but $272M of stock-based pay and $40M of July 2024 incident costs pushed the core business to a $125M operating loss \u2014 and a $21M tax charge on a pre-tax loss turned it into a $111M net loss, even as the business generated a record $384M of operating cash flow."
 }
