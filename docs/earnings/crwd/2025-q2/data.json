@@ -1,0 +1,168 @@
+{
+  "company": "CrowdStrike",
+  "flow": {
+    "costOfRevenueM": 237.401,
+    "costOfRevenueNote": "What it cost to deliver the Falcon platform \u2014 running the security cloud, plus support and services.",
+    "grossProfitM": 726.471,
+    "grossProfitNote": "Revenue left after direct costs \u2014 75.4% of revenue, the same margin as a year ago.",
+    "netIncomeM": 46.69,
+    "netIncomeNote": "The bottom line: $46.7M kept as profit, 4.8% of revenue \u2014 up from $8.5M a year ago. GAAP profit is held down because $200.9M of stock-based pay sits inside the costs above.",
+    "operatingIncomeM": 13.658,
+    "operatingIncomeNote": "A $13.7M operating profit \u2014 a 1.4% margin, after a $15.4M loss a year ago. Excluding stock-based pay and other items, it was $226.8M.",
+    "opex": [
+      {
+        "amountM": 355.471,
+        "name": "Sales & marketing",
+        "note": "Selling Falcon to enterprises \u2014 the biggest running cost, up from $282.9M a year ago."
+      },
+      {
+        "amountM": 250.908,
+        "name": "Research & development",
+        "note": "Building the Falcon platform and its AI defenses; up from $179.4M a year ago."
+      },
+      {
+        "amountM": 106.434,
+        "name": "General & administrative",
+        "note": "Running the company day to day; up from $101.8M a year ago."
+      }
+    ],
+    "otherIncomeM": 43.946,
+    "otherIncomeNote": "$51.5M of interest income on the cash pile, less $6.5M of interest expense and $1.0M of other expense, net.",
+    "revenueM": 963.872,
+    "revenueNote": "Money from Falcon subscriptions and professional services.",
+    "taxM": 10.914,
+    "taxNote": "A $10.9M tax provision on $57.6M of pre-tax income \u2014 an 18.9% effective rate."
+  },
+  "follow100": [
+    {
+      "amount": 95.27,
+      "label": "Subscription"
+    },
+    {
+      "amount": 4.73,
+      "label": "Professional services"
+    },
+    {
+      "amount": -24.63,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -36.88,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -26.03,
+      "label": "Research & development"
+    },
+    {
+      "amount": -11.04,
+      "label": "General & administrative"
+    },
+    {
+      "amount": 4.67,
+      "label": "Net interest income"
+    },
+    {
+      "amount": -0.11,
+      "label": "Other expense"
+    },
+    {
+      "amount": -1.13,
+      "label": "Tax"
+    },
+    {
+      "amount": 4.84,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference. Kept as profit is total net income of $46.7M; net income attributable to CrowdStrike was $47.0M, the $0.3M difference being a loss attributable to non-controlling interest.",
+  "footerNote": "Revenue up 32% to $964M; net income $47M.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago; subscription revenue up 33%",
+      "value": "+32%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $0.03 a year ago; $1.04 non-GAAP",
+      "value": "$0.19"
+    },
+    {
+      "label": "Net new ARR",
+      "note": "ARR $3.86B, +32% YoY",
+      "value": "$218M"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "record Q2; vs $189M a year ago",
+      "value": "$272M"
+    }
+  ],
+  "oneTimers": [
+    "Share-based compensation, $200.9M (up from $164.8M a year ago): the largest non-GAAP add-back and the main reason GAAP operating income is $13.7M while non-GAAP operating income is $226.8M. It is excluded from non-GAAP results, but it is a real cost \u2014 it dilutes existing shareholders.",
+    "Channel File 291 Incident costs, $5.1M: legal fees, remediation, sensor testing and related costs from the July 19, 2024 outage \u2014 the first incident costs in these results, spread across sales and marketing ($3.1M), R&D ($1.0M) and G&A ($1.0M). Excluded from non-GAAP results. Guidance also bakes in about $30M of subscription revenue impact per remaining quarter this year from the customer commitment package offered after the outage.",
+    "Amortization of acquired intangible assets, $6.3M (vs $4.1M a year ago), and acquisition-related expenses, $0.5M: small, recurring non-GAAP add-backs as acquisitions flow in."
+  ],
+  "otherDetail": "Interest income of $51.526M, less $6.549M of interest expense and $1.031M of other expense, net \u2014 $43.946M. Total net income of $46.690M includes a $0.323M loss attributable to non-controlling interest; net income attributable to CrowdStrike was $47.013M.",
+  "periodEnd": "2024-07-31",
+  "pngFooterNote": "Revenue grew 32% to $964M in the outage quarter.",
+  "quarterLabel": "Q2 FY25",
+  "quarterSlug": "2025-q2",
+  "reportedDate": "2024-08-28",
+  "revenueYoY": "+32%",
+  "segments": [
+    {
+      "amountM": 918.257,
+      "name": "Subscription",
+      "note": "The Falcon security platform, sold by subscription \u2014 95% of all revenue; up 33% YoY. Subscription gross profit was $718.3M, a 78% margin.",
+      "yoy": "+33%"
+    },
+    {
+      "amountM": 45.615,
+      "name": "Professional services",
+      "note": "Security experts for hire \u2014 incident response and setup help; up 10% YoY. Gross profit was $8.1M, an 18% margin.",
+      "yoy": "+10%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552724000017/crwd-20240828xex991.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552724000017/crwd-20240828.htm"
+    },
+    {
+      "label": "Q2 FY25 Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552724000020/crwd-20240731.htm"
+    },
+    {
+      "label": "CrowdStrike investor relations",
+      "url": "https://ir.crowdstrike.com"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$3.86B",
+      "statColor": "#3d7bc8",
+      "text": "Ending ARR grew 32% to $3.86B, with $217.6M of net new ARR in the quarter, and total revenue grew 32% to $963.9M \u2014 subscription revenue up 33% to $918.3M. LogScale Next-Gen SIEM, Identity Protection and Cloud Security together passed $1B in ending ARR. Module adoption kept climbing: 65% of customers use five or more modules.",
+      "title": "Growth held up through the outage"
+    },
+    {
+      "stat": "$5.1M",
+      "statColor": "#b8443c",
+      "text": "The July 19 outage's first bill is small so far: $5.1M of Channel File 291 Incident costs \u2014 legal fees, remediation and sensor testing \u2014 sits inside operating expenses. The bigger cost is ahead: guidance includes about $30M of subscription revenue impact in each remaining quarter this year from the customer commitment package, plus a high-single-digit millions hit to professional services in the second half.",
+      "title": "The outage's first bill, with more to come"
+    },
+    {
+      "stat": "$272M",
+      "statColor": "#3e8e5a",
+      "text": "Operating cash flow of $326.6M and free cash flow of $272.2M were both Q2 records, and cash ended at $4.04B \u2014 customers pay subscriptions upfront, so cash arrives long before the revenue is counted. GAAP operating income swung to a $13.7M profit from a $15.4M loss a year ago, while non-GAAP operating income was $226.8M, a 24% margin. The $213M gap is mostly $200.9M of stock-based pay.",
+      "title": "Cash piled up while profit returned"
+    }
+  ],
+  "ticker": "CRWD",
+  "verdict": "CrowdStrike grew revenue 32% to $964 million and returned to a GAAP operating profit in the quarter of the July 19 outage, booking $5 million of incident costs so far and warning of about $30 million a quarter in customer incentives to come."
+}
