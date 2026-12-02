@@ -1,0 +1,4669 @@
+{
+  "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; only the publicly verifiable names - the full list is paywalled) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Raw collections live in startups-data/.",
+  "updated": "2026-12-01",
+  "startups": [
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "category": "AI research & foundation models",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "An AI research company behind Claude, a family of AI assistants used for writing, analysis, coding and business workflows.",
+      "blurbShort": "An AI research company behind Claude, a family of AI assistants used for writing, analysis, coding and business…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 1
+        },
+        {
+          "id": "linkedin",
+          "rank": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "category": "Foundation Models",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Builds large language models and multimodal AI, with code generation tools and an API platform.",
+      "blurbShort": "Builds large language models and multimodal AI, with code generation tools and an API platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 2
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Databricks",
+      "slug": "databricks",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A data and AI company that puts models next to enterprise data.",
+      "blurbShort": "A data and AI company that puts models next to enterprise data.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 3
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of an online financial infrastructure platform designed to accept payments, grow revenue, and accelerate new business opportunities.",
+      "blurbShort": "Developer of an online financial infrastructure platform designed to accept payments, grow revenue, and accelerate…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 4
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Waymo",
+      "slug": "waymo",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of self-driving technology designed to offer on-demand riding services that make it convenient for people and things to move around.",
+      "blurbShort": "Developer of self-driving technology designed to offer on-demand riding services that make it convenient for people…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Cognition",
+      "slug": "cognition",
+      "category": "AI software engineering",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Maker of Devin, an autonomous AI software engineer that can independently build and deploy applications, fix bugs and complete engineering tasks.",
+      "blurbShort": "Maker of Devin, an autonomous AI software engineer that can independently build and deploy applications, fix bugs and…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 6
+        },
+        {
+          "id": "linkedin",
+          "rank": 23
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Anduril",
+      "slug": "anduril",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Builds autonomous defense systems and command-and-control software.",
+      "blurbShort": "Builds autonomous defense systems and command-and-control software.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 7
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Ramp",
+      "slug": "ramp",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Smart financial infrastructure that helps companies save time and money on every dollar they spend.",
+      "blurbShort": "Smart financial infrastructure that helps companies save time and money on every dollar they spend.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 8
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Fireworks",
+      "slug": "fireworks",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An inference platform for serving open and custom AI models — a platform for specialized intelligence.",
+      "blurbShort": "An inference platform for serving open and custom AI models — a platform for specialized intelligence.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 9
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "ElevenLabs",
+      "slug": "elevenlabs",
+      "category": "Voice AI & generative audio",
+      "hq": "New York City and London",
+      "founded": null,
+      "website": null,
+      "blurb": "Builds generative audio tools that can create, clone, dub and translate voices, and power conversational voice agents.",
+      "blurbShort": "Builds generative audio tools that can create, clone, dub and translate voices, and power conversational voice agents.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 10
+        },
+        {
+          "id": "linkedin",
+          "rank": 8
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Baseten",
+      "slug": "baseten",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Runs inference, training, and execution on one platform, helping companies build durable intelligence and run AI models at scale.",
+      "blurbShort": "Runs inference, training, and execution on one platform, helping companies build durable intelligence and run AI…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 11
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Canva",
+      "slug": "canva",
+      "category": "Creative AI",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI-powered visual communication platform.",
+      "blurbShort": "An AI-powered visual communication platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 12
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Applied Intuition",
+      "slug": "applied-intuition",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of an autonomous vehicle platform designed for simulation, validation, and deployment of advanced driver-assistance and automated driving systems.",
+      "blurbShort": "Developer of an autonomous vehicle platform designed for simulation, validation, and deployment of advanced…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 13
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Isomorphic Labs",
+      "slug": "isomorphic-labs",
+      "category": "Biotech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A digital biology company intended to redefine drug discovery with the power of artificial intelligence.",
+      "blurbShort": "A digital biology company intended to redefine drug discovery with the power of artificial intelligence.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 14
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Mercor",
+      "slug": "mercor",
+      "category": "AI training data & expert marketplace",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Runs a marketplace that recruits, vets and pays human experts — like doctors, lawyers and bankers — to create the training data and evaluations AI labs use to improve their models.",
+      "blurbShort": "Runs a marketplace that recruits, vets and pays human experts — like doctors, lawyers and bankers — to create the…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 15
+        },
+        {
+          "id": "linkedin",
+          "rank": 2
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Fal",
+      "slug": "fal",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A generative media infrastructure platform.",
+      "blurbShort": "A generative media infrastructure platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 16
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Sierra",
+      "slug": "sierra",
+      "category": "AI customer-service agents",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Builds AI agents for large companies that handle customer-service tasks like processing returns, refinancing mortgages and managing insurance claims.",
+      "blurbShort": "Builds AI agents for large companies that handle customer-service tasks like processing returns, refinancing…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 17
+        },
+        {
+          "id": "linkedin",
+          "rank": 10
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "ClickHouse",
+      "slug": "clickhouse",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of an online analytical processing database management system designed to generate analytical reports using SQL queries.",
+      "blurbShort": "Developer of an online analytical processing database management system designed to generate analytical reports using…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 18
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Perplexity",
+      "slug": "perplexity",
+      "category": "AI search",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "An AI-powered search engine that answers questions conversationally and links back to the original sources it cites.",
+      "blurbShort": "An AI-powered search engine that answers questions conversationally and links back to the original sources it cites.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 19
+        },
+        {
+          "id": "linkedin",
+          "rank": 3
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Modal",
+      "slug": "modal",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A serverless GPU cloud for AI inference and training.",
+      "blurbShort": "A serverless GPU cloud for AI inference and training.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 20
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Thinking Machines Lab",
+      "slug": "thinking-machines-lab",
+      "category": "AI research",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "An AI research and product company founded by former OpenAI CTO Mira Murati, maker of the open-weights AI model Inkling.",
+      "blurbShort": "An AI research and product company founded by former OpenAI CTO Mira Murati, maker of the open-weights AI model…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 21
+        },
+        {
+          "id": "linkedin",
+          "rank": 11
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Crusoe",
+      "slug": "crusoe",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A vertically integrated AI infrastructure provider.",
+      "blurbShort": "A vertically integrated AI infrastructure provider.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 22
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Together AI",
+      "slug": "together-ai",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Provides AI model training and inference.",
+      "blurbShort": "Provides AI model training and inference.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 23
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Physical Intelligence",
+      "slug": "physical-intelligence",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of AI software designed to use learning algorithms to create robots.",
+      "blurbShort": "Developer of AI software designed to use learning algorithms to create robots.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 24
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Reflection",
+      "slug": "reflection",
+      "category": "AI models",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "Develops open-weight AI models and software that businesses and governments can inspect, customize and deploy on their own infrastructure.",
+      "blurbShort": "Develops open-weight AI models and software that businesses and governments can inspect, customize and deploy on…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 25
+        },
+        {
+          "id": "linkedin",
+          "rank": 50
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Skild",
+      "slug": "skild",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of a foundation model for robotics.",
+      "blurbShort": "Developer of a foundation model for robotics.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 26
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Notion",
+      "slug": "notion",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI context system for all your docs, projects, meetings and agents.",
+      "blurbShort": "An AI context system for all your docs, projects, meetings and agents.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 27
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Lovable",
+      "slug": "lovable",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A software creation platform.",
+      "blurbShort": "A software creation platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 28
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Vercel",
+      "slug": "vercel",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An agentic infrastructure platform.",
+      "blurbShort": "An agentic infrastructure platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 29
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Helsing",
+      "slug": "helsing",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of artificial intelligence-driven autonomous systems and defense hardware designed for protecting democratic nations.",
+      "blurbShort": "Developer of artificial intelligence-driven autonomous systems and defense hardware designed for protecting…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 30
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Supabase",
+      "slug": "supabase",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of an open-source backend platform designed to help developers build and manage applications.",
+      "blurbShort": "Developer of an open-source backend platform designed to help developers build and manage applications.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 31
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Mistral",
+      "slug": "mistral",
+      "category": "Foundation Models",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An enterprise AI platform with open-weight models.",
+      "blurbShort": "An enterprise AI platform with open-weight models.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 32
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Prometheus",
+      "slug": "prometheus",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of artificial intelligence tools designed to support real-world, hands-on tasks.",
+      "blurbShort": "Developer of artificial intelligence tools designed to support real-world, hands-on tasks.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 33
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Temporal",
+      "slug": "temporal",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Provides durable workflow orchestration for applications and agents.",
+      "blurbShort": "Provides durable workflow orchestration for applications and agents.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 34
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Shield AI",
+      "slug": "shield-ai",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A defense technology company intended to restructure battlefields and commercial aviation with autonomous systems.",
+      "blurbShort": "A defense technology company intended to restructure battlefields and commercial aviation with autonomous systems.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 35
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Lambda",
+      "slug": "lambda",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A GPU cloud for AI training and inference.",
+      "blurbShort": "A GPU cloud for AI training and inference.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 36
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Safe Superintelligence",
+      "slug": "safe-superintelligence",
+      "category": "Foundation Models",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI research laboratory developing foundational model architectures designed for the secure development of superhuman intelligence.",
+      "blurbShort": "An AI research laboratory developing foundational model architectures designed for the secure development of…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 37
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Fluidstack",
+      "slug": "fluidstack",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI cloud providing large-scale GPU clusters for frontier labs.",
+      "blurbShort": "An AI cloud providing large-scale GPU clusters for frontier labs.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 38
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Harvey",
+      "slug": "harvey",
+      "category": "Legal AI",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "An AI platform that automates legal work such as research, due diligence and contract drafting, used by most of the largest U.S. law firms.",
+      "blurbShort": "An AI platform that automates legal work such as research, due diligence and contract drafting, used by most of the…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 39
+        },
+        {
+          "id": "linkedin",
+          "rank": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Instinct",
+      "slug": "instinct",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A personal assistant for everyday life.",
+      "blurbShort": "A personal assistant for everyday life.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 40
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Saronic",
+      "slug": "saronic",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Maker of autonomous surface vessels.",
+      "blurbShort": "Maker of autonomous surface vessels.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 41
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Nscale",
+      "slug": "nscale",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of AI infrastructure and cloud computing platforms intended to support artificial intelligence workloads.",
+      "blurbShort": "Developer of AI infrastructure and cloud computing platforms intended to support artificial intelligence workloads.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 42
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Zipline",
+      "slug": "zipline",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An autonomous delivery company.",
+      "blurbShort": "An autonomous delivery company.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 43
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "OpenEvidence",
+      "slug": "openevidence",
+      "category": "Healthcare AI",
+      "hq": "Miami",
+      "founded": null,
+      "website": null,
+      "blurb": "A search platform — often called “ChatGPT for doctors” — that helps physicians answer clinical questions using peer-reviewed medical research.",
+      "blurbShort": "A search platform — often called “ChatGPT for doctors” — that helps physicians answer clinical questions using…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 44
+        },
+        {
+          "id": "linkedin",
+          "rank": 6
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Legora",
+      "slug": "legora",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI operating system for legal work.",
+      "blurbShort": "An AI operating system for legal work.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 45
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Atoms",
+      "slug": "atoms",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of industrial automation systems designed to digitize and automate operations across physical industries.",
+      "blurbShort": "Developer of industrial automation systems designed to digitize and automate operations across physical industries.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 46
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Replit",
+      "slug": "replit",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An agentic software creation platform for anyone to build anything without learning code.",
+      "blurbShort": "An agentic software creation platform for anyone to build anything without learning code.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 47
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Handshake",
+      "slug": "handshake",
+      "category": "AI Data & Evaluation",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI recruiting platform.",
+      "blurbShort": "An AI recruiting platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 48
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "VAST Data",
+      "slug": "vast-data",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A data platform for AI factories.",
+      "blurbShort": "A data platform for AI factories.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 49
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Cyera",
+      "slug": "cyera",
+      "category": "Data security",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "Helps companies find and classify sensitive data across cloud systems, SaaS apps and databases, and track and control how that data is used.",
+      "blurbShort": "Helps companies find and classify sensitive data across cloud systems, SaaS apps and databases, and track and control…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 50
+        },
+        {
+          "id": "linkedin",
+          "rank": 30
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Cohere",
+      "slug": "cohere",
+      "category": "Foundation Models",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A sovereign enterprise AI platform.",
+      "blurbShort": "A sovereign enterprise AI platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 51
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "TypeSafe AI",
+      "slug": "typesafe-ai",
+      "category": "Foundation Models",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Builds typed probabilistic decision models for automation.",
+      "blurbShort": "Builds typed probabilistic decision models for automation.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 52
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Rippling",
+      "slug": "rippling",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI-native workforce management company.",
+      "blurbShort": "An AI-native workforce management company.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 53
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Skydio",
+      "slug": "skydio",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Maker of autonomous AI drones.",
+      "blurbShort": "Maker of autonomous AI drones.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 54
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "slug": "figure",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of humanoid robots designed to address drastic labor shortages and reduce the number of workers in unsafe jobs.",
+      "blurbShort": "Developer of humanoid robots designed to address drastic labor shortages and reduce the number of workers in unsafe…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 55
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Abnormal AI",
+      "slug": "abnormal-ai",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Stops cybercrime with behavioral AI.",
+      "blurbShort": "Stops cybercrime with behavioral AI.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 56
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Etched",
+      "slug": "etched",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Builds frontier inference clusters.",
+      "blurbShort": "Builds frontier inference clusters.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 57
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Higgsfield",
+      "slug": "higgsfield",
+      "category": "Creative AI",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of an AI-driven video creation platform intended for cinematic content generation and editing purposes.",
+      "blurbShort": "Developer of an AI-driven video creation platform intended for cinematic content generation and editing purposes.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 58
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Wayve",
+      "slug": "wayve",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Develops end-to-end embodied AI for autonomous driving.",
+      "blurbShort": "Develops end-to-end embodied AI for autonomous driving.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 59
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Abridge",
+      "slug": "abridge",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI-native clinician intelligence platform for every moment of care.",
+      "blurbShort": "An AI-native clinician intelligence platform for every moment of care.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 60
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Grafana",
+      "slug": "grafana",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An agentic open observability platform.",
+      "blurbShort": "An agentic open observability platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 61
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Decagon",
+      "slug": "decagon",
+      "category": "AI customer service",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Builds AI agents that automate customer-service workflows, including processing refunds, cancelling subscriptions and ordering replacement cards.",
+      "blurbShort": "Builds AI agents that automate customer-service workflows, including processing refunds, cancelling subscriptions and…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 62
+        },
+        {
+          "id": "linkedin",
+          "rank": 14
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Turbopuffer",
+      "slug": "turbopuffer",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of a serverless vector database designed for the technology and data storage industries.",
+      "blurbShort": "Developer of a serverless vector database designed for the technology and data storage industries.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 63
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Suno",
+      "slug": "suno",
+      "category": "Creative AI",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI music platform.",
+      "blurbShort": "An AI music platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 64
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Exa",
+      "slug": "exa",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of an artificial intelligence-powered search engine designed to perform web searches at a large scale.",
+      "blurbShort": "Developer of an artificial intelligence-powered search engine designed to perform web searches at a large scale.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 65
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Cribl",
+      "slug": "cribl",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI platform for telemetry data.",
+      "blurbShort": "An AI platform for telemetry data.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 66
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Fractile",
+      "slug": "fractile",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of artificial intelligence processor chips and computing hardware systems designed to accelerate inference execution for frontier models.",
+      "blurbShort": "Developer of artificial intelligence processor chips and computing hardware systems designed to accelerate inference…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 67
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "EliseAI",
+      "slug": "eliseai",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Uses AI to automate housing and healthcare.",
+      "blurbShort": "Uses AI to automate housing and healthcare.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 68
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Positron AI",
+      "slug": "positron-ai",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Builds memory-first inference hardware for transformer models.",
+      "blurbShort": "Builds memory-first inference hardware for transformer models.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 69
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Runway AI",
+      "slug": "runway-ai",
+      "category": "Creative AI",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI research company building foundational research models and tools to create multimodal simulators.",
+      "blurbShort": "An AI research company building foundational research models and tools to create multimodal simulators.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 70
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "MatX",
+      "slug": "matx",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Manufacturer of computer chips intended to build a computing platform for artificial general intelligence.",
+      "blurbShort": "Manufacturer of computer chips intended to build a computing platform for artificial general intelligence.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 71
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Wonderful",
+      "slug": "wonderful",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of an artificial intelligence operating system designed to help large enterprises implement artificial intelligence across business processes.",
+      "blurbShort": "Developer of an artificial intelligence operating system designed to help large enterprises implement artificial…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 72
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Factory",
+      "slug": "factory",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A self-improving software development platform.",
+      "blurbShort": "A self-improving software development platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 73
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "DensityAI",
+      "slug": "densityai",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of artificial intelligence computing infrastructure intended to provide inference for frontier models.",
+      "blurbShort": "Developer of artificial intelligence computing infrastructure intended to provide inference for frontier models.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 74
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Glean",
+      "slug": "glean",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An enterprise AI platform.",
+      "blurbShort": "An enterprise AI platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 75
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Halter",
+      "slug": "halter",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of a livestock management software designed to monitor, manage and optimize pasture-based farming operations.",
+      "blurbShort": "Developer of a livestock management software designed to monitor, manage and optimize pasture-based farming…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 76
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Arena",
+      "slug": "arena",
+      "category": "AI Data & Evaluation",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI evaluation platform.",
+      "blurbShort": "An AI evaluation platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 77
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Parallel",
+      "slug": "parallel",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Web research infrastructure for AI.",
+      "blurbShort": "Web research infrastructure for AI.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 78
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "LangChain",
+      "slug": "langchain",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of a language model framework designed to power applications that integrate with other sources of data and interact with their environment.",
+      "blurbShort": "Developer of a language model framework designed to power applications that integrate with other sources of data and…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 79
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Granola",
+      "slug": "granola",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI notepad for back-to-back meetings that captures what matters and connects it to your teams' apps and AI tools.",
+      "blurbShort": "An AI notepad for back-to-back meetings that captures what matters and connects it to your teams' apps and AI tools.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 80
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Black Forest Labs",
+      "slug": "black-forest-labs",
+      "category": "Foundation Models",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Creator of FLUX, frontier visual intelligence models.",
+      "blurbShort": "Creator of FLUX, frontier visual intelligence models.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 81
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Rogo",
+      "slug": "rogo",
+      "category": "Finance AI",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "An AI platform that helps investment banks, private equity firms and other financial institutions automate work like preparing pitchbooks and running competitive analyses.",
+      "blurbShort": "An AI platform that helps investment banks, private equity firms and other financial institutions automate work like…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 82
+        },
+        {
+          "id": "linkedin",
+          "rank": 33
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Profound",
+      "slug": "profound",
+      "category": "Marketing & AI search optimization",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "A marketing platform that helps brands understand and improve how their content shows up in AI-powered searches like ChatGPT, Perplexity and Claude.",
+      "blurbShort": "A marketing platform that helps brands understand and improve how their content shows up in AI-powered searches like…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 83
+        },
+        {
+          "id": "linkedin",
+          "rank": 17
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Gamma",
+      "slug": "gamma",
+      "category": "Creative AI",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of an artificial intelligence (AI)-based presentation tool designed for enterprise collaboration.",
+      "blurbShort": "Developer of an artificial intelligence (AI)-based presentation tool designed for enterprise collaboration.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 84
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Generalist",
+      "slug": "generalist",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Building general intelligence for the physical world.",
+      "blurbShort": "Building general intelligence for the physical world.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 85
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Periodic Labs",
+      "slug": "periodic-labs",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Operator of an AI-driven scientific research platform intended to create autonomous AI scientists and laboratories.",
+      "blurbShort": "Operator of an AI-driven scientific research platform intended to create autonomous AI scientists and laboratories.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 86
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Flapping Airplanes",
+      "slug": "flapping-airplanes",
+      "category": "Foundation Models",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Operator of a foundational artificial intelligence research laboratory intended to develop data-efficient models.",
+      "blurbShort": "Operator of a foundational artificial intelligence research laboratory intended to develop data-efficient models.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 87
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Chai Discovery",
+      "slug": "chai-discovery",
+      "category": "Biotech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Builds AI models for molecular design and drug discovery, used by the world's leading pharmaceutical companies.",
+      "blurbShort": "Builds AI models for molecular design and drug discovery, used by the world's leading pharmaceutical companies.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 88
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "DriveNets",
+      "slug": "drivenets",
+      "category": "Compute & Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Provides AI and telco networking infrastructure.",
+      "blurbShort": "Provides AI and telco networking infrastructure.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 89
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Upwind",
+      "slug": "upwind",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A cloud and AI security platform.",
+      "blurbShort": "A cloud and AI security platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 90
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Mind Robotics",
+      "slug": "mind-robotics",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Manufactures AI-driven robotic systems designed for industrial optimisation and operational transformation.",
+      "blurbShort": "Manufactures AI-driven robotic systems designed for industrial optimisation and operational transformation.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 91
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "n8n",
+      "slug": "n8n",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of a workflow automation platform designed to integrate applications to create tasks and activities.",
+      "blurbShort": "Developer of a workflow automation platform designed to integrate applications to create tasks and activities.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 92
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "EvenUp",
+      "slug": "evenup",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "AI for personal injury law.",
+      "blurbShort": "AI for personal injury law.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 93
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Applied Compute",
+      "slug": "applied-compute",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Unifies training, inference, and continuous improvement on one platform, so enterprises can turn their data into intelligence that improves with use.",
+      "blurbShort": "Unifies training, inference, and continuous improvement on one platform, so enterprises can turn their data into…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 94
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Synthesia",
+      "slug": "synthesia",
+      "category": "Creative AI",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI video platform for business.",
+      "blurbShort": "An AI video platform for business.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 95
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Serval",
+      "slug": "serval",
+      "category": "IT automation AI",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Uses AI agents to automate routine IT work like help-desk requests, employee onboarding and managing access to apps and devices.",
+      "blurbShort": "Uses AI agents to automate routine IT work like help-desk requests, employee onboarding and managing access to apps…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 96
+        },
+        {
+          "id": "linkedin",
+          "rank": 46
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Render",
+      "slug": "render",
+      "category": "Developer Platforms",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "An AI-native cloud platform.",
+      "blurbShort": "An AI-native cloud platform.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 97
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Clay",
+      "slug": "clay",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Developer of an artificial intelligence platform designed to grow companies.",
+      "blurbShort": "Developer of an artificial intelligence platform designed to grow companies.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 98
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Bedrock Robotics",
+      "slug": "bedrock-robotics",
+      "category": "Physical World",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Maker of autonomous construction equipment and heavy machinery.",
+      "blurbShort": "Maker of autonomous construction equipment and heavy machinery.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 99
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "Simile",
+      "slug": "simile",
+      "category": "AI Applications",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A research and product lab building foundation models of human behavior to help companies make better decisions by simulating how their customers will respond to change.",
+      "blurbShort": "A research and product lab building foundation models of human behavior to help companies make better decisions by…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "ai100",
+          "rank": 100
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
+          "url": "https://ai100.newcomer.co/"
+        }
+      ]
+    },
+    {
+      "name": "EPIA NEURO",
+      "slug": "epia-neuro",
+      "category": "Neurotechnology & brain-computer interfaces",
+      "hq": "Alameda, California",
+      "founded": null,
+      "website": null,
+      "blurb": "Building a brain-computer interface designed to help stroke survivors restore motor control.",
+      "blurbShort": "Building a brain-computer interface designed to help stroke survivors restore motor control.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 4
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Function Health",
+      "slug": "function-health",
+      "category": "Consumer health & diagnostics",
+      "hq": "Austin, Texas",
+      "founded": null,
+      "website": null,
+      "blurb": "A membership health platform giving members access to more than 160 lab tests, imaging and ongoing health insights focused on early detection.",
+      "blurbShort": "A membership health platform giving members access to more than 160 lab tests, imaging and ongoing health insights…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 7
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Fora Travel",
+      "slug": "fora-travel",
+      "category": "Travel",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "A modern travel agency platform that helps travelers book personalized trips and lets individuals earn as independent travel advisors.",
+      "blurbShort": "A modern travel agency platform that helps travelers book personalized trips and lets individuals earn as independent…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 9
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Feastables",
+      "slug": "feastables",
+      "category": "Consumer food brand",
+      "hq": "Chicago",
+      "founded": null,
+      "website": null,
+      "blurb": "A snack brand co-founded by YouTube star MrBeast, selling chocolate bars and other snacks made with simple ingredients.",
+      "blurbShort": "A snack brand co-founded by YouTube star MrBeast, selling chocolate bars and other snacks made with simple…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 12
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Solace",
+      "slug": "solace",
+      "category": "Healthcare navigation",
+      "hq": "Redwood City, California",
+      "founded": null,
+      "website": null,
+      "blurb": "Matches patients with dedicated healthcare advocates who help them schedule care and sort out insurance denials and billing errors.",
+      "blurbShort": "Matches patients with dedicated healthcare advocates who help them schedule care and sort out insurance denials and…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 13
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Comfrt",
+      "slug": "comfrt",
+      "category": "Apparel & consumer brand",
+      "hq": "Miami",
+      "founded": null,
+      "website": null,
+      "blurb": "A direct-to-consumer apparel brand best known for oversized loungewear and weighted hoodies and blankets designed for comfort and relaxation.",
+      "blurbShort": "A direct-to-consumer apparel brand best known for oversized loungewear and weighted hoodies and blankets designed for…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 15
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Corgi",
+      "slug": "corgi",
+      "category": "Insurance",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "An insurance carrier built for startups and small businesses, combining underwriting, policy management and claims into one platform.",
+      "blurbShort": "An insurance carrier built for startups and small businesses, combining underwriting, policy management and claims…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 16
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Wispr Flow",
+      "slug": "wispr-flow",
+      "category": "Voice AI & productivity",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "A voice-to-text tool and notetaker that turns speech into polished written text across apps, adapting to each user's vocabulary and style.",
+      "blurbShort": "A voice-to-text tool and notetaker that turns speech into polished written text across apps, adapting to each user's…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 18
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Nebulock",
+      "slug": "nebulock",
+      "category": "Cybersecurity",
+      "hq": "Boston",
+      "founded": null,
+      "website": null,
+      "blurb": "A cybersecurity platform that proactively hunts for threats across a company's endpoints, identities and cloud systems rather than waiting for alerts.",
+      "blurbShort": "A cybersecurity platform that proactively hunts for threats across a company's endpoints, identities and cloud…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 19
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Basic Capital",
+      "slug": "basic-capital",
+      "category": "Fintech & retirement",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "A retirement platform offering modernized 401(k) and IRA plans, including a financing model that adds $4 for every $1 a saver contributes.",
+      "blurbShort": "A retirement platform offering modernized 401(k) and IRA plans, including a financing model that adds $4 for every $1…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 20
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Midi Health",
+      "slug": "midi-health",
+      "category": "Women's health",
+      "hq": "Palo Alto, California",
+      "founded": null,
+      "website": null,
+      "blurb": "A virtual healthcare clinic focused on women's midlife health, providing care from perimenopause to weight management.",
+      "blurbShort": "A virtual healthcare clinic focused on women's midlife health, providing care from perimenopause to weight management.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 21
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Rillet",
+      "slug": "rillet",
+      "category": "Accounting software & ERP",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Makes AI-powered accounting software that keeps financial records updated in real time and automates workflows like revenue recognition so companies close their books faster.",
+      "blurbShort": "Makes AI-powered accounting software that keeps financial records updated in real time and automates workflows like…",
+      "story": null,
+      "facts": [
+        "Founded by Nicolas Kopp (CEO), Stelios Modes. Lead investors: Andreessen Horowitz, Creandum, First Round Capital, ICONIQ, Sequoia Capital. Raised $110M; valued at $500M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 22
+        },
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        },
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Listen Labs",
+      "slug": "listen-labs",
+      "category": "Market research AI",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "A user-research platform that automates interviews with its 50 million participants so companies can test products, marketing and customer experiences at scale.",
+      "blurbShort": "A user-research platform that automates interviews with its 50 million participants so companies can test products,…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 24
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Actively",
+      "slug": "actively",
+      "category": "Sales AI",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "Assigns an AI sales agent to every account in a company's market to spot buying signals and tell sales reps what to do next.",
+      "blurbShort": "Assigns an AI sales agent to every account in a company's market to spot buying signals and tell sales reps what to…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 25
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Vacation Inc.",
+      "slug": "vacation-inc",
+      "category": "Consumer brand & sunscreen",
+      "hq": "Miami",
+      "founded": null,
+      "website": null,
+      "blurb": "A sunscreen brand known for nostalgia-inspired products built around the goal of making sunscreen fun.",
+      "blurbShort": "A sunscreen brand known for nostalgia-inspired products built around the goal of making sunscreen fun.",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 26
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Loop",
+      "slug": "loop",
+      "category": "Logistics & freight software",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "A platform that brings fragmented shipping information together so companies can audit freight invoices, pay carriers and track transportation spending.",
+      "blurbShort": "A platform that brings fragmented shipping information together so companies can audit freight invoices, pay carriers…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 27
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Lila Sciences",
+      "slug": "lila-sciences",
+      "category": "AI scientific discovery",
+      "hq": "Cambridge, Massachusetts",
+      "founded": null,
+      "website": null,
+      "blurb": "Building AI that can generate scientific ideas, test them in automated labs and learn from the results — already used to find promising new materials for green hydrogen much faster than traditional research.",
+      "blurbShort": "Building AI that can generate scientific ideas, test them in automated labs and learn from the results — already used…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 28
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Nourish",
+      "slug": "nourish",
+      "category": "Telehealth & nutrition",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "Connects patients with registered dietitians for virtual nutrition care, billed through insurance so most patients pay nothing out of pocket.",
+      "blurbShort": "Connects patients with registered dietitians for virtual nutrition care, billed through insurance so most patients…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 29
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "AfterQuery",
+      "slug": "afterquery",
+      "category": "AI training data",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Helps AI companies fine-tune and improve their models using training data created by human experts like doctors, lawyers and coders.",
+      "blurbShort": "Helps AI companies fine-tune and improve their models using training data created by human experts like doctors,…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 31
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Phantom",
+      "slug": "phantom",
+      "category": "Crypto wallet",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "A cryptocurrency wallet that lets its more than 22 million users store, trade and send digital assets across multiple blockchain networks.",
+      "blurbShort": "A cryptocurrency wallet that lets its more than 22 million users store, trade and send digital assets across multiple…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 32
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Qualified Health",
+      "slug": "qualified-health",
+      "category": "Healthcare AI platform",
+      "hq": "Palo Alto, California",
+      "founded": null,
+      "website": null,
+      "blurb": "A platform and public benefit corporation that gives health systems a shared foundation to safely deploy, manage and scale AI across clinical and administrative workflows.",
+      "blurbShort": "A platform and public benefit corporation that gives health systems a shared foundation to safely deploy, manage and…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 34
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Tenex",
+      "slug": "tenex",
+      "category": "AI consulting & services",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "A consultancy co-founded by Morning Brew's Alex Lieberman that helps companies become AI-native, with subscription engineering teams that bill for features shipped rather than hours worked.",
+      "blurbShort": "A consultancy co-founded by Morning Brew's Alex Lieberman that helps companies become AI-native, with subscription…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 35
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Parallel Web Systems",
+      "slug": "parallel-web-systems",
+      "category": "AI infrastructure & web search",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Founded by former Twitter CEO Parag Agrawal, it builds web-search infrastructure that lets AI agents retrieve and analyze information from the web for research and other complex tasks.",
+      "blurbShort": "Founded by former Twitter CEO Parag Agrawal, it builds web-search infrastructure that lets AI agents retrieve and…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 36
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Monaco",
+      "slug": "monaco",
+      "category": "Sales AI & CRM",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Automates sales tasks for early-stage startups, from customer acquisition to pipeline management, aiming to replace the traditional CRM.",
+      "blurbShort": "Automates sales tasks for early-stage startups, from customer acquisition to pipeline management, aiming to replace…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 37
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Higgsfield AI",
+      "slug": "higgsfield-ai",
+      "category": "AI video generation",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "A platform that lets creators generate and edit cinematic videos from text and images, with tools for camera movement, visual effects and character animation.",
+      "blurbShort": "A platform that lets creators generate and edit cinematic videos from text and images, with tools for camera…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 38
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Juicebox",
+      "slug": "juicebox",
+      "category": "Recruiting AI",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "Automates recruiting with tools like PeopleGPT, which lets hiring teams search more than 800 million public candidate profiles using plain-language prompts.",
+      "blurbShort": "Automates recruiting with tools like PeopleGPT, which lets hiring teams search more than 800 million public candidate…",
+      "story": null,
+      "facts": [
+        "Founded by Ishan Gupta, David Paffenholz (CEO). Lead investors: DST Global, NFDG, Sequoia Capital. Raised $116M; valued at $850M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 39
+        },
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        },
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Icarus",
+      "slug": "icarus",
+      "category": "Aerospace & defense",
+      "hq": "El Segundo, California",
+      "founded": null,
+      "website": null,
+      "blurb": "Develops autonomous, solar-powered stratospheric aircraft for defense intelligence and connectivity that can fly above 60,000 feet for weeks at a time.",
+      "blurbShort": "Develops autonomous, solar-powered stratospheric aircraft for defense intelligence and connectivity that can fly…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 40
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Bilt",
+      "slug": "bilt",
+      "category": "Fintech & loyalty rewards",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "A loyalty program that lets members earn points on housing payments like rent and mortgages, redeemable for travel, rent credits and other rewards.",
+      "blurbShort": "A loyalty program that lets members earn points on housing payments like rent and mortgages, redeemable for travel,…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 41
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Chainguard",
+      "slug": "chainguard",
+      "category": "Software supply-chain security",
+      "hq": "Kirkland, Washington",
+      "founded": null,
+      "website": null,
+      "blurb": "Makes open-source software safer for companies to use by providing secure, continuously updated software components designed to minimize vulnerabilities.",
+      "blurbShort": "Makes open-source software safer for companies to use by providing secure, continuously updated software components…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 42
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Unconventional AI",
+      "slug": "unconventional-ai",
+      "category": "AI chips & semiconductors",
+      "hq": "Mountain View, California",
+      "founded": null,
+      "website": null,
+      "blurb": "Developing new AI computer chips designed to run far more efficiently than traditional GPUs while using less electricity.",
+      "blurbShort": "Developing new AI computer chips designed to run far more efficiently than traditional GPUs while using less…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 43
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Runpod",
+      "slug": "runpod",
+      "category": "AI cloud infrastructure",
+      "hq": "San Francisco",
+      "founded": null,
+      "website": null,
+      "blurb": "A cloud platform that helps developers and companies build, train, fine-tune, deploy and scale AI models and applications without managing their own computing infrastructure.",
+      "blurbShort": "A cloud platform that helps developers and companies build, train, fine-tune, deploy and scale AI models and…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 44
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Saronic Technologies",
+      "slug": "saronic-technologies",
+      "category": "Defense & autonomous vessels",
+      "hq": "Austin, Texas",
+      "founded": null,
+      "website": null,
+      "blurb": "Designs and manufactures autonomous, AI-powered boats for military and maritime missions that can operate without a crew onboard.",
+      "blurbShort": "Designs and manufactures autonomous, AI-powered boats for military and maritime missions that can operate without a…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 45
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "CareYaya Health Technologies",
+      "slug": "careyaya-health-technologies",
+      "category": "Elder care marketplace",
+      "hq": "Durham, North Carolina",
+      "founded": null,
+      "website": null,
+      "blurb": "Matches families seeking in-home elderly care with vetted pre-health college students who provide support and companionship.",
+      "blurbShort": "Matches families seeking in-home elderly care with vetted pre-health college students who provide support and…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 47
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Arcana",
+      "slug": "arcana",
+      "category": "Fintech & investment analytics",
+      "hq": "New York City",
+      "founded": null,
+      "website": null,
+      "blurb": "Portfolio-intelligence software that helps hedge funds and asset managers make investment decisions with portfolio analysis, risk management and performance tracking.",
+      "blurbShort": "Portfolio-intelligence software that helps hedge funds and asset managers make investment decisions with portfolio…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 48
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Fireworks AI",
+      "slug": "fireworks-ai",
+      "category": "AI infrastructure",
+      "hq": "Redwood City, California",
+      "founded": null,
+      "website": null,
+      "blurb": "Lets developers and businesses run and customize AI models — especially open-source models — quickly and at large scale.",
+      "blurbShort": "Lets developers and businesses run and customize AI models — especially open-source models — quickly and at large…",
+      "story": null,
+      "facts": [],
+      "lists": [
+        {
+          "id": "linkedin",
+          "rank": 49
+        }
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
+        }
+      ]
+    },
+    {
+      "name": "Abby Care",
+      "slug": "abby-care",
+      "category": "Healthcare — home care",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Trains family members of disabled or elderly people to become paid, Medicaid-funded caregivers, and gives them an app for time sheets, charting, and an AI assistant.",
+      "blurbShort": "Trains family members of disabled or elderly people to become paid, Medicaid-funded caregivers, and gives them an app…",
+      "story": null,
+      "facts": [
+        "Founded by Havi Nguyen. Lead investors: Khosla Ventures, Sequoia Capital, Thrive Capital. Raised $45M; valued at $225M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "American Terawatt",
+      "slug": "american-terawatt",
+      "category": "Energy — data center power",
+      "hq": "San Francisco, CA",
+      "founded": null,
+      "website": null,
+      "blurb": "Building direct-current power grids for AI data centers to cut the energy lost when converting AC power to DC.",
+      "blurbShort": "Building direct-current power grids for AI data centers to cut the energy lost when converting AC power to DC.",
+      "story": null,
+      "facts": [
+        "Founded by Ron Bhattacharyay, Ricky Moezinia, Rob Parker, Anton Troynikov (CEO). Lead investors: Altimeter Capital, Founders Fund. Raised $52M; valued at $350M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Artemis Security",
+      "slug": "artemis-security",
+      "category": "Security",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Security startup that has landed several seven-figure enterprise deals, with Mercury, Wix, Lemonade and Abnormal AI named as clients.",
+      "blurbShort": "Security startup that has landed several seven-figure enterprise deals, with Mercury, Wix, Lemonade and Abnormal AI…",
+      "story": null,
+      "facts": [
+        "Announced its own selection to the 2026 list in an X post dated Nov 11, 2026 (recovered by Keenable) and in a LinkedIn post on Nov 24, 2026."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Artificial Analysis",
+      "slug": "artificial-analysis",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Independent benchmarking service that tests and compares AI models for buyers and builders.",
+      "blurbShort": "Independent benchmarking service that tests and compares AI models for buyers and builders.",
+      "story": null,
+      "facts": [
+        "More than $100M in annualized revenue with around 50 people and less than $10M raised; valued below $100M — Adamo calls it probably the bargain of the list. One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Catalyst",
+      "slug": "catalyst",
+      "category": "Crypto & Fintech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Offers AI agents that help people trade across venues such as prediction markets and crypto exchanges.",
+      "blurbShort": "Offers AI agents that help people trade across venues such as prediction markets and crypto exchanges.",
+      "story": null,
+      "facts": [
+        "Described in The Information's own fintech-and-crypto category write-up (Nov 2026). Valued at $1.5B with eight employees and zero revenue (per Adamo) — among the list's most extreme valuation-to-traction ratios."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "ChipAgents",
+      "slug": "chipagents",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Builds AI agents for semiconductor chip design.",
+      "blurbShort": "Builds AI agents for semiconductor chip design.",
+      "story": null,
+      "facts": [
+        "Announced its own selection to the 2026 list in an X post dated Nov 11, 2026 (recovered by Keenable). Category assignment is a best fit — the coverage did not state its category."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Clair",
+      "slug": "clair",
+      "category": "Fintech — earned wage access",
+      "hq": "New York, NY",
+      "founded": null,
+      "website": null,
+      "blurb": "Lets hourly workers instantly draw part of their paycheck before payday, built on top of existing payroll systems like Intuit.",
+      "blurbShort": "Lets hourly workers instantly draw part of their paycheck before payday, built on top of existing payroll systems…",
+      "story": null,
+      "facts": [
+        "Founded by Alex Kostecki, Erich Nussbaumer, Nico Simko (CEO). Lead investors: Founder Collective, Kairos, Thrive Capital, Upfront Ventures, Walkabout Ventures. Raised $69M; valued at $145M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Cogent Security",
+      "slug": "cogent-security",
+      "category": "Cybersecurity — AI security",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Uses AI agents to find critical security vulnerabilities, prioritize them, and help IT teams fix them before attackers find them.",
+      "blurbShort": "Uses AI agents to find critical security vulnerabilities, prioritize them, and help IT teams fix them before…",
+      "story": null,
+      "facts": [
+        "Founded by Thanos Baskous, Vineet Edupuganti (CEO), Geng Sng. Lead investors: Bain Capital Ventures, Greylock. Raised $53M; valued at $320M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Critical Loop",
+      "slug": "critical-loop",
+      "category": "Deep Tech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Modular microgrids that combine batteries, on-site generation and grid power under intelligent controls to deliver on-demand power in days rather than years.",
+      "blurbShort": "Modular microgrids that combine batteries, on-site generation and grid power under intelligent controls to deliver…",
+      "story": null,
+      "facts": [
+        "Based in Long Beach, California; founded in 2023. Raised a $26M Series A in April 2026 (about $49M total including debt). Recently secured a large contract to power Anduril Industries' aviation facilities (per Fortune coverage of the list). One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Crosby",
+      "slug": "crosby",
+      "category": "Legal tech — AI law firm",
+      "hq": "New York, NY",
+      "founded": null,
+      "website": null,
+      "blurb": "An AI-powered law firm where lawyers supervise AI agents that mark up contracts, charging a flat fee per contract instead of billing by the hour.",
+      "blurbShort": "An AI-powered law firm where lawyers supervise AI agents that mark up contracts, charging a flat fee per contract…",
+      "story": null,
+      "facts": [
+        "Founded by Ryan Daniels (CEO), John Sarihan. Lead investors: Bain Capital Ventures, Index Ventures, Lux Capital, Sequoia Capital. Raised $85M; valued at $400M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Cylake",
+      "slug": "cylake",
+      "category": "Security",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Sells hardware and software to businesses and governments that run their own data centers or private clouds, keeping data off the public cloud.",
+      "blurbShort": "Sells hardware and software to businesses and governments that run their own data centers or private clouds, keeping…",
+      "story": null,
+      "facts": [
+        "Ranked #1 in the Security category (per Keenable's reconstruction). Founded by Palo Alto Networks founder Nir Zuk with Wilson Xu and Ehud Shamir (Calcalist dates it to 2026). Raised a $45M seed led by Greylock, with Lightspeed and In-Q-Tel also named by Dealroom. Seed valuation was under $1B; only its convertible notes are expected to convert above $1B (post-publication correction noted by Dealroom and Adamo)."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "DepthFirst",
+      "slug": "depthfirst",
+      "category": "Cybersecurity — AI security",
+      "hq": "San Francisco, CA",
+      "founded": null,
+      "website": null,
+      "blurb": "Builds AI models trained to find vulnerabilities in critical software and ship patches before AI-assisted attackers can exploit them.",
+      "blurbShort": "Builds AI models trained to find vulnerabilities in critical software and ship patches before AI-assisted attackers…",
+      "story": null,
+      "facts": [
+        "Founded by Andrea Michi, Qasim Mithani (CEO), Daniele Perito. Lead investors: Accel, Meritech Capital. Raised $120M; valued at $580M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Elorian AI",
+      "slug": "elorian-ai",
+      "category": "AI — spatial / world models",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Building AI with a spatial, visual grasp of the physical world rather than text-based reasoning, aimed at robotics and engineering.",
+      "blurbShort": "Building AI with a spatial, visual grasp of the physical world rather than text-based reasoning, aimed at robotics…",
+      "story": null,
+      "facts": [
+        "Founded by Andrew Dai (CEO), Seth Neel, Yinfei Yang. Lead investors: Altimeter Capital, Menlo Ventures, Striker Venture Partners. Raised $55M; valued at $300M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Encord",
+      "slug": "encord",
+      "category": "Robotics",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "The data layer for physical AI: collects, curates and annotates training data — including robot teleoperation data — for robotics and AI teams.",
+      "blurbShort": "The data layer for physical AI: collects, curates and annotates training data — including robot teleoperation data —…",
+      "story": null,
+      "facts": [
+        "Ranked #1 in the Robotics category (per Keenable's reconstruction). Founded in 2021 and based in London. One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Entire",
+      "slug": "entire",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "A GitHub-like platform where AI agents and people work together on code.",
+      "blurbShort": "A GitHub-like platform where AI agents and people work together on code.",
+      "story": null,
+      "facts": [
+        "Named by Adamo in his discussion of the list's agent-infrastructure picks."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "FleetWorks",
+      "slug": "fleetworks",
+      "category": "Logistics — AI freight",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Runs always-on AI agents that call, text, and email truck drivers to book hauling jobs in the U.S. freight industry.",
+      "blurbShort": "Runs always-on AI agents that call, text, and email truck drivers to book hauling jobs in the U.S. freight industry.",
+      "story": null,
+      "facts": [
+        "Founded by Paul Singer (CEO), Quang Tran. Lead investors: First Round Capital. Raised $17M; valued at $75M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Flora",
+      "slug": "flora",
+      "category": "Creative tools — AI design",
+      "hq": "Brooklyn, NY",
+      "founded": null,
+      "website": null,
+      "blurb": "AI tools that let creative teams generate logos, storyboards, and product sketches while collaborating in real time.",
+      "blurbShort": "AI tools that let creative teams generate logos, storyboards, and product sketches while collaborating in real time.",
+      "story": null,
+      "facts": [
+        "Founded by Alex Li, Weber Wong (CEO). Lead investors: Hanabi, Redpoint Ventures. Raised $52M; valued at $260M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Fomo",
+      "slug": "fomo",
+      "category": "Crypto & Fintech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Viral social trading app that plans to branch out from memecoins into tokenized stocks.",
+      "blurbShort": "Viral social trading app that plans to branch out from memecoins into tokenized stocks.",
+      "story": null,
+      "facts": [
+        "Described in The Information's own fintech-and-crypto category write-up (Nov 2026). One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Fortell Research",
+      "slug": "fortell-research",
+      "category": "Health tech — hearing aids",
+      "hq": "Manhattan, NY",
+      "founded": null,
+      "website": null,
+      "blurb": "Makes $6,800 AI hearing aids that isolate speech from background noise, sold through its own audiology clinics.",
+      "blurbShort": "Makes $6,800 AI hearing aids that isolate speech from background noise, sold through its own audiology clinics.",
+      "story": null,
+      "facts": [
+        "Founded by Andrew Casper, Matthew de Jonge (CEO), Igor Lovchinsky, Cole Morris. Lead investors: Founders Fund, Thrive Capital, Valor Equity Partners. Raised $163M; valued at $740M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Freehand",
+      "slug": "freehand",
+      "category": "Enterprise Apps & B2B",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Automates a finance department's procure-to-pay cycle from end to end.",
+      "blurbShort": "Automates a finance department's procure-to-pay cycle from end to end.",
+      "story": null,
+      "facts": [
+        "Named by Adamo among the list's enterprise-apps picks."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Glow",
+      "slug": "glow",
+      "category": "Security",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Israeli cybersecurity company whose AI-powered endpoint platform continuously discovers, analyzes and controls the software and AI agents running on employee devices.",
+      "blurbShort": "Israeli cybersecurity company whose AI-powered endpoint platform continuously discovers, analyzes and controls the…",
+      "story": null,
+      "facts": [
+        "Valued at about $1B on the list with just over $2M in revenue (per Adamo). Founded in 2025 by Roi Tiger, Omer Singer and Ophir Arie, formerly of Meta, Snowflake and Claroty. Emerged from stealth in July 2026 after raising $180M total at a ~$1.2B valuation; its Series A was led by Index Ventures and Sequoia Capital."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "GridCARE",
+      "slug": "gridcare",
+      "category": "Deep Tech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Grid and power software for scaling next-generation AI compute, incubated by Xora Innovation.",
+      "blurbShort": "Grid and power software for scaling next-generation AI compute, incubated by Xora Innovation.",
+      "story": null,
+      "facts": [
+        "Xora Innovation's LinkedIn post (Nov 19, 2026) states GridCARE and Nexstrom were both named in The Information's 50 Most Promising Startups of 2026. Category is a best fit (energy/deep tech) — not stated in the coverage."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Gumloop",
+      "slug": "gumloop",
+      "category": "AI — workflow automation",
+      "hq": "San Francisco, CA",
+      "founded": null,
+      "website": null,
+      "blurb": "Lets non-technical teams automate workflows with AI, without looping in engineers.",
+      "blurbShort": "Lets non-technical teams automate workflows with AI, without looping in engineers.",
+      "story": null,
+      "facts": [
+        "Founded by Rahul Behal, Max Brodeur-Urbas (CEO). Lead investors: Benchmark, First Round Capital, Nexus Venture Partners. Raised $70M; valued at $300M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Jump",
+      "slug": "jump",
+      "category": "Enterprise Apps & B2B",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Automates the administrative and compliance work of financial advisors, with contractual guarantees that model providers will not use client data.",
+      "blurbShort": "Automates the administrative and compliance work of financial advisors, with contractual guarantees that model…",
+      "story": null,
+      "facts": [
+        "More than $45M in recurring revenue, with clients including Allianz and Northwestern Mutual (per Adamo, citing the list's data)."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Kast",
+      "slug": "kast",
+      "category": "Crypto & Fintech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Stablecoin-based banking: dollar accounts, global transfers and a Visa card for everyday spending, aimed at people whose lives cross borders.",
+      "blurbShort": "Stablecoin-based banking: dollar accounts, global transfers and a Visa card for everyday spending, aimed at people…",
+      "story": null,
+      "facts": [
+        "Ranked #2 in Crypto & Fintech. Valued at $600M at the time of the feature, with $90M in equity funding and over $80M in revenue (tripling year over year). Launched in July 2024 by founder Raagulan Pathy; more than 1 million users across 170+ countries and annualized transaction volume approaching $5B. Left Lane Capital co-led its Series A. Main office in London (per Adamo). One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Kernel",
+      "slug": "kernel",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Hosts browsers for AI agents so they can operate on the web.",
+      "blurbShort": "Hosts browsers for AI agents so they can operate on the web.",
+      "story": null,
+      "facts": [
+        "Kernel's LinkedIn page states it was named one of The Information's 50 most promising startups of 2026 in AI infrastructure; Adamo also names it in his agent-infrastructure discussion."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Lotus Health",
+      "slug": "lotus-health",
+      "category": "Healthcare — AI primary care",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Offers free, AI-powered virtual primary care in more than 50 languages, with physicians able to manage roughly ten times the usual patient load.",
+      "blurbShort": "Offers free, AI-powered virtual primary care in more than 50 languages, with physicians able to manage roughly ten…",
+      "story": null,
+      "facts": [
+        "Founded by KJ Dhaliwal (CEO), Zekka Nelson. Lead investors: CRV, Kleiner Perkins. Raised $41M; valued at $150M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Miter",
+      "slug": "miter",
+      "category": "Enterprise Apps & B2B",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Construction site management software that brings AI to running building projects.",
+      "blurbShort": "Construction site management software that brings AI to running building projects.",
+      "story": null,
+      "facts": [
+        "Named by Adamo among the list's enterprise-apps picks."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Natural",
+      "slug": "natural",
+      "category": "Crypto & Fintech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Builds bank accounts and payments infrastructure designed for AI agents rather than humans.",
+      "blurbShort": "Builds bank accounts and payments infrastructure designed for AI agents rather than humans.",
+      "story": null,
+      "facts": [
+        "Described in The Information's own fintech-and-crypto category write-up (Nov 2026) as 'offering bank accounts for AI agents'; Adamo also names it among the list's agent-infrastructure picks."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Nature Will",
+      "slug": "nature-will",
+      "category": "Asia",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Physical AI lab building physical AGI; its Natura-1 is a 50-billion-parameter physical general foundation model for dexterous hand control.",
+      "blurbShort": "Physical AI lab building physical AGI; its Natura-1 is a 50-billion-parameter physical general foundation model for…",
+      "story": null,
+      "facts": [
+        "Ranked #2 in the Asia category with a reported valuation just under $1B. Founder and CEO Ning Ding. Incorporated in Beijing's Haidian district on Jan 8, 2026, as Beijing Natural Will Technology Co., Ltd.; Natura-1 was pre-trained on over 1 million hours of egocentric human data. One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Netic",
+      "slug": "netic",
+      "category": "Enterprise Apps & B2B",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "AI front office for home-services businesses such as plumbers and HVAC crews, handling the customer-facing office work end to end.",
+      "blurbShort": "AI front office for home-services businesses such as plumbers and HVAC crews, handling the customer-facing office…",
+      "story": null,
+      "facts": [
+        "Named by Adamo as a archetypal vertical-AI pick on the list. (Forbes/TrueBridge separately profiled Netic at a $450M valuation on $43M raised with 22 people.)",
+        "Founded by Melisa Tokmak (CEO). Lead investors: Founders Fund, Greylock. Raised $43M; valued at $450M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        },
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        },
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Nexstrom",
+      "slug": "nexstrom",
+      "category": "Deep Tech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Works on next-generation transistor technology to solve a physical limit in AI compute: silicon transistors can no longer shrink without power leakage and yield loss.",
+      "blurbShort": "Works on next-generation transistor technology to solve a physical limit in AI compute: silicon transistors can no…",
+      "story": null,
+      "facts": [
+        "Incubated by Xora Innovation; its LinkedIn post (Nov 19, 2026) states Nexstrom and GridCARE were both named in The Information's 50 Most Promising Startups of 2026. Category is a best fit — not stated in the coverage."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Niural",
+      "slug": "niural",
+      "category": "Enterprise Apps & B2B",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Payroll and benefits platform for employers, named by both Dealroom's readable names and Adamo's commentary.",
+      "blurbShort": "Payroll and benefits platform for employers, named by both Dealroom's readable names and Adamo's commentary.",
+      "story": null,
+      "facts": [
+        "One of the 14 names Dealroom could read outside the Pro paywall."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Noitom Robotics",
+      "slug": "noitom-robotics",
+      "category": "Asia",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Physical AI data company that captures human motion, object interaction and behavior data in its own data factories and licenses standardized datasets to robot makers via its ModalityNet platform — it does not build robots.",
+      "blurbShort": "Physical AI data company that captures human motion, object interaction and behavior data in its own data factories…",
+      "story": null,
+      "facts": [
+        "Ranked #1 in the Asia category. The listing puts it at a valuation above $500M, with more than $50M in equity funding and more than $10M in revenue. Founded and led by Dr. Tristan Ruoli Dai; based in Singapore and Shenzhen. Closed Pre-A rounds led by Alpha Startups (Nov 2025) and Qiming Venture Partners (Dec 2025). One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Ollama",
+      "slug": "ollama",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Popular tooling for running large language models locally on your own machines.",
+      "blurbShort": "Popular tooling for running large language models locally on your own machines.",
+      "story": null,
+      "facts": [
+        "Announced its own selection to the 2026 list in an X post dated Nov 11, 2026 (recovered by Keenable). Category assignment is a best fit — the coverage did not state its category."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Ossium Health",
+      "slug": "ossium-health",
+      "category": "Biotech — bone marrow bank",
+      "hq": "San Francisco, CA",
+      "founded": null,
+      "website": null,
+      "blurb": "Runs the world's first bone marrow bank, storing frozen marrow from deceased donors so blood-cancer patients can get transplants on demand.",
+      "blurbShort": "Runs the world's first bone marrow bank, storing frozen marrow from deceased donors so blood-cancer patients can get…",
+      "story": null,
+      "facts": [
+        "Founded by Kevin Caldwell (CEO), Erik Woods. Lead investors: CPMG, First Round Capital, General Catalyst, Vivo Capital. Raised $158M; valued at $300M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Outtake",
+      "slug": "outtake",
+      "category": "AI — trust & safety / deepfake detection",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Scores online content and context to flag likely deepfakes and AI-powered fraud.",
+      "blurbShort": "Scores online content and context to flag likely deepfakes and AI-powered fraud.",
+      "story": null,
+      "facts": [
+        "Founded by Alex Arjun Dhillon (CEO). Lead investors: CRV, ICONIQ Growth. Raised $60M; valued at $375M+ (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Pace",
+      "slug": "pace",
+      "category": "Insurance — AI claims",
+      "hq": "New York, NY",
+      "founded": null,
+      "website": null,
+      "blurb": "Uses AI agents to handle insurance submissions, renewals, servicing, and claims faster — especially after extreme weather events.",
+      "blurbShort": "Uses AI agents to handle insurance submissions, renewals, servicing, and claims faster — especially after extreme…",
+      "story": null,
+      "facts": [
+        "Founded by Jamie Cuffe (CEO). Lead investors: Sequoia Capital, Thrive Capital. Raised $55M; valued at $375M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Parallax",
+      "slug": "parallax",
+      "category": "Deep Tech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "San Francisco startup using 3D printing to manufacture natural gas turbines.",
+      "blurbShort": "San Francisco startup using 3D printing to manufacture natural gas turbines.",
+      "story": null,
+      "facts": [
+        "Named in Fortune-derived coverage as one of the three energy technology companies on the 2026 list, alongside Voya Energy and Critical Loop."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Protégé",
+      "slug": "prot-g",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Supplies data used to train AI models.",
+      "blurbShort": "Supplies data used to train AI models.",
+      "story": null,
+      "facts": [
+        "$90M in annualized revenue with about 80 people (per Adamo, citing the list's data). One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Ribon",
+      "slug": "ribon",
+      "category": "Security",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Stealth Israeli startup building sovereign cloud and AI systems so governments and states can control the cyber tools and software they rely on.",
+      "blurbShort": "Stealth Israeli startup building sovereign cloud and AI systems so governments and states can control the cyber tools…",
+      "story": null,
+      "facts": [
+        "Valued at around $1.4B on the list with no revenue and just over five employees (per Adamo). Founded by Paragon co-founders Idan Nurick and Ehud Schneorson, the former Unit 8200 commander. Israeli press reports roughly $200M in investment commitments across tranches led by Sequoia Capital, Founders Fund, General Catalyst and Vine Ventures, at valuations stepping from $100M up to ~$1.5B."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Roadrunner",
+      "slug": "roadrunner",
+      "category": "Sales tech — AI quoting",
+      "hq": "San Francisco, CA",
+      "founded": null,
+      "website": null,
+      "blurb": "Turns a sales rep's deal details — products, quantities, delivery terms, discounts — into a finished customer quote in minutes using a multi-agent AI system.",
+      "blurbShort": "Turns a sales rep's deal details — products, quantities, delivery terms, discounts — into a finished customer quote…",
+      "story": null,
+      "facts": [
+        "Founded by Joubin Mirzadegan (CEO), Ajay Natarajan, Eugene Shao. Lead investors: Founders Fund, Kleiner Perkins. Raised $27M; valued at $200M (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Runlayer",
+      "slug": "runlayer",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Agent-governance tool that controls which applications employees' AI agents are allowed to connect to.",
+      "blurbShort": "Agent-governance tool that controls which applications employees' AI agents are allowed to connect to.",
+      "story": null,
+      "facts": [
+        "Named by Adamo in his discussion of the list's agent-governance infrastructure picks."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Town",
+      "slug": "town",
+      "category": "Enterprise Apps & B2B",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Model-neutral AI platform that picks the best model for each task rather than tying customers to a single provider.",
+      "blurbShort": "Model-neutral AI platform that picks the best model for each task rather than tying customers to a single provider.",
+      "story": null,
+      "facts": [
+        "The only startup carried over from the 2025 list, after changing its business model (per Adamo). One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Valthos",
+      "slug": "valthos",
+      "category": "Biosecurity — AI biothreat detection",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Uses AI to characterize pathogens and flag biological threats, natural or engineered, building rapid-response dossiers for experts.",
+      "blurbShort": "Uses AI to characterize pathogens and flag biological threats, natural or engineered, building rapid-response…",
+      "story": null,
+      "facts": [
+        "Founded by Kathleen McMahon (CEO), Tess van Stekelenburg. Lead investors: Founders Fund, Lux Capital, OpenAI. Raised $30M; valued at $200M+ (Forbes, July 2026)."
+      ],
+      "lists": [
+        {
+          "id": "forbes",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
+          "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Vitaura",
+      "slug": "vitaura",
+      "category": "Asia",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Chinese AI virtual-cell company (Baiyao Technology / 百曜科技) whose AURA CellOS model simulates human cell behavior to accelerate drug discovery.",
+      "blurbShort": "Chinese AI virtual-cell company (Baiyao Technology / 百曜科技) whose AURA CellOS model simulates human cell behavior to…",
+      "story": null,
+      "facts": [
+        "One of only six Asian companies on the list, and the best-corroborated entry in Keenable's reconstruction (15 independent supporting pages). AURA CellOS uses a joint embedding predictive architecture; the team placed second in the Arc Institute Virtual Cell Challenge and has a research collaboration with 10x Genomics."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Voya Energy",
+      "slug": "voya-energy",
+      "category": "Deep Tech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Aims to replace the noisy diesel generators commonly used at data centers.",
+      "blurbShort": "Aims to replace the noisy diesel generators commonly used at data centers.",
+      "story": null,
+      "facts": [
+        "Ranked #1 in the Deep Tech category (per Keenable's reconstruction) and described as leading the energy companies on the list; announced its selection on X on Nov 11, 2026. One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Wafer",
+      "slug": "wafer",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Uses AI agents to tune models, inference engines and GPU code so customers' models run faster and at lower cost on Nvidia and AMD chips, then hosts the tuned models.",
+      "blurbShort": "Uses AI agents to tune models, inference engines and GPU code so customers' models run faster and at lower cost on…",
+      "story": null,
+      "facts": [
+        "Founded in 2025 by Emilio Andere and Steven Arellano (Y Combinator Summer 2025). Raised $44M in total: a $4M seed in April 2026 and a $40M Series A in September 2026 co-led by Marathon and Chemistry, with Wing and AMD Ventures participating; reported valuation above $200M. The Information's list credits it with more than $40M in annualized revenue with 16 employees."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "XDOF",
+      "slug": "xdof",
+      "category": "Robotics",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Data infrastructure for robot foundation models: teleoperation systems, large-scale datasets and tools for collecting physical interaction data.",
+      "blurbShort": "Data infrastructure for robot foundation models: teleoperation systems, large-scale datasets and tools for collecting…",
+      "story": null,
+      "facts": [
+        "Founded in 2024 by UC Berkeley researchers Philipp Wu (CEO) and Fred Shentu (CTO). Emerged from stealth in June 2026 with a $70M Series A from Thrive Capital, Andreessen Horowitz, Lux Capital, Spark Capital and WndrCo; reported annualized revenue approaching $50M with about 20 customers, and was in talks for a Series B at a ~$1.2B valuation led by 8VC. One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    }
+  ]
+}
