@@ -1,0 +1,156 @@
+{
+  "company": "Marvell Technology",
+  "flow": {
+    "costOfRevenueM": 1487.9,
+    "grossProfitM": 1667.3,
+    "netIncomeM": 693.1,
+    "operatingIncomeM": 643.9,
+    "opex": [
+      {
+        "amountM": 777.9,
+        "name": "Research and development",
+        "note": "The engineers designing the next AI chips; up 52% YoY \u2014 the biggest expense line, nearly a quarter of revenue.",
+        "short": "R&D"
+      },
+      {
+        "amountM": 245.6,
+        "name": "Selling, general and administrative",
+        "note": "Sales teams and head office; up 29% YoY.",
+        "short": "SG&A"
+      },
+      {
+        "amountM": -0.1,
+        "name": "Restructuring related charges (gains), net",
+        "note": "A $0.1M net gain this quarter \u2014 effectively zero.",
+        "short": "Restructuring gains"
+      }
+    ],
+    "otherIncomeM": 152.9,
+    "revenueM": 3155.2,
+    "taxM": 103.7
+  },
+  "follow100": [
+    {
+      "amount": 84.0,
+      "label": "Data center"
+    },
+    {
+      "amount": 16.0,
+      "label": "Communications and other"
+    },
+    {
+      "amount": -47.16,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -24.66,
+      "label": "R&D"
+    },
+    {
+      "amount": -7.78,
+      "label": "SG&A"
+    },
+    {
+      "amount": 0.0,
+      "label": "Restructuring (net gain)"
+    },
+    {
+      "amount": -1.98,
+      "label": "Interest expense"
+    },
+    {
+      "amount": 6.82,
+      "label": "Other income, net"
+    },
+    {
+      "amount": -3.29,
+      "label": "Tax"
+    },
+    {
+      "amount": 21.97,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "On a non-GAAP basis the operating picture is stronger ($37.50 of operating profit per $100), though $9.49 of that $100 is share-based compensation \u2014 real dilution for shareholders, even if it never leaves the bank account as cash.",
+  "footerNote": "Marvell guided Q4 FY27 revenue to $3.9B \u00b15%, with data-center revenue more than doubling YoY.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+52%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $1.11 non-GAAP; $2.20 a year ago",
+      "value": "$0.75"
+    },
+    {
+      "label": "Data Center revenue",
+      "note": "+75% YoY, 84% of revenue",
+      "value": "$2.65B"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "record operating cash flow of $776M; capex $182M",
+      "value": "$594M"
+    }
+  ],
+  "oneTimers": [
+    "Last year's quarter included a $1,830.4M gain on the sale of the automotive Ethernet business (sold August 14, 2025) \u2014 that one gain is the entire reason GAAP net income fell 64% year-over-year. Excluded from non-GAAP results.",
+    "This quarter's other income includes $120.1M of unrealized gains on equity investments and a $64.8M net gain from revaluing a contingent-consideration liability \u2014 about $185M of mark-to-market gains that are not part of operations. Excluded from non-GAAP results.",
+    "GAAP results include $299.4M of stock-based compensation (nearly double a year ago) and $193.5M of amortization of acquired intangible assets, both excluded from non-GAAP \u2014 that is why non-GAAP operating income ($1,183M) is nearly double GAAP operating income ($644M)."
+  ],
+  "otherDetail": "Interest expense of $62.4M, more than offset by $215.3M of other income \u2014 mostly $120.1M of unrealized gains on equity investments and a $64.8M revaluation gain \u2014 for a net $152.9M outside operations.",
+  "periodEnd": "2026-10-31",
+  "pngFooterNote": "Q4 guidance: revenue $3.9B \u00b15%; data center to more than double YoY.",
+  "quarterLabel": "Q3 FY27",
+  "quarterSlug": "2027-q3",
+  "reportedDate": "2026-12-01",
+  "revenueYoY": "+52%",
+  "segments": [
+    {
+      "amountM": 2650.4,
+      "name": "Data center",
+      "note": "AI chips, switching, storage and interconnect for hyperscalers; 84% of revenue and growing fast.",
+      "yoy": "+75%"
+    },
+    {
+      "amountM": 504.8,
+      "name": "Communications and other",
+      "note": "Enterprise networking, carrier, consumer and auto/industrial; 16% of revenue and shrinking.",
+      "yoy": "-9%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm"
+    },
+    {
+      "label": "Form 10-Q for the quarter ended October 31, 2026 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+75%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue up 52% to a record $3.16 billion, data center up 75% and now 84% of sales, with management guiding Q4 revenue to $3.9 billion (\u00b15%) and data-center revenue to more than double year-over-year.",
+      "title": "The AI data-center engine is accelerating"
+    },
+    {
+      "stat": "$1.03B",
+      "statColor": "#3e8e5a",
+      "text": "GAAP net income fell 64% only because last year's quarter held a $1.83 billion gain from selling the automotive Ethernet business. But this quarter's $693 million is itself padded by ~$185 million of mark-to-market investment gains. The clean number is non-GAAP net income, up 56% to $1.03 billion ($1.11 per share, +46%).",
+      "title": "Ignore the headline profit drop \u2014 and the headline profit"
+    },
+    {
+      "stat": "over $35",
+      "statColor": "#3d7bc8",
+      "text": "The all-stock acquisition filed its S-4 the same day, with management now targeting combined non-GAAP EPS over $35 by fiscal 2031 (vs over $30 stand-alone) and a close by end of calendar 2027. Marvell is betting its AI-chip momentum plus Lumentum's optical lasers is worth more than either alone.",
+      "title": "The Lumentum deal is the next chapter"
+    }
+  ],
+  "ticker": "MRVL",
+  "verdict": "Marvell posted a record quarter \u2014 revenue up 52% to $3.16 billion as its data-center business grew 75% on AI demand \u2014 but the headline profit fell 64% year-over-year only because last year's quarter included a $1.83 billion one-time gain from selling a business, while this quarter's GAAP profit was itself flattered by $185 million of mark-to-market investment gains that aren't part of operations."
+}
