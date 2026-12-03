@@ -1,6 +1,6 @@
 {
   "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; only the publicly verifiable names - the full list is paywalled) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Raw collections live in startups-data/.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "startups": [
     {
       "name": "Anthropic",
@@ -12,7 +12,9 @@
       "blurb": "An AI research company behind Claude, a family of AI assistants used for writing, analysis, coding and business workflows.",
       "blurbShort": "An AI research company behind Claude, a family of AI assistants used for writing, analysis, coding and business…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Listed on Nasdaq as ANT on Nov 19, 2026 — priced at $83/share, raising ~$81.3B in the largest IPO on record; closed its first day at $97.17, up 17%."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -92,7 +94,9 @@
       "blurb": "Developer of an online financial infrastructure platform designed to accept payments, grow revenue, and accelerate new business opportunities.",
       "blurbShort": "Developer of an online financial infrastructure platform designed to accept payments, grow revenue, and accelerate…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Agreed in Aug 2026 to acquire AI model router OpenRouter for a reported $7.5B, its largest deal yet (Bloomberg via Fortune)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -892,7 +896,9 @@
       "blurb": "A defense technology company intended to restructure battlefields and commercial aviation with autonomous systems.",
       "blurbShort": "A defense technology company intended to restructure battlefields and commercial aviation with autonomous systems.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Agreed Nov 5, 2026 to acquire counter-drone radar maker Echodyne for $5.3B ($4.8B at close), raising $2.5B alongside it including a $1B Series H at a $28.8B valuation; expected to close in early 2027."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -3567,7 +3573,7 @@
     {
       "name": "Cogent Security",
       "slug": "cogent-security",
-      "category": "Cybersecurity — AI security",
+      "category": "Security",
       "hq": null,
       "founded": null,
       "website": null,
@@ -3575,15 +3581,24 @@
       "blurbShort": "Uses AI agents to find critical security vulnerabilities, prioritize them, and help IT teams fix them before…",
       "story": null,
       "facts": [
+        "Announced its own selection to The Information's 50 Most Promising Startups of 2026 on its newsroom page, Nov 11, 2026. Category is a best fit — the coverage did not state its category.",
         "Founded by Thanos Baskous, Vineet Edupuganti (CEO), Geng Sng. Lead investors: Bain Capital Ventures, Greylock. Raised $53M; valued at $320M (Forbes, July 2026)."
       ],
       "lists": [
+        {
+          "id": "information",
+          "rank": null
+        },
         {
           "id": "forbes",
           "rank": null
         }
       ],
       "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        },
         {
           "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
           "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
@@ -4495,6 +4510,32 @@
       "story": null,
       "facts": [
         "Named by Adamo in his discussion of the list's agent-governance infrastructure picks."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Tenzai",
+      "slug": "tenzai",
+      "category": "Security",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "AI-native cybersecurity company whose AI hackers continuously hack, exploit and help fix vulnerabilities across enterprise software.",
+      "blurbShort": "AI-native cybersecurity company whose AI hackers continuously hack, exploit and help fix vulnerabilities across…",
+      "story": null,
+      "facts": [
+        "Announced its own selection to The Information's 50 Most Promising Startups of 2026 on LinkedIn, Nov 2026. Founded in May 2025 in Tel Aviv by Pavel Gurvich, Ariel Zeitlin, Ofri Ziv, Itamar Tal and Aner Mazur; emerged from stealth in Nov 2025 with a $75M seed led by Greylock, Battery Ventures and Lux Capital. Category is a best fit — the coverage did not state its category."
       ],
       "lists": [
         {
