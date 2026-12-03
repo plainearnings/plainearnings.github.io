@@ -1,0 +1,165 @@
+{
+  "company": "Salesforce",
+  "flow": {
+    "costOfRevenueM": 2581,
+    "grossProfitM": 9049,
+    "netIncomeM": 2034,
+    "operatingIncomeM": 2657,
+    "opex": [
+      {
+        "amountM": 1704,
+        "name": "Research & development",
+        "note": "Building the AI and agent products \u2014 up 19% YoY."
+      },
+      {
+        "amountM": 3865,
+        "name": "Sales & marketing",
+        "note": "The biggest running cost \u2014 a third of all revenue goes to Salesforce's sales force and marketing."
+      },
+      {
+        "amountM": 752,
+        "name": "General & administrative",
+        "note": "Running the company day to day \u2014 head office, legal, finance."
+      },
+      {
+        "amountM": 71,
+        "compact": true,
+        "name": "Restructuring",
+        "note": "One-off severance and reorganization costs, down sharply from $260M a year ago."
+      }
+    ],
+    "otherIncomeM": 60,
+    "revenueM": 11630,
+    "taxM": 683
+  },
+  "follow100": [
+    {
+      "amount": 95.44,
+      "label": "Subscription & support"
+    },
+    {
+      "amount": 4.56,
+      "label": "Professional services"
+    },
+    {
+      "amount": -22.19,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -14.65,
+      "label": "R&D"
+    },
+    {
+      "amount": -33.23,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -6.47,
+      "label": "G&A"
+    },
+    {
+      "amount": -0.61,
+      "label": "Restructuring"
+    },
+    {
+      "amount": 0.51,
+      "label": "Other income"
+    },
+    {
+      "amount": -5.87,
+      "label": "Tax"
+    },
+    {
+      "amount": 17.49,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Other income is the net of a $4.14 investment gain and $0.39 other income, less $4.02 of interest expense, per $100 of revenue. Rows add to $100.00.",
+  "footerNote": "",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago \u2014 a new record $11.6B",
+      "value": "+13%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $2.19 a year ago \u2014 up 13% on fewer shares",
+      "value": "$2.47"
+    },
+    {
+      "label": "Sales backlog (cRPO)",
+      "note": "+14% YoY \u2014 contracted revenue for the next 12 months",
+      "value": "$33.6B"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "down 33% YoY on billing timing",
+      "value": "$1.5B"
+    }
+  ],
+  "oneTimers": [
+    "A $482M gain on strategic investments \u2014 paper (mark-to-market) gains on Salesforce's stakes in other companies, not cash from customers. It added about $0.45 to GAAP diluted EPS this quarter; over the first nine months of FY27 these gains total $3,653M.",
+    "The Informatica acquisition closed in FY27 and contributed $470M of revenue ($454M subscription) this quarter. It was funded largely with debt \u2014 about $24.8B issued in the first nine months of FY27 \u2014 which is why interest expense jumped to $467M and noncurrent debt to $39.3B.",
+    "Stock-based compensation of $995M ($993M excluding restructuring-related amounts) \u2014 the largest non-GAAP add-back and the main reason GAAP operating income ($2,657M) is barely three-fifths of non-GAAP ($4,229M). It is excluded from non-GAAP results but is a real cost through dilution.",
+    "Amortization of purchased intangibles of $462M \u2014 purchase-accounting amortization from past acquisitions, including Informatica. Excluded from non-GAAP results; it will recur for years.",
+    "The $25B accelerated share repurchase finished in Q3 \u2014 133 million shares bought back, a 14% reduction in shares outstanding. Repurchases in the first nine months of FY27 totaled $27.3B."
+  ],
+  "otherDetail": "A $482M gain on strategic investments, plus $45M of other income, minus $467M of interest expense on the Informatica acquisition debt.",
+  "periodEnd": "2026-10-31",
+  "pngFooterNote": "Record revenue, but interest on the Informatica debt cut profit.",
+  "quarterLabel": "Q3 FY27",
+  "quarterSlug": "2027-q3",
+  "reportedDate": "2026-12-02",
+  "revenueYoY": "+13%",
+  "segments": [
+    {
+      "amountM": 11100,
+      "name": "Subscription and support",
+      "note": "The software subscriptions \u2014 95% of all revenue. Apps grew 9% while Data 360, Platform, and Other grew 25%.",
+      "yoy": "+14%"
+    },
+    {
+      "amountM": 530,
+      "name": "Professional services and other",
+      "note": "Consulting and implementation help for customers rolling out the software \u2014 flat vs a year ago.",
+      "yoy": "-1%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "label": "Form 8-K (Item 2.02, filed Dec 2, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm"
+    },
+    {
+      "label": "Form 10-Q for the quarter ended October 31, 2026 (filed Dec 3, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+14%",
+      "statColor": "#3d7bc8",
+      "text": "Subscription revenue up 14%, cRPO up 14% to $33.6 billion, and big-ticket bookings surging (customers spending $10M+ up 167%). The AI/agent story is showing up in signed contracts, not just demos \u2014 Data 360 revenue grew 26% and 7.2 billion agentic work units ran in the quarter.",
+      "title": "Growth is reaccelerating, and the backlog proves it"
+    },
+    {
+      "stat": "$467M",
+      "statColor": "#c25e3a",
+      "text": "Interest expense went from $67 million to $467 million in a year, and noncurrent debt is now $39.3 billion (from $10.4 billion in January). Informatica added $470 million of revenue this quarter, but the debt service is a permanent new cost \u2014 the deal has to keep delivering growth to justify it.",
+      "title": "The Informatica deal changed the balance sheet"
+    },
+    {
+      "stat": "14%",
+      "statColor": "#3e8e5a",
+      "text": "GAAP net income actually fell 2.5%, yet GAAP EPS rose 13% \u2014 because the completed $25 billion accelerated buyback removed 14% of shares outstanding. Cash flow fell 29% in the quarter, so the buyback was funded from the balance sheet and debt, not from this quarter's cash generation.",
+      "title": "The buyback is doing the EPS work"
+    }
+  ],
+  "ticker": "CRM",
+  "verdict": "Salesforce delivered a record quarter \u2014 revenue up 13% to $11.6 billion and the sales backlog up 14% \u2014 but GAAP profit slipped 2.5% because interest expense jumped seven-fold on the debt taken on for Informatica."
+}

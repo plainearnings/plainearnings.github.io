@@ -1,0 +1,159 @@
+{
+  "company": "Snowflake",
+  "flow": {
+    "costOfRevenueM": 591.674,
+    "grossProfitM": 1143.701,
+    "netIncomeM": -228.789,
+    "operatingIncomeM": -224.513,
+    "opex": [
+      {
+        "amountM": 642.599,
+        "name": "Sales and marketing",
+        "note": "Sales teams and marketing. Up 17% YoY \u2014 growing, but far slower than revenue. Includes $110M of stock-based pay."
+      },
+      {
+        "amountM": 599.011,
+        "name": "Research and development",
+        "note": "Building the platform and its AI products. Up 21% YoY; includes $264M of stock-based pay."
+      },
+      {
+        "amountM": 126.604,
+        "name": "General and administrative",
+        "note": "The back office \u2014 finance, legal and admin. Up 18% YoY; includes $53M of stock-based pay."
+      }
+    ],
+    "otherIncomeM": 0.744,
+    "revenueM": 1735.375,
+    "taxM": 5.02
+  },
+  "follow100": [
+    {
+      "amount": 96.91,
+      "label": "Product"
+    },
+    {
+      "amount": 3.09,
+      "label": "Professional services and other"
+    },
+    {
+      "amount": -34.1,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -37.03,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -34.52,
+      "label": "R&D"
+    },
+    {
+      "amount": -7.3,
+      "label": "G&A"
+    },
+    {
+      "amount": 2.99,
+      "label": "Interest income"
+    },
+    {
+      "amount": -0.18,
+      "label": "Interest expense"
+    },
+    {
+      "amount": -2.76,
+      "label": "Other expense, net"
+    },
+    {
+      "amount": -0.29,
+      "label": "Income taxes"
+    },
+    {
+      "amount": -13.19,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Snowflake spent $112.95 of every $100 it took in on direct and running costs \u2014 more than it earned \u2014 and other items and tax took a further $0.24 net, leaving a $13.19 loss per $100. On a non-GAAP basis it kept $16.61 of operating profit per $100, but $27.13 of that $100 is share-based compensation, the cost shareholders pay through dilution.",
+  "footerNote": "Snowflake reports in thousands (revenue was $1,735,375K); figures here are exact to $0.001M. Excluding stock-based pay and other non-GAAP items, operating income was $288M (a 16.6% margin). Chart note: Snowflake's running costs exceeded its gross profit by $225M and other income covered $1M of that, so the chart draws the remaining $229M net loss as a 'Covered by cash on hand' source, which also covers the $5M tax bill.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+43%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs -$0.87 a year ago",
+      "value": "-$0.65"
+    },
+    {
+      "label": "Product revenue",
+      "note": "+45% YoY, 97% of revenue",
+      "value": "$1.68B"
+    },
+    {
+      "label": "Remaining performance obligations",
+      "note": "contracted future revenue, +21% YoY",
+      "value": "$9.57B"
+    }
+  ],
+  "oneTimers": [
+    "Stock-based compensation-related charges, $470.9M (vs $442.4M a year ago): 27% of revenue and the single largest non-GAAP add-back \u2014 the whole reason GAAP shows a loss and non-GAAP shows a profit. It is a real cost through dilution: the GAAP diluted share count rose to 353.5M from 339.6M a year ago.",
+    "Amortization of acquired intangibles, $42.3M (vs $28.9M a year ago): purchase-accounting amortization, rising as acquisitions flow through \u2014 goodwill is up to $1.64B from $1.19B in January. Excluded from non-GAAP results.",
+    "Net realized and unrealized losses on strategic investments, $42.4M (vs $0.3M a year ago): paper losses on Snowflake's strategic investment portfolio, sitting in \u201cother expense.\u201d",
+    "Convertible senior notes \u2014 $4.3B issued, $548.4M repurchased: $2.3B of notes due 2029 and $2.0B due 2031, $548.4M spent repurchasing older converts (with a $2.9M inducement expense, excluded from non-GAAP results), and $439.6M spent on capped calls to limit dilution. Total converts outstanding: $6.27B.",
+    "Asset impairment related to office facility exits, $0.1M this quarter ($17.9M in the first nine months), and restructuring recoveries of $0.1M. Both excluded from non-GAAP results. No share repurchases this quarter ($0 vs $232.9M a year ago)."
+  ],
+  "otherDetail": "Interest income $51.8M, less $3.1M of interest expense and $48.0M of other expense \u2014 mostly $42.4M of losses on strategic investments \u2014 for net other income of $0.7M.",
+  "periodEnd": "2026-10-31",
+  "pngFooterNote": "Non-GAAP operating income was $288M (16.6% margin).",
+  "quarterLabel": "Q3 FY27",
+  "quarterSlug": "2027-q3",
+  "reportedDate": "2026-12-02",
+  "revenueYoY": "+43%",
+  "segments": [
+    {
+      "amountM": 1681.723,
+      "name": "Product",
+      "note": "Customers pay to store data and run computing and AI workloads on Snowflake's platform, billed by how much they use. Up 45% YoY and 97% of all revenue.",
+      "yoy": "+45%"
+    },
+    {
+      "amountM": 53.652,
+      "name": "Professional services and other",
+      "note": "Help getting set up and moving data onto Snowflake, plus other small items. Down 2% YoY, and it costs more to deliver than it brings in.",
+      "yoy": "-2%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
+    },
+    {
+      "label": "8-K filing (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/snow-20261202.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+45%",
+      "statColor": "#3d7bc8",
+      "text": "Product revenue grew 45% to $1.68B, the fourth straight quarter of faster growth, with net revenue retention rising to 129% and a record 78 customers crossing $1M in annual product spend in one quarter. CoWork is now in 8,500+ accounts.",
+      "title": "Growth reaccelerated \u2014 and it is AI-led"
+    },
+    {
+      "stat": "$471M",
+      "statColor": "#cf5f4e",
+      "text": "The $229M net loss is smaller than the $471M of stock-based compensation in the quarter. Non-GAAP profit was $221M (+69%) at a 16.6% operating margin \u2014 but the cost lands on shareholders through dilution, and the company bought back no stock this quarter.",
+      "title": "The GAAP loss is a stock-compensation story"
+    },
+    {
+      "stat": "$4.3B",
+      "statColor": "#2f3b4c",
+      "text": "Cash jumped to $4.85B after Snowflake issued $4.3B of new convertible notes, while total converts outstanding are now $6.27B. Watch what the war chest gets spent on \u2014 goodwill is already up $445M since January.",
+      "title": "The convertible raise is the balance-sheet event"
+    }
+  ],
+  "ticker": "SNOW",
+  "verdict": "Snowflake accelerated for a fourth straight quarter \u2014 product revenue up 45% to $1.68 billion, its fastest growth in years, with net revenue retention rising to 129% \u2014 but it still lost $229 million on a GAAP basis because $471 million of stock-based compensation eats the entire gross profit, and it raised $4.3 billion of new convertible debt in the quarter."
+}

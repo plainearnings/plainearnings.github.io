@@ -1,0 +1,173 @@
+{
+  "company": "Qualcomm",
+  "flow": {
+    "costOfRevenueM": 3792,
+    "costOfRevenueNote": "What it cost to make and ship the chips and modems sold \u2014 mostly silicon, packaging and royalties paid out.",
+    "equityM": 68,
+    "grossProfitM": 4659,
+    "grossProfitNote": "Revenue left after the direct cost of what was sold \u2014 a 55.1% margin, down from 56.0% a year ago.",
+    "netIncomeM": 1803,
+    "netIncomeNote": "The bottom line: $1.80B of net income, down 52% from $3.73B a year ago.",
+    "operatingIncomeM": 1823,
+    "operatingIncomeNote": "$1.82B of operating profit \u2014 $4.66B of gross profit minus $2.84B of running costs; down 59% YoY, against a year-ago quarter that included a $1.1B fine-reversal benefit.",
+    "opex": [
+      {
+        "amountM": 2222,
+        "name": "Research and development",
+        "note": "Building chips, modems and AI platforms; up 8% YoY.",
+        "short": "R&D"
+      },
+      {
+        "amountM": 618,
+        "name": "SG&A",
+        "note": "Selling, general and administrative \u2014 selling, legal costs and running the company; down 6% YoY."
+      },
+      {
+        "amountM": -4,
+        "name": "Other",
+        "note": "A $4M net benefit this quarter \u2014 unallocated other income; a year ago this line was a $1,059M benefit from the reversal of the European Commission fine."
+      }
+    ],
+    "otherIncomeM": -66,
+    "otherIncomeNote": "Investment and other income outside the core business ($106M), less interest on Qualcomm's debt ($172M).",
+    "revenueM": 8451,
+    "revenueNote": "Money from selling chips and licensing patents \u2014 $7.17B from chips, $1.23B from licensing, $47M from smaller units.",
+    "taxM": 22,
+    "taxNote": "A $22M tax bill \u2014 a 1.3% effective rate, tiny because of foreign-derived intangible income (FDII) deduction benefits and a foreign tax audit benefit."
+  },
+  "follow100": [
+    {
+      "amount": 84.89,
+      "label": "QCT chips"
+    },
+    {
+      "amount": 14.55,
+      "label": "QTL licensing"
+    },
+    {
+      "amount": 0.56,
+      "label": "Other and reconciling items"
+    },
+    {
+      "amount": -44.88,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -26.29,
+      "label": "R&D"
+    },
+    {
+      "amount": -7.31,
+      "label": "SG&A"
+    },
+    {
+      "amount": 0.05,
+      "label": "Other (net benefit)"
+    },
+    {
+      "amount": -0.78,
+      "label": "Other income"
+    },
+    {
+      "amount": 0.8,
+      "label": "Discontinued operations"
+    },
+    {
+      "amount": -0.26,
+      "label": "Tax"
+    },
+    {
+      "amount": 21.33,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows are rounded to the nearest cent; they sum exactly to the $21.33 kept per $100. The cost-of-revenue row is adjusted by a cent so the total lands exactly.",
+  "footerNote": "Qualcomm guided Q4 FY23 revenue to $8.1B\u2013$8.9B and non-GAAP EPS to $1.80\u2013$2.00; it returned $1.3B to shareholders in the quarter.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "\u221223%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $1.87 non-GAAP; $3.29 a year ago",
+      "value": "$1.60"
+    },
+    {
+      "label": "Automotive revenue",
+      "note": "+13% YoY; 11 straight quarters of double-digit growth",
+      "value": "$434M"
+    },
+    {
+      "label": "Cash returned",
+      "note": "$893M dividends + $400M buybacks (4M shares)",
+      "value": "$1.3B"
+    }
+  ],
+  "oneTimers": [
+    "Q3 FY22 included a $1.1B benefit ($0.94 per share) from the reversal of the fine imposed by the European Commission in fiscal 2018, plus the associated accrued interest \u2014 YoY comparisons are against that inflated base.",
+    "Non-GAAP results exclude $613M of share-based compensation, $39M of acquisition-related charges and $48M of losses from revaluing deferred compensation plan liabilities, offset by a matching $48M gain on the related plan assets inside investment income \u2014 the two cancel out.",
+    "Net income includes $68M of income from discontinued operations (Veoneer's Non-Arriver businesses). It is carried as equityM in the flow so the chart balances to the reported $1,803M net income \u2014 see otherDetail.",
+    "The $22M tax bill is a 1.3% effective rate, held down by a $126M benefit from fiscal 2021\u20132022 foreign-derived intangible income (FDII) deductions, a $57M foreign tax audit benefit and a $35M FDII benefit from the requirement to capitalize R&D for tax purposes."
+  ],
+  "otherDetail": "Interest expense of $172M, partly offset by $106M of investment and other income, nets to $66M of other expense. A separate $68M of income from discontinued operations (Veoneer's Non-Arriver businesses) is shown as equityM, so the combined other node is a $2M addition to profit.",
+  "periodEnd": "2023-06-25",
+  "pngFooterNote": "Qualcomm guided Q4 FY23 revenue to $8.1B\u2013$8.9B.",
+  "quarterLabel": "Q3 FY23",
+  "quarterSlug": "2023-q3",
+  "reportedDate": "2023-08-02",
+  "revenueYoY": "\u221223%",
+  "segments": [
+    {
+      "amountM": 7174,
+      "name": "QCT",
+      "note": "The chip business. Inside it: Handsets $5,255M (\u221225% YoY), Automotive $434M (+13%, 11th straight quarter of double-digit growth), IoT $1,485M (\u221224%). Radio-frequency front-end (RFFE) revenue is now reported inside these three streams, not separately.",
+      "yoy": "\u221224%"
+    },
+    {
+      "amountM": 1230,
+      "name": "QTL",
+      "note": "Licensing phone makers to use Qualcomm's patents \u2014 very high margin (66% pre-tax).",
+      "yoy": "\u221219%"
+    },
+    {
+      "amountM": 47,
+      "name": "Other and reconciling items",
+      "note": "Nonreportable segments and QSI investment income; the difference between segment revenue and the reported total.",
+      "yoy": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432823000042/qcom062523erex991.htm"
+    },
+    {
+      "label": "Form 10-Q for the quarter ended Jun 25, 2023 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432823000043/qcom-20230625.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "\u221225%",
+      "statColor": "#3d7bc8",
+      "text": "Handset chips fell 25% YoY to $5.26B and IoT fell 24% to $1.49B as customers worked through excess inventory, pulling QCT revenue down 24% to $7.17B. Automotive grew 13% to $434M \u2014 its 11th straight quarter of double-digit growth \u2014 while licensing (QTL) fell 19% to $1.23B.",
+      "title": "Handsets dragged the quarter down; cars kept climbing"
+    },
+    {
+      "stat": "\u221247%",
+      "statColor": "#3d7bc8",
+      "text": "Operating profit fell 59% to $1.82B, but the year-ago quarter included a $1.1B benefit from reversing a European Commission fine. Strip that out and the operating decline is about 47% \u2014 still steep, driven by the handset slump, while R&D spending rose 8% to $2.22B.",
+      "title": "The profit drop looks worse than it is"
+    },
+    {
+      "stat": "$1.3B",
+      "statColor": "#3e8e5a",
+      "text": "Qualcomm generated $2.66B of operating cash flow and returned $1.3B to shareholders \u2014 $893M of dividends plus $400M of buybacks (4 million shares). Guidance: Q4 FY23 revenue $8.1B\u2013$8.9B and non-GAAP EPS $1.80\u2013$2.00.",
+      "title": "Cash kept flowing back to shareholders"
+    }
+  ],
+  "ticker": "QCOM",
+  "verdict": "Qualcomm's revenue fell 23% to $8.5B and net income dropped 52% to $1.8B as handset demand stayed weak \u2014 but automotive grew 13% for its 11th straight double-digit quarter, and EPS still beat the midpoint of guidance."
+}
