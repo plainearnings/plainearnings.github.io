@@ -1,0 +1,147 @@
+{
+  "company": "DoorDash",
+  "flow": {
+    "costOfRevenueM": 1676,
+    "grossProfitM": 1608,
+    "netIncomeM": 284,
+    "operatingIncomeM": 163,
+    "opex": [
+      {
+        "amountM": 607,
+        "name": "Sales & marketing",
+        "note": "Marketing and promotions to win diners, merchants and couriers."
+      },
+      {
+        "amountM": 351,
+        "name": "Research & development",
+        "note": "Building the delivery platform, including AI and autonomy work."
+      },
+      {
+        "amountM": 388,
+        "name": "General & administrative",
+        "note": "Running the company day to day."
+      },
+      {
+        "amountM": 99,
+        "name": "Depreciation & amortization",
+        "note": "Wear-and-tear on equipment, vehicles and software \u2014 the part not counted inside cost of revenue."
+      }
+    ],
+    "otherIncomeM": 108,
+    "revenueM": 3284,
+    "taxM": -13
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Marketplace services"
+    },
+    {
+      "amount": -51.04,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -18.48,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -10.69,
+      "label": "R&D"
+    },
+    {
+      "amount": -11.81,
+      "label": "G&A"
+    },
+    {
+      "amount": -3.01,
+      "label": "Depreciation & amort."
+    },
+    {
+      "amount": 3.29,
+      "label": "Other income"
+    },
+    {
+      "amount": 0.39,
+      "label": "Tax benefit"
+    },
+    {
+      "amount": 8.65,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "DoorDash reports cost of revenue before depreciation. The $60M of depreciation tied to cost of revenue is included in cost above, so the gross profit shown ($1,608M) matches DoorDash's published figure. Net income attributable to DoorDash stockholders was $285M (a $1M loss sat with non-controlling interests).",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+25%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $(0.38) a year ago",
+      "value": "$0.65"
+    },
+    {
+      "label": "Marketplace GOV",
+      "note": "+23% YoY",
+      "value": "$24.2B"
+    },
+    {
+      "label": "Total orders",
+      "note": "+20% YoY",
+      "value": "761M"
+    }
+  ],
+  "oneTimers": [
+    "The chart's net profit is $284M \u2014 net income including redeemable non-controlling interests. After a $1M loss attributable to those interests, $285M was attributable to DoorDash common stockholders, the headline figure.",
+    "Other income of $59M was primarily a non-cash gain on the deal-contingent currency forward hedging the \u00a32.8B Deliveroo purchase price \u2014 the same forward that swung to an $81M loss the following quarter. The Deliveroo deal was still awaiting regulatory approval and expected to close in Q4 2025.",
+    "General and administrative costs include $29M of certain legal, tax, and regulatory settlements, reserves, and expenses, and $22M of transaction-related costs, mostly for the Deliveroo and SevenRooms deals."
+  ],
+  "otherDetail": "Interest and other items netted +$108M \u2014 $49M of interest income, net, plus $59M of other income, net (mostly the non-cash gain on the Deliveroo deal-contingent forward).",
+  "periodEnd": "2025-06-30",
+  "pngFooterNote": "Cost of revenue includes $60M of depreciation.",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "reportedDate": "2025-08-06",
+  "revenueYoY": "+25%",
+  "segments": [
+    {
+      "amountM": 3284,
+      "name": "Marketplace services",
+      "note": "Commissions from restaurants and stores, delivery fees, and DashPass/Wolt+ memberships across DoorDash's marketplaces. DoorDash reports one revenue stream.",
+      "yoy": "+25%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278925000011/q22025dashex991-pressrelea.htm"
+    },
+    {
+      "label": "Form 10-Q, quarter ended Jun 30, 2025 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278925000012/dash-20250630.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$24.2B",
+      "statColor": "#3d7bc8",
+      "text": "Gross order value rose 23% to $24.2B on 761M orders (+20%), and revenue grew 25% to $3.3B. DoorDash passed 10 billion lifetime orders in the quarter, and kept 13.5 cents of every order dollar as revenue, up from 13.3 cents a year ago, as deliveries got more efficient and advertising grew.",
+      "title": "Record orders, record revenue"
+    },
+    {
+      "stat": "$285M",
+      "statColor": "#3e8e5a",
+      "text": "Net income attributable to DoorDash swung from a $157M loss a year ago to a $285M profit, and operating income went from a $201M loss to a $163M profit. General and administrative costs fell 21% as last year's office-lease and legal charges dropped away, and income tax was a $13M benefit rather than a charge. But $59M of the profit was a paper gain on the currency hedge for the Deliveroo deal, not cash from deliveries.",
+      "title": "From a $157M loss to a $285M profit"
+    },
+    {
+      "stat": "$1.15B",
+      "statColor": "#5b6b7c",
+      "text": "DoorDash closed its $1.15B purchase of SevenRooms, the restaurant reservations platform, on June 13, and raised $2.7B in convertible notes in the quarter. The \u00a32.8B Deliveroo deal is still expected to close in Q4 2025. Adjusted EBITDA rose 52% to $655M and free cash flow was $355M, down from $451M a year ago on working-capital timing.",
+      "title": "SevenRooms is in; Deliveroo is next"
+    }
+  ],
+  "ticker": "DASH",
+  "verdict": "DoorDash swung from a $157 million loss to a $285 million profit as record orders pushed revenue up 25% to $3.3 billion \u2014 though $59 million of that profit was a paper gain on the currency hedge for the Deliveroo deal, not cash from deliveries."
+}

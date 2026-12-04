@@ -1,0 +1,198 @@
+{
+  "company": "Bank of America",
+  "flow": {
+    "costName": "Provision for credit losses",
+    "costOfRevenueM": 1295,
+    "costPlain": "Money set aside for loans expected to go bad \u2014 the closest thing a bank has to a cost of goods sold.",
+    "grossName": "Revenue after credit costs",
+    "grossNote": "after credit costs",
+    "grossProfitM": 26793,
+    "netIncomeM": 8469,
+    "opName": "Profit before tax",
+    "operatingIncomeM": 9456,
+    "opex": [
+      {
+        "amountM": 10523,
+        "name": "Compensation and benefits",
+        "note": "Pay and benefits for the bank's roughly 213,000 employees \u2014 well over half of all running costs."
+      },
+      {
+        "amountM": 1827,
+        "compact": true,
+        "name": "Info processing & comms",
+        "note": "Technology, data processing and communications \u2014 the plumbing of a digital bank.",
+        "shortName": "Info processing & comms"
+      },
+      {
+        "amountM": 1872,
+        "compact": true,
+        "name": "Occupancy and equipment",
+        "note": "Branches, offices, ATMs and the equipment in them."
+      },
+      {
+        "amountM": 1025,
+        "compact": true,
+        "name": "Product delivery",
+        "note": "The cost of moving money: processing payments, producing cards and handling transactions.",
+        "shortName": "Product delivery"
+      },
+      {
+        "amountM": 606,
+        "compact": true,
+        "name": "Professional fees",
+        "note": "Lawyers, auditors and outside consultants."
+      },
+      {
+        "amountM": 572,
+        "compact": true,
+        "name": "Marketing",
+        "note": "Advertising and promoting the bank's products."
+      },
+      {
+        "amountM": 912,
+        "compact": true,
+        "name": "Other operating",
+        "note": "Everything else in the bank's running costs.",
+        "shortName": "Other operating"
+      }
+    ],
+    "otherIncomeM": 0,
+    "revenueM": 28088,
+    "taxM": 987
+  },
+  "follow100": [
+    {
+      "amount": 54.23,
+      "label": "Net interest income"
+    },
+    {
+      "amount": 45.77,
+      "label": "Fees & trading income"
+    },
+    {
+      "amount": -4.61,
+      "label": "Credit costs"
+    },
+    {
+      "amount": -37.47,
+      "label": "Compensation & benefits"
+    },
+    {
+      "amount": -6.5,
+      "label": "Info processing & comms"
+    },
+    {
+      "amount": -6.66,
+      "label": "Occupancy & equipment"
+    },
+    {
+      "amount": -3.65,
+      "label": "Product delivery"
+    },
+    {
+      "amount": -2.16,
+      "label": "Professional fees"
+    },
+    {
+      "amount": -2.04,
+      "label": "Marketing"
+    },
+    {
+      "amount": -3.25,
+      "label": "Other operating"
+    },
+    {
+      "amount": -3.51,
+      "label": "Tax"
+    },
+    {
+      "amount": 30.15,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "People are the bank's biggest cost: $37.47 of every $100 goes to pay and benefits.",
+  "footerNote": "Banks don't report gross profit; the chart follows BAC's own structure.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+11% YoY",
+      "value": "$28.1B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $0.81 a year ago",
+      "value": "$1.06"
+    },
+    {
+      "label": "Net interest income",
+      "note": "+9% YoY",
+      "value": "$15.2B"
+    },
+    {
+      "label": "CET1 ratio",
+      "note": "capital strength, standardized",
+      "value": "11.6%"
+    }
+  ],
+  "oneTimers": [
+    "Preferred stock dividends of $429M sit between net income ($8,469M) and the $8,040M attributable to common shareholders.",
+    "Income tax expense of $987M is only a 10% effective rate \u2014 unusually low because of $1.2B of tax credits and discrete tax items. On the bank's adjusted 23% rate, the tax bill would have been roughly $1.2B higher, so part of this quarter's profit jump is a tax benefit, not operations."
+  ],
+  "periodEnd": "2025-09-30",
+  "pngFooterNote": "Component lines are from its Q3 2025 financial supplement.",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "reportedDate": "2025-10-15",
+  "revenueYoY": "+11%",
+  "segments": [
+    {
+      "amountM": 15233,
+      "name": "Net interest income",
+      "note": "The spread between what the bank earns on loans and securities and what it pays depositors and lenders \u2014 a record quarter, up 9% on bigger loan and deposit balances and repricing of older fixed-rate assets. The net interest yield was 2.01% (fully taxable-equivalent), up from 1.92% a year ago.",
+      "yoy": "+9%"
+    },
+    {
+      "amountM": 12855,
+      "name": "Noninterest income",
+      "note": "Fees and trading: investment and brokerage services of $5,063M (asset management fees $3,972M, up 12%), market making of $3,203M, investment banking fees of $2,013M (up 43%), service charges of $1,632M, card income of $1,629M and a $685M other loss.",
+      "shortName": "Fees & trading income",
+      "yoy": "+13%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000390/bac093025ex991.htm"
+    },
+    {
+      "label": "Quarterly financial supplement (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000390/bac-09302025ex993.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000390/bac-20251015.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+9%",
+      "statColor": "#3d7bc8",
+      "text": "Net interest income reached a record $15,233M as average loans grew 9% to $1.15 trillion and deposits topped $2 trillion. The net interest yield widened to 2.01%, up 9 basis points from a year ago, as older fixed-rate assets repriced to today's higher rates.",
+      "title": "The lending engine earned a record"
+    },
+    {
+      "stat": "+31%",
+      "statColor": "#3d7bc8",
+      "text": "Net income rose 23% to $8,469M and EPS rose 31% to $1.06, helped by a smaller credit-loss provision ($1,295M, down from $1,542M) and an efficiency ratio that improved to 62% from 65%. Revenue grew 11% while expenses rose only 5% \u2014 real operating leverage.",
+      "title": "Profit grew much faster than revenue"
+    },
+    {
+      "stat": "$7.4B",
+      "statColor": "#3e8e5a",
+      "text": "The bank returned $7.4B to shareholders ($5.3B of buybacks, $2.1B of dividends) and raised its quarterly dividend 8%, while keeping its CET1 capital ratio at 11.6%. Net charge-offs were $1,367M \u2014 0.47% of loans, better than 0.58% a year ago.",
+      "title": "Capital is strong and going back to shareholders"
+    }
+  ],
+  "ticker": "BAC",
+  "verdict": "Bank of America's revenue rose 11% to $28.1B with record net interest income of $15.2B, and net income jumped 23% to $8.5B as EPS rose 31% to $1.06 \u2014 helped by a smaller credit-loss provision and a low tax bill."
+}
