@@ -1,6 +1,6 @@
 {
   "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; only the publicly verifiable names - the full list is paywalled) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Raw collections live in startups-data/.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "startups": [
     {
       "name": "Anthropic",
@@ -144,7 +144,9 @@
       "blurb": "Maker of Devin, an autonomous AI software engineer that can independently build and deploy applications, fix bugs and complete engineering tasks.",
       "blurbShort": "Maker of Devin, an autonomous AI software engineer that can independently build and deploy applications, fix bugs and…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised over $3B at a $78B post-money valuation on Dec 3, 2026 — triple its May valuation — with revenue run-rate topping $1.4B (company announcement via Reuters)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -280,7 +282,9 @@
       "blurb": "Runs inference, training, and execution on one platform, helping companies build durable intelligence and run AI models at scale.",
       "blurbShort": "Runs inference, training, and execution on one platform, helping companies build durable intelligence and run AI…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised a $3B Series G on Dec 3, 2026 at a $30B valuation (tranches at $26B and $30B), led by Sands Capital and Altimeter Capital — more than double its June valuation (company announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
