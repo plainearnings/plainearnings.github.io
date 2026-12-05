@@ -1,0 +1,145 @@
+{
+  "company": "Airbnb",
+  "flow": {
+    "costOfRevenueM": 506,
+    "grossProfitM": 1766,
+    "netIncomeM": 154,
+    "operatingIncomeM": 38,
+    "opex": [
+      {
+        "amountM": 303,
+        "name": "Operations and support",
+        "note": "Supporting hosts and guests \u2014 customer service, trust & safety and host insurance."
+      },
+      {
+        "amountM": 568,
+        "name": "Product development",
+        "note": "Building the app and new products like experiences and services."
+      },
+      {
+        "amountM": 563,
+        "name": "Sales & marketing",
+        "note": "Marketing to win travelers and hosts."
+      },
+      {
+        "amountM": 294,
+        "name": "General & administrative",
+        "note": "Running the company day to day."
+      }
+    ],
+    "otherIncomeM": 135,
+    "revenueM": 2272,
+    "taxM": 19
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Stays & experiences"
+    },
+    {
+      "amount": -22.27,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -13.34,
+      "label": "Operations & support"
+    },
+    {
+      "amount": -25.0,
+      "label": "Product development"
+    },
+    {
+      "amount": -24.78,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -12.94,
+      "label": "G&A"
+    },
+    {
+      "amount": 5.94,
+      "label": "Other income"
+    },
+    {
+      "amount": -0.84,
+      "label": "Tax"
+    },
+    {
+      "amount": 6.78,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+6%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "diluted",
+      "value": "$0.24"
+    },
+    {
+      "label": "Nights & seats booked",
+      "note": "+8% YoY",
+      "value": "143.1M"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "78% of revenue",
+      "value": "$1,781M"
+    }
+  ],
+  "oneTimers": [
+    "$37M non-cash impairment charge on investments in privately-held companies, recorded in other expense, net (10-Q) \u2014 the main reason other expense rose to $38M from $10M a year ago."
+  ],
+  "otherDetail": "Interest and other items netted +$135M: $173M of interest earned (Airbnb holds billions in guest payments before stays happen), minus $38M of other expense \u2014 mostly $37M of impairment charges on investments in privately-held companies, partly offset by $8M of foreign-exchange gains, per the 10-Q.",
+  "periodEnd": "2025-03-31",
+  "pngFooterNote": "Profit squeezed by hiring costs and a $37M write-down.",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2025-05-01",
+  "revenueYoY": "+6%",
+  "segments": [
+    {
+      "amountM": 2272,
+      "name": "Stays & experiences",
+      "note": "Service fees charged to hosts and guests on every booking \u2014 Airbnb owns almost no property, so its revenue is a cut of each stay. One revenue stream.",
+      "yoy": "+6%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official shareholder letter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312525109934/d40594dex991.htm"
+    },
+    {
+      "label": "Quarterly report, Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972025000017/abnb-20250331.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "143.1M",
+      "statColor": "#3d7bc8",
+      "text": "Nights and seats booked rose 8% and gross booking value rose 7% to $24.5B (9% excluding FX), even against a Q1 2024 that had a Leap Day. Revenue would have grown 11% excluding FX and the Easter timing shift. Outside North America, nights booked grew 11%.",
+      "title": "Bookings grew despite a tough comparison"
+    },
+    {
+      "stat": "$38M",
+      "statColor": "#3e8e5a",
+      "text": "Operating income fell to $38M from $101M a year ago as product development spending jumped 20% on headcount growth \u2014 stock-based pay rose to $358M. Net income fell 42% to $154M, also hit by a $37M write-down on private-company investments and lower interest income.",
+      "title": "Profit squeezed by hiring and stock pay"
+    },
+    {
+      "stat": "$1.8B",
+      "statColor": "#5b6b7c",
+      "text": "Free cash flow was $1.8B \u2014 78 cents of every revenue dollar \u2014 and $4.4B over the trailing twelve months. Airbnb repurchased $807M of stock and will launch Services and reimagined Experiences on May 13, guiding Q2 revenue of $2.99\u20133.05B, up 9\u201311%.",
+      "title": "Cash machine, with a big launch ahead"
+    }
+  ],
+  "ticker": "ABNB",
+  "verdict": "Bookings stayed strong \u2014 143.1 million nights and seats pushed revenue up 6% to $2.3B \u2014 but profit fell 42% to $154M as hiring and stock-based pay pushed costs up and a $37M write-down hit private investments."
+}
