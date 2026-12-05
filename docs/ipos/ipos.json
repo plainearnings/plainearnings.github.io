@@ -132,7 +132,7 @@
       "dealSize": "~$3.5B (reported; targeting up to ~$35B valuation)",
       "exchange": "NYSE (planned)",
       "expectedDate": null,
-      "expectedNote": "Filed — the CEO's end-of-2026 listing target is in doubt: executives are weighing delaying the listing until 2027 amid the tech sell-off, with no final decision (Telegraph/Reuters, Nov 10)",
+      "expectedNote": "Filed — listing pushed into 2027: Bloomberg reported Dec 3 that Nscale is weighing a Q1 listing, with March the likeliest window",
       "filedDate": "2026-09-18",
       "name": "Nscale Limited",
       "priceRange": null,
@@ -140,6 +140,10 @@
       "sharesOffered": null,
       "slug": "nscale",
       "sources": [
+        {
+          "label": "Dealroom — Nscale pushes its IPO into 2027 (Bloomberg, Dec 3)",
+          "url": "https://dealroom.co/news/178758-nscale-pushes-its-ipo-into-2027-adding-pressure-to-fund-its-anthropic-da/"
+        },
         {
           "label": "Reuters — Nscale weighs delaying its $35B listing until next year (Telegraph report, Nov 10)",
           "url": "https://ktwb.com/2026/11/10/ai-cloud-firm-nscale-considers-delaying-35-billion-listing-the-telegraph-reports/"
@@ -163,7 +167,8 @@
       "valuation": "Up to ~$35B (reported)",
       "watchNotes": [
         "Reported Nov 22 (Financial Times): Nscale has paused most hiring ahead of the planned listing, against $28.9B in infrastructure commitments and about $1.5B of cash; the report expects it to enter 2027 without a priced IPO",
-        "Reported Nov 10 (Telegraph/Reuters): executives weighing delaying the listing until 2027 amid the tech sell-off; Microsoft declined an option to expand its Texas data-centre agreement",
+        "Reported Dec 3 (Bloomberg): Nscale has pushed the listing into 2027, weighing a Q1 listing with March the likeliest window; the delay adds pressure to fund its Anthropic data-centre build",
+        "CEO Josh Payne told staff Nov 24 that Nscale has enough capital to stay private for the foreseeable future (Financial Times)",
         "Amended filing Nov 12: Nscale said it had yet to obtain binding financing commitments for its Anthropic agreements",
         "One of the largest pure AI-infrastructure IPOs in the pipeline"
       ],
@@ -209,7 +214,7 @@
       "dealSize": "~$665M",
       "exchange": null,
       "expectedDate": null,
-      "expectedNote": "Filed — waiting for a listing date",
+      "expectedNote": "Postponed indefinitely Sep 22, 2026, hours before pricing, citing market conditions; no new date set",
       "filedDate": "2026-08-28",
       "name": "Bamboo Insurance Services",
       "priceRange": "$18–$20",
@@ -217,6 +222,10 @@
       "sharesOffered": "35M",
       "slug": "bamboo-insurance",
       "sources": [
+        {
+          "label": "IPOScoop — Bamboo Insurance Services (Postponed)",
+          "url": "https://www.iposcoop.com/ipo/bamboo-insurance-services/"
+        },
         {
           "label": "StockAnalysis IPO filings — BMB filed Aug 28, 2026",
           "url": "https://stockanalysis.com/ipos/filings/"
@@ -227,6 +236,8 @@
       "ticker": "BMB",
       "valuation": null,
       "watchNotes": [
+        "Postponed indefinitely on Sep 22, 2026, hours before it was due to price, citing market conditions — despite terms already being set",
+        "All 35M shares come from selling stockholders, so the company itself receives no proceeds",
         "~$665M deal size is large for an insurer IPO",
         "Home insurance is a hot topic in states facing insurer exits and rising premiums"
       ],
@@ -272,6 +283,10 @@
       "slug": "dayone-data-centers",
       "sources": [
         {
+          "label": "Seeking Alpha — US IPO weekly recap: AI-buildout concerns delayed DayOne's plans (Dec 4, 2026)",
+          "url": "https://seekingalpha.com/article/4975079-us-ipo-weekly-recap-2-spacs-debut-in-quiet-start-to-december"
+        },
+        {
           "label": "StockAnalysis IPO filings — DODC filed Oct 5, 2026",
           "url": "https://stockanalysis.com/ipos/filings/"
         }
@@ -281,6 +296,7 @@
       "ticker": "DODC",
       "valuation": null,
       "watchNotes": [
+        "Reported Dec 4, 2026 (Seeking Alpha / Renaissance Capital): growing concerns around the AI build-out have delayed DayOne's IPO plans, with several major issuers now looking to early 2027 instead",
         "Another way the AI build-out reaches the IPO market",
         "No terms filed yet — earliest-stage entry on this page"
       ],
@@ -450,5 +466,5 @@
     }
   ],
   "note": "Curated upcoming US IPOs for Plain Earnings: companies with a scheduled listing date, plus notable companies that have publicly filed and are waiting for a date. After a company lists, its status becomes 'listed' (with listedDate and finalPrice) and it stays on the page for 10 days before being removed. Terms come from SEC filings as summarised by StockAnalysis and press reports; dates and terms can change. Maintained alongside company-list.md.",
-  "updated": "2026-11-30"
+  "updated": "2026-12-05"
 }
