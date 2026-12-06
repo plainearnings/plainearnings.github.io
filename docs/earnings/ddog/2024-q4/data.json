@@ -1,0 +1,139 @@
+{
+  "company": "Datadog",
+  "flow": {
+    "costOfRevenueM": 144.178,
+    "grossProfitM": 593.549,
+    "netIncomeM": 45.594,
+    "operatingIncomeM": 9.392,
+    "opex": [
+      {
+        "amountM": 316.314,
+        "name": "Research & development",
+        "note": "Building the platform and its AI features \u2014 by far the biggest running cost."
+      },
+      {
+        "amountM": 207.947,
+        "name": "Sales & marketing",
+        "note": "Selling to engineering and security teams at large companies."
+      },
+      {
+        "amountM": 59.896,
+        "name": "General & administrative",
+        "note": "Running the company day to day."
+      }
+    ],
+    "otherIncomeM": 44.434,
+    "revenueM": 737.727,
+    "taxM": 8.232
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Platform subscriptions"
+    },
+    {
+      "amount": -19.54,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -42.87,
+      "label": "R&D"
+    },
+    {
+      "amount": -28.19,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -8.12,
+      "label": "G&A"
+    },
+    {
+      "amount": 6.02,
+      "label": "Other income"
+    },
+    {
+      "amount": -1.12,
+      "label": "Tax"
+    },
+    {
+      "amount": 6.18,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows sum exactly; R&D is shown a cent lower than its exact share so the rounded rows add up.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+25%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $0.49 non-GAAP",
+      "value": "$0.13"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "33% of revenue",
+      "value": "$241M"
+    },
+    {
+      "label": "$100k+ ARR customers",
+      "note": "+13% YoY",
+      "value": "3,610"
+    }
+  ],
+  "oneTimers": [
+    "Datadog issued $1 billion of 0% Convertible Senior Notes due 2029 in a private placement during the quarter \u2014 new debt that bears no regular interest and matures December 1, 2029. Cash on hand rose with it: cash and marketable securities ended the year at $4.2 billion."
+  ],
+  "otherDetail": "Other income of $44M, net \u2014 $47M of interest income and other income, less $3M of interest expense, on Datadog's $4.2B of cash and marketable securities.",
+  "periodEnd": "2024-12-31",
+  "quarterLabel": "Q4 2024",
+  "quarterSlug": "2024-q4",
+  "reportedDate": "2025-02-13",
+  "revenueYoY": "+25%",
+  "segments": [
+    {
+      "amountM": 737.727,
+      "name": "Platform subscriptions",
+      "note": "One integrated platform \u2014 monitoring, security and AI observability, priced per host and per feature. Datadog reports a single revenue stream.",
+      "yoy": "+25%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000017/ex-991x20241231x8k.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000017/ddog-20250213.htm"
+    },
+    {
+      "label": "Form 10-K for the year ended December 31, 2024 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000025/ddog-20241231.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+25%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue grew 25% to $738M, and customers spending $100k+ a year rose 13% to about 3,610 \u2014 plus 462 customers now spend $1M+ a year, up 17%. Existing customers keep expanding too: the dollar-based net retention rate was in the high-110s%.",
+      "title": "Growth held strong"
+    },
+    {
+      "stat": "$9M vs $179M",
+      "statColor": "#b8443c",
+      "text": "GAAP operating income was just $9M (a 1% margin); non-GAAP operating income was $179M (24%). Almost the entire gap is $158M of stock-based compensation \u2014 pay delivered in shares rather than cash.",
+      "title": "Two operating profits"
+    },
+    {
+      "stat": "$241M",
+      "statColor": "#3e8e5a",
+      "text": "Free cash flow was $241M in one quarter \u2014 33 cents per revenue dollar \u2014 and Datadog ended the year with $4.2B of cash and marketable securities, after issuing $1B of 0% convertible notes due 2029.",
+      "title": "Cash keeps piling up"
+    }
+  ],
+  "ticker": "DDOG",
+  "verdict": "Datadog grew revenue 25% to $738M and made a $46M net profit, but its core operations earned just $9M on a GAAP basis \u2014 $158M of stock pay is the whole gap to its $179M non-GAAP operating profit."
+}

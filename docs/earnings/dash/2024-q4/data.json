@@ -1,0 +1,151 @@
+{
+  "company": "DoorDash",
+  "flow": {
+    "costOfRevenueM": 1501,
+    "grossProfitM": 1372,
+    "netIncomeM": 139,
+    "operatingIncomeM": 117,
+    "opex": [
+      {
+        "amountM": 541,
+        "name": "Sales & marketing",
+        "note": "Marketing and promotions to win diners, merchants and couriers."
+      },
+      {
+        "amountM": 297,
+        "name": "Research & development",
+        "note": "Building the delivery platform, including AI and new categories."
+      },
+      {
+        "amountM": 324,
+        "name": "General & administrative",
+        "note": "Running the company day to day."
+      },
+      {
+        "amountM": 93,
+        "name": "Depreciation & amortization",
+        "note": "Wear-and-tear on equipment, vehicles and software \u2014 the part not counted inside cost of revenue."
+      }
+    ],
+    "otherIncomeM": 59,
+    "revenueM": 2873,
+    "taxM": 37
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Marketplace services"
+    },
+    {
+      "amount": -52.24,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -18.83,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -10.34,
+      "label": "R&D"
+    },
+    {
+      "amount": -11.28,
+      "label": "G&A"
+    },
+    {
+      "amount": -3.24,
+      "label": "Depreciation & amort."
+    },
+    {
+      "amount": 2.05,
+      "label": "Other income"
+    },
+    {
+      "amount": -1.28,
+      "label": "Tax"
+    },
+    {
+      "amount": 4.84,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "DoorDash reports cost of revenue before depreciation. The $48M of depreciation tied to cost of revenue is included in cost above, so the gross profit shown ($1,372M) matches DoorDash's published figure. Net income attributable to DoorDash stockholders was $141M (a $2M loss sat with redeemable non-controlling interests).",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+25%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $(0.39) a year ago",
+      "value": "$0.33"
+    },
+    {
+      "label": "Marketplace GOV",
+      "note": "+21% YoY",
+      "value": "$21.3B"
+    },
+    {
+      "label": "Total orders",
+      "note": "+19% YoY",
+      "value": "685M"
+    }
+  ],
+  "oneTimers": [
+    "The chart's net profit is $139M \u2014 net income including redeemable non-controlling interests. After a $2M loss attributable to those interests, $141M was attributable to DoorDash common stockholders, the headline figure.",
+    "General and administrative costs include $30M of certain legal, tax, and regulatory settlements, reserves, and expenses, plus $5M of transaction-related costs.",
+    "Stock-based compensation expense and certain payroll tax expense was $273M in the quarter, flat with $272M a year ago."
+  ],
+  "otherDetail": "Interest and other items netted +$59M \u2014 $51M of interest income, net, plus $8M of other income, net.",
+  "periodEnd": "2024-12-31",
+  "pngFooterNote": "Cost of revenue includes $48M of depreciation.",
+  "quarterLabel": "Q4 2024",
+  "quarterSlug": "2024-q4",
+  "reportedDate": "2025-02-11",
+  "revenueYoY": "+25%",
+  "segments": [
+    {
+      "amountM": 2873,
+      "name": "Marketplace services",
+      "note": "Commissions from restaurants and stores, delivery fees, and DashPass/Wolt+ memberships across DoorDash's marketplaces. DoorDash reports one revenue stream.",
+      "yoy": "+25%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828025004877/dashq42024ex991-pressrelea.htm"
+    },
+    {
+      "label": "Form 8-K, filed Feb 11, 2025 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828025004877/dash-20250211.htm"
+    },
+    {
+      "label": "Form 10-K, year ended Dec 31, 2024 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828025005715/dash-20241231.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "685M",
+      "statColor": "#3d7bc8",
+      "text": "Total Orders rose 19% to a record 685 million and Marketplace GOV rose 21% to $21.3B, pushing revenue up 25% to $2.9B. Net Revenue Margin widened to 13.5% from 13.1% a year ago, and gross profit rose 34% to $1.4B as direct costs grew more slowly than orders.",
+      "title": "Record orders, record revenue"
+    },
+    {
+      "stat": "$141M",
+      "statColor": "#3e8e5a",
+      "text": "Net income attributable to DoorDash swung from a $154M loss a year ago to a $141M profit, and operating income went from an $89M loss to a $117M profit. Adjusted EBITDA rose 56% to $566M, and for the full year DoorDash earned $123M \u2014 its first full year of positive GAAP net income. Q4 free cash flow was $420M on $518M of operating cash flow.",
+      "title": "First full year of GAAP profit"
+    },
+    {
+      "stat": "$5.0B",
+      "statColor": "#5b6b7c",
+      "text": "In February 2025 the board authorized repurchasing up to $5.0B of Class A stock, including the $876M remaining under the prior authorization (DoorDash bought back $224M of stock in 2024). For Q1 2025, DoorDash guided Marketplace GOV of $22.6\u201323.0B and adjusted EBITDA of $550\u2013600M.",
+      "title": "Bigger buyback, steady guidance"
+    }
+  ],
+  "ticker": "DASH",
+  "verdict": "DoorDash swung from a $154 million loss to a $141 million profit as record orders pushed revenue up 25% to $2.9 billion \u2014 capping its first full year of GAAP profit, with a new $5 billion buyback to go with it."
+}

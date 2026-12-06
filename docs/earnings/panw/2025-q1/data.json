@@ -1,0 +1,152 @@
+{
+  "company": "Palo Alto Networks",
+  "flow": {
+    "costOfRevenueM": 554,
+    "grossProfitM": 1585,
+    "netIncomeM": 351,
+    "operatingIncomeM": 287,
+    "opex": [
+      {
+        "amountM": 480,
+        "name": "Research & development",
+        "note": "Building the security platforms \u2014 engineers and new products, up 17% as hiring and the QRadar acquisition added costs."
+      },
+      {
+        "amountM": 720,
+        "name": "Sales & marketing",
+        "note": "Selling security platforms to enterprises \u2014 the largest running cost, a third of revenue."
+      },
+      {
+        "amountM": 98,
+        "name": "General & administrative",
+        "note": "Running the company day to day \u2014 down 19%, helped by a $41M release of a previously accrued legal charge."
+      }
+    ],
+    "otherIncomeM": 82,
+    "revenueM": 2139,
+    "taxM": 18
+  },
+  "follow100": [
+    {
+      "amount": 83.46,
+      "label": "Subscription & support"
+    },
+    {
+      "amount": 16.54,
+      "label": "Product"
+    },
+    {
+      "amount": -25.91,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -22.46,
+      "label": "R&D"
+    },
+    {
+      "amount": -33.67,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -4.57,
+      "label": "G&A"
+    },
+    {
+      "amount": 3.84,
+      "label": "Other income"
+    },
+    {
+      "amount": -0.84,
+      "label": "Tax"
+    },
+    {
+      "amount": 16.4,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference: on rounded rows the kept profit comes to $16.39 per $100, vs $16.40 exact.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+14%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $1.56 non-GAAP",
+      "value": "$0.99"
+    },
+    {
+      "label": "Next-Gen Security ARR",
+      "note": "+40% YoY",
+      "value": "$4.5B"
+    },
+    {
+      "label": "Remaining performance obligation",
+      "note": "+20% YoY",
+      "value": "$12.6B"
+    }
+  ],
+  "oneTimers": [
+    "Litigation-related charges were a $41.2M credit \u2014 a release of a previously accrued legal contingency charge \u2014 versus a $1.8M charge a year ago. That release is the main reason G&A fell 19% and it flatters operating income; non-GAAP results exclude it.",
+    "The tax provision was only $17.9M, a 4.9% effective rate versus $88.4M (31.3%) a year ago, helped by a $137.4M deferred tax benefit. That low tax bill is a big part of why GAAP net income jumped 81% while operating income rose 33%.",
+    "Share-based compensation-related charges of $315.1M and amortization of acquired intangibles of $40.7M are excluded from non-GAAP results \u2014 but stock pay dilutes shareholders, and it is the biggest reason GAAP profit ($351M) trails non-GAAP profit ($545M). Acquisition-related costs of $15.1M are also excluded from non-GAAP results.",
+    "The board approved a two-for-one stock split: stockholders of record on December 12, 2024 receive one extra share per share held, and trading begins on a split-adjusted basis December 16, 2024. Per-share figures in this release are pre-split \u2014 the $0.99 GAAP EPS would be about $0.50 after the split \u2014 while later quarters report split-adjusted figures, so do not compare EPS across the split directly."
+  ],
+  "otherDetail": "Other income of $82M, net \u2014 $83.3M of other income, mostly interest income on cash and investments, less $1.2M of interest expense (shown as $82M; the release reports to one decimal).",
+  "periodEnd": "2024-10-31",
+  "quarterLabel": "Q1 FY25",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2024-11-20",
+  "revenueYoY": "+14%",
+  "segments": [
+    {
+      "amountM": 1785,
+      "name": "Subscription & support",
+      "note": "Security software subscriptions and support contracts \u2014 the recurring core, 83% of revenue; Next-Gen Security ARR grew 40% to $4.5B.",
+      "yoy": "+16%"
+    },
+    {
+      "amountM": 354,
+      "name": "Product",
+      "note": "Firewall hardware and appliances shipped to customers.",
+      "yoy": "+4%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000036/ex991q125earningsrelease.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000036/panw-20241120.htm"
+    },
+    {
+      "label": "Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000040/panw-20241031.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+40%",
+      "statColor": "#3d7bc8",
+      "text": "Next-Generation Security ARR \u2014 subscriptions to its newer software platforms \u2014 grew 40% to $4.5B, and remaining performance obligations, contracted revenue not yet delivered, grew 20% to $12.6B, nearly 6\u00d7 this quarter's sales. The ARR figure now includes QRadar software-as-a-service contracts acquired from IBM on August 31, 2024. CEO Nikesh Arora credited customers adopting the company's platformization push.",
+      "title": "The new platforms are compounding fast"
+    },
+    {
+      "stat": "+81%",
+      "statColor": "#b8443c",
+      "text": "GAAP net income of $351M rose 81% from $194M a year ago, but the comparison is flattered: a $41.2M release of a legal charge cut G&A, and the tax bill fell to $17.9M from $88.4M. Operating income rose a cleaner 33% to $287M, and non-GAAP profit rose 17% to $545M, or $1.56 per share.",
+      "title": "Profit jumped \u2014 with some help"
+    },
+    {
+      "stat": "$9.12\u2013$9.17B",
+      "statColor": "#3e8e5a",
+      "text": "Management raised full-year guidance: revenue of $9.12\u2013$9.17B, up 14%, with Next-Gen Security ARR of $5.52\u2013$5.57B and a non-GAAP operating margin of 27.5\u201328.0%. Fiscal Q2 revenue is guided to $2.22\u2013$2.25B. Operating cash flow was $1.51B and free cash flow about $1.47B after $44M of capex; the company held $2.28B of cash plus $5.23B of investments at quarter end.",
+      "title": "Guidance raised for the year"
+    }
+  ],
+  "ticker": "PANW",
+  "verdict": "Palo Alto Networks grew revenue 14% to $2.14B with Next-Gen Security ARR up 40% to $4.5B, and GAAP profit jumped 81% to $351M \u2014 flattered by a $41M legal-charge release and a low tax bill \u2014 as management raised full-year guidance."
+}

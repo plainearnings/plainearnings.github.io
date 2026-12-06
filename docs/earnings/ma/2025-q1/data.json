@@ -1,0 +1,167 @@
+{
+  "company": "Mastercard",
+  "flow": {
+    "costOfRevenueM": 0,
+    "grossName": "Net revenue",
+    "grossNote": "already net of $4.6B of rebates",
+    "grossPlain": "Mastercard reports revenue already net of the $4,579M of rebates and incentives it pays banks and merchants to win card business \u2014 so there is no separate cost-of-revenue line in its books. The costs were taken out before revenue was counted.",
+    "grossProfitM": 7250,
+    "netIncomeM": 3280,
+    "operatingIncomeM": 4149,
+    "opex": [
+      {
+        "amountM": 2523,
+        "name": "General and administrative",
+        "note": "Salaries, technology and offices for the people who run the network \u2014 by far Mastercard's biggest cost."
+      },
+      {
+        "amountM": 152,
+        "compact": true,
+        "name": "Advertising and marketing",
+        "note": "Brand campaigns, sponsorships and the 'Priceless' advertising."
+      },
+      {
+        "amountM": 275,
+        "compact": true,
+        "name": "Depreciation and amortization",
+        "note": "Spreading the cost of buildings, data centers, equipment and acquired technology."
+      },
+      {
+        "amountM": 151,
+        "compact": true,
+        "name": "Provision for litigation",
+        "note": "A legal provision \u2014 a change in estimate tied to the claims of merchants who opted out of the U.S. merchant class litigation \u2014 Mastercard flags this as a special item."
+      }
+    ],
+    "otherIncomeM": -118,
+    "revenueM": 7250,
+    "taxM": 751
+  },
+  "follow100": [
+    {
+      "amount": 61.13,
+      "label": "Payment network"
+    },
+    {
+      "amount": 38.87,
+      "label": "Value-added services"
+    },
+    {
+      "amount": -34.8,
+      "label": "General and administrative"
+    },
+    {
+      "amount": -2.1,
+      "label": "Advertising and marketing"
+    },
+    {
+      "amount": -3.79,
+      "label": "Depreciation and amortization"
+    },
+    {
+      "amount": -2.08,
+      "label": "Provision for litigation"
+    },
+    {
+      "amount": -1.63,
+      "label": "Other expense, net"
+    },
+    {
+      "amount": -10.36,
+      "label": "Tax"
+    },
+    {
+      "amount": 45.24,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "The striking thing: Mastercard keeps $45.24 of every $100 \u2014 a net margin most businesses can only dream of \u2014 because the network's costs are mostly people and technology, not goods. But $4,579M of the $9,011M it billed in assessments went straight back to banks as rebates before revenue was even counted.",
+  "kpis": [
+    {
+      "label": "Net revenue",
+      "note": "+14% YoY",
+      "value": "$7.3B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $3.73 adjusted",
+      "value": "$3.59"
+    },
+    {
+      "label": "Cross-border volume",
+      "note": "growth, local currency",
+      "value": "+15%"
+    },
+    {
+      "label": "Value-added services",
+      "note": "net revenue, +16% YoY",
+      "value": "$2.8B"
+    }
+  ],
+  "oneTimers": [
+    "A $151M litigation provision \u2014 a change in estimate tied to the claims of merchants who opted out of the U.S. merchant class litigation \u2014 is flagged by Mastercard as a special item. Excluding it and $29M of net losses on equity investments, adjusted net income was $3.4B and adjusted EPS was $3.73.",
+    "The effective tax rate rose to 18.6% from 15.4% a year ago, mostly because the 15% global minimum tax (Pillar 2) took effect in 2025 in Singapore and other jurisdictions \u2014 partly offset by a Singapore incentive grant.",
+    "Mastercard bought back 4.7 million shares for $2.5B in the quarter and paid $694M in dividends; a further 1.7 million shares for $884M were repurchased through April 28, leaving $11.8B authorized for buybacks."
+  ],
+  "otherDetail": "Investment income of $88M and other income of $5M, outweighed by $182M of interest expense and $29M of net losses on equity investments \u2014 net \u2212$118M.",
+  "periodEnd": "2025-03-31",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2025-05-01",
+  "revenueYoY": "+14%",
+  "segments": [
+    {
+      "amountM": 4432,
+      "name": "Payment network",
+      "note": "The toll for running the card network \u2014 the fees banks pay per swipe, after the $4,579M of rebates Mastercard pays to win and keep card business. Gross assessments before those rebates were $9,011M: domestic $2,658M, cross-border $2,595M, transaction processing $3,527M, other $231M.",
+      "yoy": "+13%"
+    },
+    {
+      "amountM": 2818,
+      "name": "Value-added services and solutions",
+      "note": "Everything beyond the swipe: fraud screening, data analytics, consulting, identity and cybersecurity tools sold to banks and merchants \u2014 now 39% of net revenue and the faster-growing part.",
+      "shortName": "Value-added services",
+      "yoy": "+16%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000088/ma03312025-exx991xearnings.htm"
+    },
+    {
+      "label": "8-K filing (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000088/ma-20250501.htm"
+    },
+    {
+      "label": "Form 10-Q, quarter ended Mar 31, 2025, revenue split (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000090/ma-20250331.htm"
+    },
+    {
+      "label": "Mastercard investor relations",
+      "url": "https://investor.mastercard.com"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+15%",
+      "statColor": "#3d7bc8",
+      "text": "Cross-border volume jumped 15% on a local-currency basis, gross dollar volume grew 9% to $2.4 trillion and switched transactions rose 9% \u2014 people are spending, and spending abroad.",
+      "title": "Cross-border is the volume story"
+    },
+    {
+      "stat": "$2.8B",
+      "statColor": "#3e8e5a",
+      "text": "Value-added services net revenue hit $2,818M \u2014 fraud tools, data and consulting now bring in 39 cents of every revenue dollar, and they grew faster than the payment network itself (+13%).",
+      "title": "The services side keeps outgrowing the network"
+    },
+    {
+      "stat": "$3.2B",
+      "statColor": "#5b6b7c",
+      "text": "Mastercard repurchased 4.7 million shares for $2.5B in the quarter and paid $694M in dividends \u2014 returning about $3.2B to shareholders in three months, with $11.8B still authorized for buybacks.",
+      "title": "The buyback machine kept running"
+    }
+  ],
+  "ticker": "MA",
+  "verdict": "Net revenue rose 14% to $7.3 billion as cross-border spending jumped 15% and value-added services grew 16% \u2014 and Mastercard kept $3.3 billion as profit, a 45% net margin."
+}
