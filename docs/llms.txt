@@ -6,6 +6,8 @@
 
 - [Home — search all companies](https://bragdoc.net/)
 - [Upcoming IPOs](https://bragdoc.net/ipos/): companies about to list, with filing terms in plain English
+- [Top Startups](https://bragdoc.net/startups/): the 200 most promising private companies, from four published rankings
+- [Weekly digest](https://bragdoc.net/weekly-digest/): everything new on the site each week, in plain English — subscribe by RSS at https://bragdoc.net/weekly-digest/feed.xml
 - [RSS feed](https://bragdoc.net/feed.xml): every new report, site-wide
 
 ## Most-read companies
@@ -43,5 +45,5 @@
 
 ## Full index and machine-readable data
 
-- All 543 companies (S&P 500, Nasdaq-100 and major AI names) live under https://bragdoc.net/earnings/{ticker-lowercase}/ — the complete list is at https://bragdoc.net/companies.json and in the sitemap at https://bragdoc.net/sitemap.xml
+- All 550 companies (S&P 500, Nasdaq-100 and major AI names) live under https://bragdoc.net/earnings/{ticker-lowercase}/ — the complete list is at https://bragdoc.net/companies.json and in the sitemap at https://bragdoc.net/sitemap.xml
 - Every report page has a structured JSON twin: https://bragdoc.net/earnings/{ticker}/{fiscal-year}-q{n}/data.json (verdict, key figures, segment flows, sources)

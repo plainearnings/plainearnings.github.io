@@ -174,3 +174,12 @@ main .sub { font-size: 17px; color: #44506a; max-width: 720px; }
 /* Top Startups */
 .chip-wellrun { background: #dcefe5; color: #256048; }
 .chip-rising { background: #dbe7fd; color: #1d4fb8; }
+
+/* weekly digest */
+.rss-box { background: #eef2f8; border: 1px solid #dbe2ec; border-radius: 10px; padding: 14px 18px; margin: 0 0 8px; font-size: 16px; }
+.digest-entry { border-top: 1px solid #e3e8ef; padding: 28px 0 8px; }
+.digest-entry h2 { margin-bottom: 4px; }
+.digest-entry .week-date { color: #6b7686; font-size: 14px; margin: 0 0 12px; }
+.digest-entry h3 { font-size: 19px; margin: 22px 0 6px; }
+.digest-entry ul { margin: 0 0 8px; padding-left: 20px; }
+.digest-entry li { margin: 4px 0; line-height: 1.5; }
