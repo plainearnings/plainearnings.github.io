@@ -1,0 +1,148 @@
+{
+  "company": "Airbnb",
+  "flow": {
+    "costOfRevenueM": 465,
+    "grossProfitM": 3267,
+    "netIncomeM": 1368,
+    "operatingIncomeM": 1525,
+    "opex": [
+      {
+        "amountM": 369,
+        "name": "Operations and support",
+        "note": "Supporting hosts and guests \u2014 customer service, trust & safety and host insurance."
+      },
+      {
+        "amountM": 524,
+        "name": "Product development",
+        "note": "Building the app and new products like experiences and services."
+      },
+      {
+        "amountM": 514,
+        "name": "Sales & marketing",
+        "note": "Marketing to win travelers and hosts."
+      },
+      {
+        "amountM": 335,
+        "name": "General & administrative",
+        "note": "Running the company day to day."
+      }
+    ],
+    "otherIncomeM": 210,
+    "revenueM": 3732,
+    "taxM": 367
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Stays & experiences"
+    },
+    {
+      "amount": -12.46,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -9.89,
+      "label": "Operations & support"
+    },
+    {
+      "amount": -14.04,
+      "label": "Product development"
+    },
+    {
+      "amount": -13.77,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -8.98,
+      "label": "G&A"
+    },
+    {
+      "amount": 5.63,
+      "label": "Other income"
+    },
+    {
+      "amount": -9.83,
+      "label": "Tax"
+    },
+    {
+      "amount": 36.66,
+      "label": "Kept as profit"
+    }
+  ],
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+10%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "diluted",
+      "value": "$2.13"
+    },
+    {
+      "label": "Nights & seats booked",
+      "note": "+8% YoY",
+      "value": "122.8M"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "29% of revenue",
+      "value": "$1,078M"
+    }
+  ],
+  "oneTimers": [
+    "The year-ago quarter (Q3 2023) included a $2.8B one-time tax benefit from the release of a valuation allowance on certain deferred tax assets \u2014 it turned that quarter's tax line into a $2,695M benefit and lifted net income to $4,374M. The year-over-year net income comparison is meaningless without it; excluding it, Q3 2023 net income was about $1.6B."
+  ],
+  "otherDetail": "Interest and other items netted +$210M: $207M of interest earned (Airbnb holds billions in guest payments before stays happen), plus $3M of other income, net. Stock-based pay was $362M in the quarter ($1,039M for the first nine months).",
+  "periodEnd": "2024-09-30",
+  "pngFooterNote": "Record Q3 bookings; the profit drop is a tax-benefit echo.",
+  "quarterLabel": "Q3 2024",
+  "quarterSlug": "2024-q3",
+  "reportedDate": "2024-11-07",
+  "revenueYoY": "+10%",
+  "segments": [
+    {
+      "amountM": 3732,
+      "name": "Stays & experiences",
+      "note": "Service fees charged to hosts and guests on every booking \u2014 Airbnb owns almost no property, so its revenue is a cut of each stay. One revenue stream.",
+      "yoy": "+10%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official shareholder letter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312524253103/d886752dex991.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312524253103/d886752d8k.htm"
+    },
+    {
+      "label": "Quarterly report, Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000032/abnb-20240930.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "122.8M",
+      "statColor": "#3d7bc8",
+      "text": "Nights and seats booked rose 8% to the highest Q3 ever, and gross booking value rose 10% to $20.1B on a modest rise in average daily rate ($164). Bookings started soft on shorter lead times, then accelerated every month to double-digit growth by quarter-end. Nights booked on the app jumped 18% to 58% of the total, and Asia Pacific and Latin America again led regional growth (Latin America nights +15%).",
+      "title": "Record Q3 bookings, accelerating into Q4"
+    },
+    {
+      "stat": "$1.4B",
+      "statColor": "#3e8e5a",
+      "text": "Net income fell from $4.4B a year ago, but Q3 2023 included a $2.8B one-time tax benefit from releasing a valuation allowance on deferred tax assets. Underneath, operating income rose to $1.5B (41% margin) and Adjusted EBITDA was $2.0B \u2014 a 52% margin, down from 54% a year ago as sales & marketing spending jumped 28% and product development 25% on growth investments.",
+      "title": "The profit drop is a tax-benefit echo, not weakness"
+    },
+    {
+      "stat": "$1.1B",
+      "statColor": "#5b6b7c",
+      "text": "Airbnb repurchased $1.1B of stock in the quarter ($3.3B over the trailing twelve months), cutting the fully diluted share count from 681M a year ago to 665M. Free cash flow was $1.1B (29% margin) and trailing-twelve-month free cash flow reached $4.1B. It guided Q4 revenue of $2.39\u20132.44B (+8\u201310%) and a full-year Adjusted EBITDA margin of at least 34.5%.",
+      "title": "Cash machine, still buying back stock"
+    }
+  ],
+  "ticker": "ABNB",
+  "verdict": "Airbnb earned $1.4B on $3.7B of revenue \u2014 a 37% profit margin \u2014 but net income looks down from $4.4B a year ago only because that quarter included a $2.8B one-time tax benefit; the real story is record Q3 bookings of 122.8M nights and 10% revenue growth."
+}

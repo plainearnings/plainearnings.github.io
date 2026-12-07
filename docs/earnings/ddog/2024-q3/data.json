@@ -1,0 +1,137 @@
+{
+  "company": "Datadog",
+  "flow": {
+    "costOfRevenueM": 137.756,
+    "grossProfitM": 552.26,
+    "netIncomeM": 51.697,
+    "operatingIncomeM": 20.278,
+    "opex": [
+      {
+        "amountM": 291.802,
+        "name": "Research & development",
+        "note": "Building the platform and its AI features \u2014 by far the biggest running cost."
+      },
+      {
+        "amountM": 187.772,
+        "name": "Sales & marketing",
+        "note": "Selling to engineering and security teams at large companies."
+      },
+      {
+        "amountM": 52.408,
+        "name": "General & administrative",
+        "note": "Running the company day to day."
+      }
+    ],
+    "otherIncomeM": 35.858,
+    "revenueM": 690.016,
+    "taxM": 4.439
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Platform subscriptions"
+    },
+    {
+      "amount": -19.96,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -42.3,
+      "label": "R&D"
+    },
+    {
+      "amount": -27.21,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -7.6,
+      "label": "G&A"
+    },
+    {
+      "amount": 5.2,
+      "label": "Other income"
+    },
+    {
+      "amount": -0.64,
+      "label": "Tax"
+    },
+    {
+      "amount": 7.49,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows sum exactly; R&D is shown a cent higher than its exact share so the rounded rows add up.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+26%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $0.46 non-GAAP",
+      "value": "$0.14"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "30% of revenue",
+      "value": "$204M"
+    },
+    {
+      "label": "$100k+ ARR customers",
+      "note": "+12% YoY",
+      "value": "3,490"
+    }
+  ],
+  "oneTimers": [],
+  "otherDetail": "Other income of $36M, net \u2014 $37M of interest income and other income, less $2M of interest expense, on Datadog's $3.2B of cash and marketable securities.",
+  "periodEnd": "2024-09-30",
+  "quarterLabel": "Q3 2024",
+  "quarterSlug": "2024-q3",
+  "reportedDate": "2024-11-07",
+  "revenueYoY": "+26%",
+  "segments": [
+    {
+      "amountM": 690.016,
+      "name": "Platform subscriptions",
+      "note": "One integrated platform \u2014 monitoring, security and AI observability, priced per host and per feature. Datadog reports a single revenue stream.",
+      "yoy": "+26%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000171/ex-991x20240930x8k.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000171/ddog-20241107.htm"
+    },
+    {
+      "label": "Form 10-Q for the quarter ended September 30, 2024 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000175/ddog-20240930.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+26%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue grew 26% to $690M, and customers spending $100k+ a year rose 12% to about 3,490 \u2014 those big customers now drive 88% of ARR. Existing customers keep expanding too: the dollar-based net retention rate was in the mid-110s%. AI-native customers alone drove about 4 points of the quarter's growth.",
+      "title": "Growth held strong"
+    },
+    {
+      "stat": "$20M vs $173M",
+      "statColor": "#b8443c",
+      "text": "GAAP operating income was just $20M (a 3% margin); non-GAAP operating income was $173M (25%). Almost the entire gap is $142M of stock-based compensation \u2014 pay delivered in shares rather than cash.",
+      "title": "Two operating profits"
+    },
+    {
+      "stat": "$204M",
+      "statColor": "#3e8e5a",
+      "text": "Free cash flow was $204M in one quarter \u2014 30 cents per revenue dollar \u2014 and Datadog ended the quarter with $3.2B of cash and marketable securities. Gartner named Datadog a Leader in observability for the fourth year in a row.",
+      "title": "Cash keeps piling up"
+    }
+  ],
+  "ticker": "DDOG",
+  "verdict": "Datadog grew revenue 26% to $690M and made a $52M net profit, but its core operations earned just $20M on a GAAP basis \u2014 $142M of stock pay is the whole gap to its $173M non-GAAP operating profit."
+}

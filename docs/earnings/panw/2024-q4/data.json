@@ -1,0 +1,151 @@
+{
+  "company": "Palo Alto Networks",
+  "flow": {
+    "costOfRevenueM": 574,
+    "grossProfitM": 1616,
+    "netIncomeM": 358,
+    "operatingIncomeM": 238,
+    "opex": [
+      {
+        "amountM": 495,
+        "name": "Research & development",
+        "note": "Building the security platforms \u2014 engineers and new products, up 19% as hiring continued."
+      },
+      {
+        "amountM": 742,
+        "name": "Sales & marketing",
+        "note": "Selling security platforms to enterprises \u2014 the largest running cost, a third of revenue."
+      },
+      {
+        "amountM": 141,
+        "name": "General & administrative",
+        "note": "Running the company day to day \u2014 up 22%, including a $25.6M litigation-related charge."
+      }
+    ],
+    "otherIncomeM": 81,
+    "revenueM": 2190,
+    "taxM": -39
+  },
+  "follow100": [
+    {
+      "amount": 78.05,
+      "label": "Subscription & support"
+    },
+    {
+      "amount": 21.95,
+      "label": "Product"
+    },
+    {
+      "amount": -26.2,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -22.6,
+      "label": "R&D"
+    },
+    {
+      "amount": -33.9,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -6.41,
+      "label": "G&A"
+    },
+    {
+      "amount": 3.68,
+      "label": "Other income"
+    },
+    {
+      "amount": 1.77,
+      "label": "Tax benefit"
+    },
+    {
+      "amount": 16.34,
+      "label": "Kept as profit"
+    }
+  ],
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+12%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $1.51 non-GAAP",
+      "value": "$1.01"
+    },
+    {
+      "label": "Next-Gen Security ARR",
+      "note": "+43% YoY",
+      "value": "$4.2B"
+    },
+    {
+      "label": "Remaining performance obligation",
+      "note": "+20% YoY",
+      "value": "$12.7B"
+    }
+  ],
+  "oneTimers": [
+    "Litigation-related charges were $25.6M in the quarter \u2014 a legal contingency charge and a litigation settlement charge, plus amortization of intellectual-property licenses \u2014 versus $1.7M a year ago. For the full fiscal year they totaled $211.5M.",
+    "The tax line was a $38.7M benefit instead of a charge, versus an $88.8M provision a year ago. That $127M swing is the main reason GAAP net income rose 57% while operating income fell 6%. For the full fiscal year the tax benefit was $1,589.3M, driven mainly by releasing the valuation allowance on deferred tax assets.",
+    "Share-based compensation-related charges of $287.1M and amortization of acquired intangibles of $33.7M are excluded from non-GAAP results \u2014 but stock pay dilutes shareholders, and it is the biggest reason GAAP profit ($358M) trails non-GAAP profit ($522M). Acquisition-related costs of $3.5M are also excluded from non-GAAP results.",
+    "Guidance for fiscal 2025 takes into account the pending acquisition of IBM's QRadar software-as-a-service assets, expected to close during the fiscal first quarter of 2025. The board also authorized an additional $500M for share repurchases, lifting the remaining authorization to $1B, expiring December 31, 2025."
+  ],
+  "otherDetail": "Other income of $81M, net \u2014 $80.9M of other income, mostly interest income on cash and investments, less $0.3M of interest expense (shown as $81M; the release reports to one decimal).",
+  "periodEnd": "2024-07-31",
+  "quarterLabel": "Q4 FY24",
+  "quarterSlug": "2024-q4",
+  "reportedDate": "2024-08-19",
+  "revenueYoY": "+12%",
+  "segments": [
+    {
+      "amountM": 1709,
+      "name": "Subscription & support",
+      "note": "Security software subscriptions and support contracts \u2014 the recurring core, 78% of revenue; Next-Gen Security ARR grew 43% to $4.2B.",
+      "yoy": "+18%"
+    },
+    {
+      "amountM": 481,
+      "name": "Product",
+      "note": "Firewall hardware and appliances shipped to customers \u2014 down as customers shifted toward subscriptions.",
+      "yoy": "-5%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000023/ex991q424earningsrelease.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000023/panw-20240819.htm"
+    },
+    {
+      "label": "Form 10-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000029/panw-20240731.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+43%",
+      "statColor": "#3d7bc8",
+      "text": "Next-Generation Security ARR \u2014 subscriptions to its newer Prisma and Cortex software platforms \u2014 grew 43% to $4.2B, and remaining performance obligations, contracted revenue not yet delivered, grew 20% to $12.7B, nearly 6\u00d7 this quarter's sales. CEO Nikesh Arora credited strong execution on the company's platformization strategy \u2014 selling customers one consolidated platform instead of many separate products.",
+      "title": "The new platforms are compounding fast"
+    },
+    {
+      "stat": "$358M",
+      "statColor": "#b8443c",
+      "text": "GAAP net income of $358M rose 57% from $228M a year ago, but the comparison is flattered: the tax line swung from an $89M charge to a $39M benefit. Operating income actually fell 6% to $238M as R&D rose 19% and sales & marketing 12%, and non-GAAP operating margin narrowed to 26.9% from 28.4% a year ago.",
+      "title": "Profit jumped \u2014 with help from the tax line"
+    },
+    {
+      "stat": "$9.10\u2013$9.15B",
+      "statColor": "#3e8e5a",
+      "text": "Management guided fiscal 2025 revenue to $9.10\u2013$9.15B, up 13\u201314%, with a non-GAAP operating margin of 27.5\u201328.0% and adjusted free cash flow margin of 37\u201338%. Fiscal Q1 revenue is guided to $2.10\u2013$2.13B. For the full fiscal year, operating cash flow was $3.26B and free cash flow $3.10B; the company held $1.54B of cash plus $5.22B of investments at year end.",
+      "title": "Guidance points to another growth year"
+    }
+  ],
+  "ticker": "PANW",
+  "verdict": "Palo Alto Networks closed fiscal 2024 with revenue up 12% to $2.19B and Next-Gen Security ARR up 43% to $4.2B, but operating profit fell 6% \u2014 the 57% jump in net income came mostly from a tax benefit, not from operations."
+}
