@@ -176,7 +176,11 @@ main .sub { font-size: 17px; color: #44506a; max-width: 720px; }
 .chip-rising { background: #dbe7fd; color: #1d4fb8; }
 
 /* weekly digest */
-.rss-box { background: #eef2f8; border: 1px solid #dbe2ec; border-radius: 10px; padding: 14px 18px; margin: 0 0 8px; font-size: 16px; }
+.rss-box { background: #eef2f8; border: 1px solid #dbe2ec; border-radius: 10px; padding: 14px 18px; margin: 0 0 8px; font-size: 16px; display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
+.rss-box p { margin: 0; }
+.rss-btn { display: inline-flex; align-items: center; gap: 8px; background: #f26522; color: #fff; font-weight: 700; font-size: 16px; padding: 11px 18px; border-radius: 10px; text-decoration: none; white-space: nowrap; }
+.rss-btn:hover { background: #d9551a; }
+.rss-btn svg { flex: none; }
 .digest-entry { border-top: 1px solid #e3e8ef; padding: 28px 0 8px; }
 .digest-entry h2 { margin-bottom: 4px; }
 .digest-entry .week-date { color: #6b7686; font-size: 14px; margin: 0 0 12px; }
