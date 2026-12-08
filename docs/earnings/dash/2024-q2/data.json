@@ -1,0 +1,152 @@
+{
+  "ticker": "DASH",
+  "company": "DoorDash",
+  "quarterLabel": "Q2 2024",
+  "quarterSlug": "2024-q2",
+  "periodEnd": "2024-06-30",
+  "reportedDate": "2024-08-01",
+  "revenueYoY": "+23%",
+  "verdict": "DoorDash set records for orders, Marketplace GOV and revenue, but $85 million of litigation reserves and an $83 million office-lease impairment kept it at a $158 million GAAP net loss.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$2.63B",
+      "note": "+23% YoY"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $(0.44) a year ago",
+      "value": "$(0.38)"
+    },
+    {
+      "label": "Marketplace GOV",
+      "note": "+20% YoY",
+      "value": "$19.7B"
+    },
+    {
+      "label": "Total orders",
+      "note": "+19% YoY",
+      "value": "635M"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Marketplace services",
+      "amountM": 2630,
+      "yoy": "+23%",
+      "note": "Commissions from restaurants and stores, delivery fees, and DashPass/Wolt+ memberships across DoorDash's marketplaces. DoorDash reports one revenue stream."
+    }
+  ],
+  "flow": {
+    "revenueM": 2630,
+    "costOfRevenueM": 1435,
+    "grossProfitM": 1195,
+    "opex": [
+      {
+        "name": "Sales & marketing",
+        "amountM": 509,
+        "note": "Marketing and promotions to win diners, merchants and couriers."
+      },
+      {
+        "name": "Research & development",
+        "amountM": 303,
+        "note": "Building the delivery platform, including AI and new categories."
+      },
+      {
+        "name": "General & administrative",
+        "amountM": 494,
+        "note": "Running the company day to day \u2014 this quarter including $85M of litigation reserves and an $83M office-lease impairment."
+      },
+      {
+        "name": "Depreciation & amortization",
+        "amountM": 90,
+        "note": "Wear-and-tear on equipment, vehicles and software \u2014 the part not counted inside cost of revenue."
+      }
+    ],
+    "operatingIncomeM": -201,
+    "otherIncomeM": 44,
+    "taxM": 1,
+    "netIncomeM": -158
+  },
+  "follow100": [
+    {
+      "label": "Marketplace services",
+      "amount": 100.0
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -54.56
+    },
+    {
+      "label": "Sales & marketing",
+      "amount": -19.35
+    },
+    {
+      "label": "R&D",
+      "amount": -11.52
+    },
+    {
+      "label": "G&A",
+      "amount": -18.78
+    },
+    {
+      "label": "Depreciation & amort.",
+      "amount": -3.42
+    },
+    {
+      "label": "Other income",
+      "amount": 1.67
+    },
+    {
+      "label": "Income tax",
+      "amount": -0.04
+    },
+    {
+      "label": "Net loss",
+      "amount": -6.01
+    }
+  ],
+  "footerNote": "DoorDash reports cost of revenue before depreciation. The $50M of depreciation tied to cost of revenue is included in cost above, so the gross profit shown ($1,195M) matches DoorDash's published figure. Net loss attributable to DoorDash stockholders was $157M (a $1M loss sat with redeemable non-controlling interests).",
+  "pngFooterNote": "Cost of revenue includes $50M of depreciation.",
+  "otherDetail": "Interest and other items netted +$44M \u2014 $49M of interest income, net, less $5M of other expense, net. The quarter also carried a $1M income-tax provision.",
+  "takeaways": [
+    {
+      "stat": "635M",
+      "statColor": "#3d7bc8",
+      "title": "Record orders, record revenue",
+      "text": "Total Orders rose 19% to a record 635 million and Marketplace GOV rose 20% to $19.7B, pushing revenue up 23% to $2.6B. Net Revenue Margin widened to 13.3% from 13.0% a year ago, helped by a growing contribution from advertising, and gross profit rose to $1.2B."
+    },
+    {
+      "stat": "$168M",
+      "statColor": "#c0392b",
+      "title": "Two charges kept it in the red",
+      "text": "General and administrative costs jumped 45% year over year to $494M, driven by $85M of litigation reserves and $83M of office-lease impairment expenses. DoorDash said those two items were the primary drivers of the $158M GAAP net loss, narrower than the $172M loss a year ago; it expected legal expenses to decline meaningfully in Q3."
+    },
+    {
+      "stat": "$451M",
+      "statColor": "#5b6b7c",
+      "title": "Cash flow strong, guidance raised in tone",
+      "text": "Adjusted EBITDA hit an all-time high of $430M, up from $279M a year ago, and DoorDash generated $530M of operating cash flow and $451M of free cash flow. For Q3 2024 it guided Marketplace GOV of $19.4\u201319.8B and Adjusted EBITDA of $470\u2013540M."
+    }
+  ],
+  "oneTimers": [
+    "The chart's net loss is $158M \u2014 net loss including redeemable non-controlling interests. After a $1M loss attributable to those interests, $157M was attributable to DoorDash common stockholders, the headline figure.",
+    "General and administrative costs include $85M of litigation reserves, within $102M of certain legal, tax, and regulatory settlements, reserves, and expenses.",
+    "General and administrative costs also include $83M of office lease impairment expenses for corporate office spaces DoorDash ceased using and made available for sublease.",
+    "Stock-based compensation expense and certain payroll tax expense was $304M in the quarter, down from $312M a year ago."
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828024034129/dashq22024ex991-pressrelea.htm"
+    },
+    {
+      "label": "Form 8-K, filed Aug 1, 2024 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828024034129/dash-20240801.htm"
+    },
+    {
+      "label": "Form 10-Q, quarter ended Jun 30, 2024 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828024034131/dash-20240630.htm"
+    }
+  ]
+}

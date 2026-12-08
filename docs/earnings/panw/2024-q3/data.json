@@ -1,0 +1,150 @@
+{
+  "company": "Palo Alto Networks",
+  "flow": {
+    "costOfRevenueM": 514,
+    "grossProfitM": 1471,
+    "netIncomeM": 279,
+    "operatingIncomeM": 177,
+    "opex": [
+      {
+        "amountM": 457,
+        "name": "Research & development",
+        "note": "Building the security platforms \u2014 engineers and new products, up 11% from a year ago."
+      },
+      {
+        "amountM": 719,
+        "name": "Sales & marketing",
+        "note": "Selling security platforms to enterprises \u2014 the largest running cost, 36% of revenue, up 12%."
+      },
+      {
+        "amountM": 118,
+        "name": "General & administrative",
+        "note": "Running the company day to day \u2014 up 4% from a year ago, the slowest-growing cost line."
+      }
+    ],
+    "otherIncomeM": 74,
+    "revenueM": 1985,
+    "taxM": -28
+  },
+  "follow100": [
+    {
+      "amount": 80.3,
+      "label": "Subscription & support"
+    },
+    {
+      "amount": 19.7,
+      "label": "Product"
+    },
+    {
+      "amount": -25.89,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -23.02,
+      "label": "R&D"
+    },
+    {
+      "amount": -36.22,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -5.94,
+      "label": "G&A"
+    },
+    {
+      "amount": 3.73,
+      "label": "Other income"
+    },
+    {
+      "amount": 1.41,
+      "label": "Tax benefit"
+    },
+    {
+      "amount": 14.07,
+      "label": "Kept as profit"
+    }
+  ],
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+15%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $1.32 non-GAAP",
+      "value": "$0.79"
+    },
+    {
+      "label": "Remaining performance obligation",
+      "note": "+23% YoY",
+      "value": "$11.3B"
+    },
+    {
+      "label": "Non-GAAP operating margin",
+      "note": "+200 bps YoY",
+      "value": "25.6%"
+    }
+  ],
+  "oneTimers": [
+    "The tax line was a $27.6M benefit instead of a charge, versus a $23.2M provision a year ago \u2014 a $50.8M swing that flatters the net-income comparison. Per the 10-Q, the quarter included a $32.6M net tax benefit tied to releasing the valuation allowance on U.S. federal, most state, and U.K. deferred tax assets; the main release was recognized in the prior quarter, and the nine-month tax benefit totaled $1,550.6M.",
+    "Litigation-related charges were $5.5M in the quarter \u2014 amortization of intellectual-property licenses and a covenant not to sue, plus a legal contingency charge \u2014 versus $1.8M a year ago. For the nine months they totaled $185.9M.",
+    "Share-based compensation-related charges of $290.0M and amortization of acquired intangibles of $32.9M are excluded from non-GAAP results \u2014 but stock pay dilutes shareholders, and it is the biggest reason GAAP profit ($279M) trails non-GAAP profit ($455M). Acquisition-related costs of $2.8M are also excluded from non-GAAP results."
+  ],
+  "otherDetail": "Other income of $74M, net \u2014 $76.8M of other income, mostly $78.3M of interest income on cash and investments, less $2.3M of interest expense (shown as $74M; the release reports to one decimal).",
+  "periodEnd": "2024-04-30",
+  "quarterLabel": "Q3 FY24",
+  "quarterSlug": "2024-q3",
+  "reportedDate": "2024-05-20",
+  "revenueYoY": "+15%",
+  "segments": [
+    {
+      "amountM": 1594,
+      "name": "Subscription & support",
+      "note": "Security software subscriptions and support contracts \u2014 the recurring core, 80% of revenue, up 20% as customers consolidated onto its platforms.",
+      "yoy": "+20%"
+    },
+    {
+      "amountM": 391,
+      "name": "Product",
+      "note": "Firewall hardware and appliances shipped to customers \u2014 nearly flat, up 1%, as growth shifted toward subscriptions.",
+      "yoy": "+1%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000015/ex991q324earningsrelease.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000015/panw-20240520.htm"
+    },
+    {
+      "label": "Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000017/panw-20240430.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+23%",
+      "statColor": "#3d7bc8",
+      "text": "Remaining performance obligations \u2014 contracted revenue not yet delivered \u2014 grew 23% to $11.3B, about 5.7\u00d7 this quarter's sales, with roughly $5.4B expected to be recognized over the next 12 months. Subscription and support revenue rose 20% to $1.59B while product revenue was nearly flat, and CEO Nikesh Arora cited an enthusiastic customer response to platformization \u2014 consolidating security spending onto one platform instead of many separate products.",
+      "title": "Contracted future revenue keeps building"
+    },
+    {
+      "stat": "+125%",
+      "statColor": "#b8443c",
+      "text": "GAAP operating income more than doubled to $177M from $79M a year ago, as gross profit grew 18% and running costs grew more slowly; GAAP operating margin widened to 8.9% from 4.6%, and non-GAAP operating margin rose 200 basis points to 25.6%. Net income jumped 159% to $279M, helped by the tax line swinging from a $23M charge to a $28M benefit.",
+      "title": "Operating profit more than doubled"
+    },
+    {
+      "stat": "$7.99\u20138.01B",
+      "statColor": "#3e8e5a",
+      "text": "Management guided fiscal 2024 revenue to $7.99\u2013$8.01B, up 16%, with a non-GAAP operating margin of 26.8\u201327.0% and adjusted free cash flow margin of 38.5\u201339.0%. Fiscal Q4 revenue is guided to $2.15\u2013$2.17B, up 10\u201311%. The company held $1.37B of cash plus $5.02B of investments at quarter end, against $10.17B of deferred revenue \u2014 cash already collected for services still to be delivered.",
+      "title": "Guidance points to 16% full-year growth"
+    }
+  ],
+  "ticker": "PANW",
+  "verdict": "Palo Alto Networks grew revenue 15% to $1.98B as subscription and support sales rose 20%, and GAAP operating profit more than doubled to $177M \u2014 with a $28M tax benefit helping lift net income to $279M."
+}
