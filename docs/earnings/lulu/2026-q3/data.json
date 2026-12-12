@@ -1,0 +1,155 @@
+{
+  "company": "Lululemon",
+  "flow": {
+    "costName": "Cost of goods sold",
+    "costOfRevenueM": 1005.201,
+    "costPlain": "Making and shipping the clothes \u2014 this quarter it is reduced by $85.5M of tariff refunds, which is why gross margin looks stronger than the underlying business.",
+    "grossProfitM": 1338.193,
+    "netIncomeM": 191.45,
+    "operatingIncomeM": 266.183,
+    "opex": [
+      {
+        "amountM": 1070.139,
+        "name": "Selling, general and administrative",
+        "note": "Store payroll, marketing and head-office costs \u2014 up 8% even as revenue fell 9%, reaching 45.7% of revenue."
+      },
+      {
+        "amountM": 1.871,
+        "name": "Amortization of intangible assets",
+        "note": "Spreading the cost of acquired intangible assets.",
+        "shortName": "Amortization"
+      }
+    ],
+    "otherIncomeM": 8.844,
+    "revenueM": 2343.394,
+    "taxM": 83.577
+  },
+  "follow100": [
+    {
+      "amount": 61.8,
+      "label": "Americas"
+    },
+    {
+      "amount": 22.18,
+      "label": "China Mainland"
+    },
+    {
+      "amount": 16.02,
+      "label": "Rest of World"
+    },
+    {
+      "amount": -42.9,
+      "label": "Cost of goods sold"
+    },
+    {
+      "amount": -45.67,
+      "label": "SG&A"
+    },
+    {
+      "amount": -0.08,
+      "label": "Amortization"
+    },
+    {
+      "amount": 0.38,
+      "label": "Other income"
+    },
+    {
+      "amount": -3.57,
+      "label": "Tax"
+    },
+    {
+      "amount": 8.17,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "By channel: stores brought in $48.15 of every $100, e-commerce $39.21 and other channels $12.64. Rows may not add exactly due to rounding.",
+  "footerNote": "The release gives only percentage changes by region; the dollar splits are from Lululemon's Q3 fiscal 2026 Form 10-Q. Lululemon calls this fiscal year '2026' \u2014 it ends January 31, 2027.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "-9% YoY",
+      "value": "$2.3B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "includes a $0.56 tariff-refund benefit",
+      "value": "$1.74"
+    },
+    {
+      "label": "Comparable sales",
+      "note": "Americas -19%, international flat",
+      "value": "-13%"
+    },
+    {
+      "label": "Gross margin",
+      "note": "57.1%, flattered by tariff refunds",
+      "value": "57.1%"
+    }
+  ],
+  "oneTimers": [
+    "Lululemon received $85.5M of IEEPA tariff refunds in the quarter, booked as a reduction of cost of goods sold \u2014 worth 360 basis points of gross and operating margin and, with $3.8M of related interest in other income, $0.56 of EPS. Without the refunds, gross margin would have been about 53.5% and EPS about $1.18.",
+    "Footwear exit (planned, not in this quarter): Lululemon will stop selling footwear in the first half of 2027 and expects $30\u201335M of inventory provisions, asset impairments and severance charges in Q4 fiscal 2026. Q4 EPS is guided at $3.03\u2013$3.29, or $3.26\u2013$3.48 excluding those costs.",
+    "Guidance was cut with this release: Q4 fiscal 2026 revenue is expected at $3.030\u20133.130B (down 14\u201317%) and full-year revenue at $10.260\u201310.360B (down 7\u20138%), with EPS of $9.34\u2013$9.59 including $1.43 per share of tariff refunds already recognized this year."
+  ],
+  "otherDetail": "Other income of $8.8M includes $3.8M of interest linked to the tariff refunds.",
+  "periodEnd": "2026-11-01",
+  "pngFooterNote": "Region dollar splits are from Lululemon's Form 10-Q.",
+  "quarterLabel": "Q3 Fiscal 2026",
+  "quarterSlug": "2026-q3",
+  "reportedDate": "2026-12-08",
+  "revenueYoY": "-9%",
+  "segments": [
+    {
+      "amountM": 1448.236,
+      "name": "Americas",
+      "note": "Still nearly two-thirds of sales, but revenue fell 16% and comparable sales fell 19% (U.S. revenue \u221217%, Canada \u221216%) \u2014 the core market is shrinking fast.",
+      "yoy": "-16%"
+    },
+    {
+      "amountM": 519.686,
+      "name": "China Mainland",
+      "note": "Revenue rose 12% as reported (+5% in constant currency) and comparable sales rose 7% (flat in constant currency) \u2014 the growth engine, but too small to offset the Americas.",
+      "shortName": "China Mainland",
+      "yoy": "+12%"
+    },
+    {
+      "amountM": 375.472,
+      "name": "Rest of World",
+      "note": "Europe, Asia-Pacific outside China and elsewhere: revenue up 2% as reported, but comparable sales down 10% \u2014 growth came from new stores, not existing ones.",
+      "shortName": "Rest of World",
+      "yoy": "+2%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm"
+    },
+    {
+      "label": "Form 10-Q, quarter ended November 1, 2026 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "-19%",
+      "statColor": "#cf5f4e",
+      "text": "Americas comparable sales fell 19% and regional revenue fell 16% to $1,448M. China grew 12% as reported and international revenue rose 8%, but that was far too small to offset the core market. Total comparable sales fell 13%.",
+      "title": "The home market is shrinking fast"
+    },
+    {
+      "stat": "$85.5M",
+      "statColor": "#5b6b7c",
+      "text": "Gross margin rose 150 basis points to 57.1% only because tariff refunds added 360 points. Without them, gross margin was about 53.5%, operating income about $181M and EPS about $1.18 instead of $1.74.",
+      "title": "A tariff refund dressed up the margin"
+    },
+    {
+      "stat": "-14\u201317%",
+      "statColor": "#cf5f4e",
+      "text": "Management guided Q4 revenue down 14\u201317% and cut the full-year outlook to $10.26\u201310.36B. It will also exit footwear in early 2027, taking $30\u201335M of charges next quarter, after SG&A jumped to 45.7% of revenue.",
+      "title": "Outlook cut, footwear being exited"
+    }
+  ],
+  "ticker": "LULU",
+  "verdict": "Lululemon's revenue fell 9% to $2.3B as Americas comparable sales dropped 19%, and even an $85.5M tariff refund could not stop operating income falling 39%; the company cut its outlook and will exit footwear."
+}

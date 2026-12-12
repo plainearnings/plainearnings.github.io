@@ -1,0 +1,143 @@
+{
+  "company": "Nvidia",
+  "flow": {
+    "costOfRevenueM": 29168,
+    "grossProfitM": 86676,
+    "netIncomeM": 65287,
+    "operatingIncomeM": 77520,
+    "opex": [
+      {
+        "amountM": 7454,
+        "name": "Research and development",
+        "note": "Engineers designing new chips and platforms like Vera Rubin; up 58% YoY."
+      },
+      {
+        "amountM": 1702,
+        "name": "SG&A",
+        "note": "Sales and admin costs; up 50% YoY, growing far slower than revenue."
+      }
+    ],
+    "otherIncomeM": 1497,
+    "revenueM": 115844,
+    "taxM": 13730
+  },
+  "follow100": [
+    {
+      "amount": 92.89,
+      "label": "Data Center"
+    },
+    {
+      "amount": 7.11,
+      "label": "Edge Computing"
+    },
+    {
+      "amount": -25.18,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -6.43,
+      "label": "R&D"
+    },
+    {
+      "amount": -1.47,
+      "label": "SG&A"
+    },
+    {
+      "amount": 1.29,
+      "label": "Other income"
+    },
+    {
+      "amount": -11.85,
+      "label": "Tax"
+    },
+    {
+      "amount": 56.36,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Data Center takes $92.89 of every $100 \u2014 and after all costs and tax, $56.36 is kept as profit. The rows may not add exactly due to rounding.",
+  "footerNote": "Revenue by market platform (Data Center, Edge Computing); exact segment figures from the Form 10-Q filed late on Dec 9, 2026 \u2014 the release rounded them to $0.1B.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+103%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $1.30 a year ago",
+      "value": "$2.70"
+    },
+    {
+      "label": "Data Center revenue",
+      "note": "+110% YoY, 93% of revenue",
+      "value": "$107.6B"
+    },
+    {
+      "label": "Gross margin",
+      "note": "up 1.4 points YoY",
+      "value": "74.8%"
+    }
+  ],
+  "oneTimers": [
+    "Net gains from equity securities of $1,767M lifted other income \u2014 $2.8B of gains on publicly held shares, partly offset by a $1.0B net loss on non-marketable equity securities, including a $1.8B impairment. Excluding these gains is why non-GAAP net income ($64,870M) is lower than GAAP net income ($65,287M) this quarter.",
+    "A $107M legal settlement expense (securities class action, in excess of expected insurance) sits in operating expenses, within $363M of acquisition-related and other costs excluded from non-GAAP results."
+  ],
+  "otherDetail": "Other income of $1,497M, mostly a $1,767M net gain on equity securities (excluded from non-GAAP results), partly offset by other items.",
+  "periodEnd": "2026-10-25",
+  "pngFooterNote": "Exact segments from 10-Q filed late, Dec 9, 2026.",
+  "quarterLabel": "Q3 FY27",
+  "quarterSlug": "2027-q3",
+  "reportedDate": "2026-11-17",
+  "revenueYoY": "+103%",
+  "segments": [
+    {
+      "amountM": 107610,
+      "name": "Data Center",
+      "note": "AI data-center platforms (Vera Rubin ramp began); up 110% YoY and 93% of total revenue. Within it, Hyperscale was $60,136M (+71% YoY) and AI Clouds, Industrial & Enterprise was $47,474M (+195% YoY).",
+      "yoy": "+110%"
+    },
+    {
+      "amountM": 8234,
+      "name": "Edge Computing",
+      "note": "PC, workstation, robotics and automotive platforms; up 42% YoY, driven by strong Blackwell workstation sales.",
+      "yoy": "+42%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
+    },
+    {
+      "label": "Form 10-Q for exact segment revenue, filed Dec 9, 2026 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "label": "CFO commentary (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+195%",
+      "statColor": "#3d7bc8",
+      "text": "Data Center revenue hit $107.6B, up 110% \u2014 93% of all revenue. Hyperscalers bought $60.1B (+71%), while AI clouds, industrial and enterprise customers nearly tripled to $47.5B (+195%) as Vera Rubin began shipping.",
+      "title": "The fastest growth is beyond the hyperscalers"
+    },
+    {
+      "stat": "56%",
+      "statColor": "#3e8e5a",
+      "text": "Gross margin was 74.8% and net income $65.3B \u2014 a 56% net margin. Operating costs were only $9.2B against $115.8B of revenue, so revenue growing 103% turned into operating profit growing 115%.",
+      "title": "More than half of sales become profit"
+    },
+    {
+      "stat": "~$130B",
+      "statColor": "#cf5f4e",
+      "text": "Nvidia guided Q4 FY27 revenue to ~$130B (\u00b13%) at a 71%\u201372% gross margin. That quarter has an extra week, and the outlook assumes no Data Center compute revenue from China, after $2.4B of Hopper shipments there in Q3.",
+      "title": "Next quarter guided higher, with caveats"
+    }
+  ],
+  "ticker": "NVDA",
+  "verdict": "Nvidia's revenue more than doubled to a record $115.8B as the Vera Rubin platform began shipping \u2014 data centers are 93% of the business, and 56 cents of every revenue dollar ended as profit."
+}

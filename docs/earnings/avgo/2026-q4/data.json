@@ -1,0 +1,145 @@
+{
+  "company": "Broadcom",
+  "flow": {
+    "costOfRevenueM": 11457,
+    "grossProfitM": 23985,
+    "netIncomeM": 15719,
+    "operatingIncomeM": 19436,
+    "opex": [
+      {
+        "amountM": 2971,
+        "name": "Research & development",
+        "note": "Designing the next chips and software \u2014 essentially flat vs a year ago even as revenue nearly doubled."
+      },
+      {
+        "amountM": 1023,
+        "name": "Selling, general & administrative",
+        "note": "Selling the products and running the company."
+      },
+      {
+        "amountM": 555,
+        "name": "Amortization & restructuring",
+        "note": "Mostly writing down the value of brands and technology bought in acquisitions (VMware above all) \u2014 a bookkeeping charge, not cash \u2014 plus restructuring costs."
+      }
+    ],
+    "otherIncomeM": -781,
+    "revenueM": 35442,
+    "taxM": 2936
+  },
+  "follow100": [
+    {
+      "amount": 74.87,
+      "label": "Semiconductor solutions"
+    },
+    {
+      "amount": 25.13,
+      "label": "Infrastructure software"
+    },
+    {
+      "amount": -32.33,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -8.38,
+      "label": "R&D"
+    },
+    {
+      "amount": -2.89,
+      "label": "SG&A"
+    },
+    {
+      "amount": -1.57,
+      "label": "Amortization & restructuring"
+    },
+    {
+      "amount": -2.2,
+      "label": "Other expense"
+    },
+    {
+      "amount": -8.28,
+      "label": "Tax"
+    },
+    {
+      "amount": 44.35,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "The rows reconcile to $100 at this rounding.",
+  "footerNote": "All figures are GAAP, in $ millions unless noted. AI semiconductor revenue of $22.3B is as reported (rounded). Free cash flow is cash from operations of $14,289M less $945M of capital expenditures. Non-GAAP figures are labelled where shown.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+97%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $1.74 a year ago; $3.91 non-GAAP",
+      "value": "$3.22"
+    },
+    {
+      "label": "AI semiconductor revenue",
+      "note": "+245% YoY \u2014 about 63% of all revenue",
+      "value": "$22.3B"
+    },
+    {
+      "label": "Free cash flow",
+      "note": "38% of revenue",
+      "value": "$13.3B"
+    }
+  ],
+  "oneTimers": [
+    "GAAP profit carries $2,006M of amortization of acquisition-related intangible assets (split between cost of revenue and operating expenses), $2,041M of stock-based pay and $68M of restructuring charges \u2014 mostly non-cash. On Broadcom's non-GAAP view, EPS was $3.91 instead of $3.22.",
+    "Other expense includes $173M of losses on investments, which Broadcom excludes from its non-GAAP results.",
+    "Tax swung hard vs a year ago: a $2,936M tax provision this quarter versus a $1,649M tax benefit in Q4 FY25, which included a one-time discrete non-cash benefit of $2.1B from lapses of statutes of limitations. That is why GAAP net income (+85%) grew slower than GAAP operating income (+159%)."
+  ],
+  "otherDetail": "Interest expense of $650M on Broadcom's large debt stack (taken on for acquisitions), plus $131M of other expense, net \u2014 including $173M of losses on investments \u2014 a net $781M cost below operating profit.",
+  "periodEnd": "2026-11-01",
+  "pngFooterNote": "GAAP figures; AI revenue $22.3B is as reported (rounded).",
+  "quarterLabel": "Q4 FY26",
+  "quarterSlug": "2026-q4",
+  "reportedDate": "2026-12-09",
+  "revenueYoY": "+97%",
+  "segments": [
+    {
+      "amountM": 26534,
+      "name": "Semiconductor solutions",
+      "note": "Chips \u2014 above all custom AI accelerators and networking gear for data centers. AI semiconductor revenue alone was $22.3B, up 245% YoY.",
+      "yoy": "+140%"
+    },
+    {
+      "amountM": 8908,
+      "name": "Infrastructure software",
+      "note": "VMware and other enterprise software \u2014 the steady, subscription side of the company.",
+      "yoy": "+28%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+245%",
+      "statColor": "#3d7bc8",
+      "text": "AI semiconductor revenue hit $22.3B \u2014 about 63% of all revenue \u2014 and management expects $26.0B next quarter. Chips were 75% of revenue, up from 61% a year ago.",
+      "title": "AI chips are the company now"
+    },
+    {
+      "stat": "54.8%",
+      "statColor": "#3e8e5a",
+      "text": "GAAP operating margin reached 54.8% (66.4% non-GAAP) because operating expenses fell 4% in dollars while revenue rose 97%. Non-GAAP gross margin eased to 72.6% as lower-margin AI hardware became a bigger share of sales.",
+      "title": "Flat costs, doubling revenue"
+    },
+    {
+      "stat": "$38.7B",
+      "statColor": "#5b6b7c",
+      "text": "Broadcom guides Q1 FY27 revenue to about $38.7B, up 100% YoY, at a non-GAAP operating margin of about 66%. Free cash flow was $13.3B this quarter, 38% of revenue.",
+      "title": "Guidance points to another doubling"
+    }
+  ],
+  "ticker": "AVGO",
+  "verdict": "Broadcom nearly doubled revenue to a record $35.4B because AI semiconductor revenue surged 245% to $22.3B, while running costs stayed flat in dollars."
+}

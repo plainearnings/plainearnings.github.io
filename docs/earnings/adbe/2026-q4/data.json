@@ -1,0 +1,168 @@
+{
+  "company": "Adobe",
+  "flow": {
+    "costOfRevenueM": 813,
+    "costPlain": "Running Adobe's cloud services \u2014 hosting, data centers, customer support and delivering its software. Subscription delivery costs rose 30% year over year.",
+    "grossProfitM": 6053,
+    "netIncomeM": 1865,
+    "operatingIncomeM": 2418,
+    "opex": [
+      {
+        "amountM": 1233,
+        "name": "Research & development",
+        "note": "Building Photoshop, Acrobat, Firefly AI and the rest of the product line."
+      },
+      {
+        "amountM": 1890,
+        "name": "Sales & marketing",
+        "note": "Sales teams, advertising and marketing \u2014 Adobe's biggest running cost."
+      },
+      {
+        "amountM": 474,
+        "name": "General & administrative",
+        "note": "Running the company day to day: finance, legal, HR, offices."
+      },
+      {
+        "amountM": 38,
+        "name": "Amortization of intangibles",
+        "note": "Spreading the cost of technology and customer relationships bought in past acquisitions.",
+        "shortName": "Amortization"
+      }
+    ],
+    "otherIncomeM": -42,
+    "revenueM": 6866,
+    "taxM": 511
+  },
+  "follow100": [
+    {
+      "amount": 97.22,
+      "label": "Subscription"
+    },
+    {
+      "amount": 1.27,
+      "label": "Product"
+    },
+    {
+      "amount": 1.51,
+      "label": "Services & other"
+    },
+    {
+      "amount": -11.84,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -17.96,
+      "label": "R&D"
+    },
+    {
+      "amount": -27.53,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -6.9,
+      "label": "G&A"
+    },
+    {
+      "amount": -0.55,
+      "label": "Amortization"
+    },
+    {
+      "amount": -0.61,
+      "label": "Other expense"
+    },
+    {
+      "amount": -7.44,
+      "label": "Tax"
+    },
+    {
+      "amount": 27.16,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Adobe keeps $88.16 of every $100 after delivery costs, then spends most on sales & marketing ($27.53) and R&D ($17.96). Rows may not add exactly due to rounding.",
+  "footerNote": "Adobe will report subscription revenue as Creativity, Productivity and CXO from FY27; those Q4 figures are rounded ($3.01B / $1.95B / $1.69B) and do not sum exactly to revenue, so the chart uses the exact subscription, product and services lines. GAAP figures unless labelled non-GAAP.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+11% YoY",
+      "value": "$6.9B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $6.38 non-GAAP",
+      "value": "$4.80"
+    },
+    {
+      "label": "Total ARR",
+      "note": "+9.5% YoY exiting FY26",
+      "value": "$28.1B"
+    },
+    {
+      "label": "CXO subscription",
+      "note": "+20% YoY; Creativity +6%",
+      "value": "$1.7B"
+    }
+  ],
+  "oneTimers": [
+    "Restructuring and other related charges of $44M ($0.11 per share) and acquisition-related expenses of $22M ($0.06 per share) are embedded in the GAAP expense lines above and excluded from Adobe's non-GAAP results; neither was material a year ago ($0 and $1M).",
+    "Adobe's non-GAAP operating income of $3,046M and net income of $2,476M (EPS $6.38) also exclude $503M of stock-based and deferred compensation and $59M of intangible amortization \u2014 most of the GAAP-to-non-GAAP gap is paying employees in shares.",
+    "The GAAP tax rate rose to 21.5% (from 18.0% a year ago; non-GAAP rate 18.0%), and investment losses were $16M versus a $12M gain a year ago \u2014 both helped hold GAAP net income flat despite 7% operating-income growth."
+  ],
+  "otherDetail": "Non-operating items netted to a $42M expense: $66M of interest expense and $16M of investment losses, partly offset by $40M of other income.",
+  "periodEnd": "2026-11-27",
+  "pngFooterNote": "Record revenue; GAAP profit flat as costs and tax rose.",
+  "quarterLabel": "Q4 FY26",
+  "quarterSlug": "2026-q4",
+  "reportedDate": "2026-12-09",
+  "revenueYoY": "+11%",
+  "segments": [
+    {
+      "amountM": 6675,
+      "name": "Subscription",
+      "note": "Creative Cloud, Acrobat and Experience Cloud subscriptions \u2014 97 cents of every revenue dollar. By Adobe's new split: Creativity $3.01B (+6%), Productivity $1.95B (+14%) and CXO $1.69B (+20%).",
+      "yoy": "+11%"
+    },
+    {
+      "amountM": 87,
+      "name": "Product",
+      "note": "One-time software licenses \u2014 a small legacy line from before Adobe moved to subscriptions.",
+      "shortName": "Product",
+      "yoy": "+18%"
+    },
+    {
+      "amountM": 104,
+      "name": "Services and other",
+      "note": "Consulting, training and support services sold alongside the software.",
+      "shortName": "Services & other",
+      "yoy": "-21%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+20%",
+      "statColor": "#3d7bc8",
+      "text": "CXO subscription revenue grew 20% to $1.69B and Productivity 14% to $1.95B, but Creativity \u2014 still the largest group at $3.01B \u2014 grew only 6% and is guided to be roughly flat in FY27. FY27 revenue guidance of $27.90B\u2013$28.10B is only about 5% growth, including roughly $520M from a 53rd week, and ending ARR is guided to grow about 3%.",
+      "title": "Growth is rotating away from Creativity"
+    },
+    {
+      "stat": "$4.80",
+      "statColor": "#3e8e5a",
+      "text": "GAAP net income was essentially flat at $1,865M (+0.5%) as gross margin slipped to 88.2% and the GAAP tax rate rose to 21.5%. But $2,024M of buybacks (about 8.2M shares) cut the diluted share count 7%, so GAAP EPS rose 8% to $4.80 and non-GAAP EPS rose 16% to $6.38.",
+      "title": "Profit per share beat profit itself"
+    },
+    {
+      "stat": "$2.8B",
+      "statColor": "#5b6b7c",
+      "text": "Q4 operating cash flow was $2,802M, down 11% year over year, after a record $10.45B for FY26; Adobe targets about $11B in FY27. FY26 AI-first revenue more than tripled to over $450M \u2014 real, but still small next to $26.64B of FY26 revenue.",
+      "title": "Cash flow is the anchor, AI is still small"
+    }
+  ],
+  "ticker": "ADBE",
+  "verdict": "Adobe closed FY26 with record Q4 revenue of $6.9B, up 11%, as CXO subscriptions grew 20% and Productivity 14% \u2014 but GAAP net income was essentially flat at $1.9B as delivery costs and taxes rose, and FY27 guidance implies revenue growth slows to about 5%."
+}

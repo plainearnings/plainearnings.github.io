@@ -1,0 +1,127 @@
+{
+  "company": "Costco",
+  "flow": {
+    "costOfRevenueM": 66002,
+    "grossProfitM": 9765,
+    "netIncomeM": 2514,
+    "operatingIncomeM": 2920,
+    "opex": [
+      {
+        "amountM": 6845,
+        "name": "Selling, general & admin.",
+        "note": "Running the warehouses and the company \u2014 up only 8.1%, so it fell to 9.0% of revenue from 9.4% a year ago."
+      }
+    ],
+    "otherIncomeM": 158,
+    "revenueM": 75767,
+    "taxM": 564
+  },
+  "follow100": [
+    {
+      "amount": 98.14,
+      "label": "Net sales"
+    },
+    {
+      "amount": 1.86,
+      "label": "Membership fees"
+    },
+    {
+      "amount": 87.11,
+      "label": "Merchandise costs"
+    },
+    {
+      "amount": -9.03,
+      "label": "SG&A"
+    },
+    {
+      "amount": 0.21,
+      "label": "Other income"
+    },
+    {
+      "amount": 0.74,
+      "label": "Tax"
+    },
+    {
+      "amount": 3.32,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "Costco's merchandise costs include buying, freight and shrink (lost or damaged goods) \u2014 the direct cost of what's on the shelves. The quarter is 12 weeks, ended November 22, 2026.",
+  "kpis": [
+    {
+      "label": "Net sales growth",
+      "note": "comparable sales +11.0%",
+      "value": "+12.7%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $4.50 a year ago",
+      "value": "$5.66"
+    },
+    {
+      "label": "Membership fees",
+      "note": "56% of net income",
+      "value": "$1.4B"
+    },
+    {
+      "label": "Total revenue",
+      "note": "+12.6% YoY, 12-week quarter",
+      "value": "$75.8B"
+    }
+  ],
+  "oneTimers": [
+    "A tax benefit of $56M ($0.13 per diluted share) relating to stock-based compensation; last year's quarter included a similar $72M ($0.16) benefit.",
+    "A tax benefit of $153M ($0.34 per diluted share) from the deductibility of the $30-per-share special dividend, to the extent received by Costco's 401(k) plan participants.",
+    "A benefit of $0.26 per diluted share from IEEPA tariff refunds received in the quarter, less partial investment of those refunds in increased member values."
+  ],
+  "otherDetail": "Interest income and other, net of $191M, less $33M of interest expense \u2014 net +$158M.",
+  "periodEnd": "2026-11-22",
+  "pngFooterNote": "Merchandise costs include buying, freight and shrink.",
+  "quarterLabel": "Q1 FY27",
+  "quarterSlug": "2027-q1",
+  "reportedDate": "2026-12-10",
+  "revenueYoY": "+12.6%",
+  "segments": [
+    {
+      "amountM": 74355,
+      "name": "Net sales",
+      "note": "Everything sold in 951 warehouses and online \u2014 comparable sales up 11.0% (7.7% excluding gasoline prices and currency).",
+      "yoy": "+12.7%"
+    },
+    {
+      "amountM": 1412,
+      "name": "Membership fees",
+      "note": "Annual membership fees \u2014 almost pure profit, and the heart of the business model: members pay to shop, then spend heavily.",
+      "pngLabel": "Membership: $1.4B (+6.2%)",
+      "yoy": "+6.2%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+11.0%",
+      "statColor": "#3d7bc8",
+      "text": "Comparable sales rose 11.0% \u2014 and still 7.7% excluding gasoline-price and currency swings, led by the U.S. at +8.3% on that basis. Digitally-enabled sales grew 19.6%.",
+      "title": "Shoppers keep coming"
+    },
+    {
+      "stat": "+18.6%",
+      "statColor": "#3e8e5a",
+      "text": "Operating income rose 18.6% to $2,920M because selling, general and administrative costs grew only 8.1% against 12.6% revenue growth \u2014 more than offsetting a gross margin that slipped to 12.9% of revenue from 13.1%.",
+      "title": "Costs grew slower than sales"
+    },
+    {
+      "stat": "+$0.73",
+      "statColor": "#5b6b7c",
+      "text": "EPS of $5.66 includes $0.13 of stock-compensation tax benefits, $0.34 from the special dividend's tax deductibility, and $0.26 from IEEPA tariff refunds net of member-value reinvestment. Excluding all three, EPS would be $4.93 by simple subtraction \u2014 Costco reports no adjusted EPS.",
+      "title": "One-time benefits lifted EPS"
+    }
+  ],
+  "ticker": "COST",
+  "verdict": "Costco's comparable sales rose 11.0% and operating income grew 18.6% to $2.9B, while $0.73 a share of tax and tariff-refund benefits lifted EPS to $5.66."
+}

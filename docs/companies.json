@@ -11,7 +11,7 @@
         "ai": true
       },
       "status": "live",
-      "latestQuarter": "Q2 FY27"
+      "latestQuarter": "Q3 FY27"
     },
     {
       "ticker": "AAPL",
@@ -102,7 +102,7 @@
         "ai": true
       },
       "status": "live",
-      "latestQuarter": "Q3 FY26"
+      "latestQuarter": "Q4 FY26"
     },
     {
       "ticker": "AMD",
@@ -206,7 +206,7 @@
         "ai": false
       },
       "status": "live",
-      "latestQuarter": "Q4 FY26"
+      "latestQuarter": "Q1 FY27"
     },
     {
       "ticker": "TSM",
@@ -700,7 +700,7 @@
         "ai": true
       },
       "status": "live",
-      "latestQuarter": "Q3 FY26"
+      "latestQuarter": "Q4 FY26"
     },
     {
       "ticker": "HD",
@@ -882,7 +882,7 @@
         "ai": false
       },
       "status": "live",
-      "latestQuarter": "Q2 Fiscal 2026"
+      "latestQuarter": "Q3 Fiscal 2026"
     },
     {
       "ticker": "BKNG",
