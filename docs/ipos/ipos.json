@@ -64,6 +64,10 @@
         {
           "label": "Barrick Mining — press release on the S-1 filing",
           "url": "https://www.goldseiten.de/artikel/720452--Barrick-Announces-American-Barrick-and-S-1-Filing-for-Proposed-Initial-Public-Offering.html"
+        },
+        {
+          "label": "Renaissance Capital — weekly recap Dec 11, 2026: American Barrick refreshed its filing ahead of an estimated $6B IPO",
+          "url": "https://www.renaissancecapital.com/IPO-Center/News/123093/us-ipo-weekly-recap-no-pricings-as-sizable-filers-hold-off"
         }
       ],
       "status": "filed",
@@ -71,6 +75,7 @@
       "ticker": "ABGC",
       "valuation": null,
       "watchNotes": [
+        "Refreshed its S-1 on Dec 11, 2026: revenue of $10.7B in the first nine months of 2026 (+44% year on year, mostly higher gold prices) and $2.52B of net earnings attributable to owners — already above all of 2025; all net IPO proceeds will be paid to parent Barrick as a dividend",
         "Renaissance Capital estimates it could raise ~$6B — a multibillion-dollar deal, rare for a miner",
         "Holds Nevada Gold Mines, the world's largest gold-mining complex, plus the Pueblo Viejo mine in the Dominican Republic",
         "Barrick stays in control after the listing — a partial spin-out, not a full exit",
@@ -141,6 +146,10 @@
       "slug": "nscale",
       "sources": [
         {
+          "label": "Dealroom — Nscale pauses construction of its Anthropic data centre while it hunts for financing (Dec 9, 2026; FT/Bloomberg)",
+          "url": "https://dealroom.co/news/180596-nscale-pauses-construction-of-its-45b-anthropic-data-centre-in-west-virg/"
+        },
+        {
           "label": "Dealroom — Nscale pushes its IPO into 2027 (Bloomberg, Dec 3)",
           "url": "https://dealroom.co/news/178758-nscale-pushes-its-ipo-into-2027-adding-pressure-to-fund-its-anthropic-da/"
         },
@@ -166,6 +175,8 @@
       "ticker": "NSCL",
       "valuation": "Up to ~$35B (reported)",
       "watchNotes": [
+        "Dec 9, 2026: Nscale began a \"managed ramp-down\" of construction at its Monarch Compute Campus in West Virginia — the site behind its Anthropic deal — saying full project financing is not yet secured; it expects financing to close in Q1 2027, when work would resume",
+        "Also on Dec 9, 2026, Nscale ended its planned $1.65B all-stock acquisition of Anyscale, days after pushing the IPO into 2027",
         "Reported Nov 22 (Financial Times): Nscale has paused most hiring ahead of the planned listing, against $28.9B in infrastructure commitments and about $1.5B of cash; the report expects it to enter 2027 without a priced IPO",
         "Reported Dec 3 (Bloomberg): Nscale has pushed the listing into 2027, weighing a Q1 listing with March the likeliest window; the delay adds pressure to fund its Anthropic data-centre build",
         "CEO Josh Payne told staff Nov 24 that Nscale has enough capital to stay private for the foreseeable future (Financial Times)",
@@ -357,10 +368,10 @@
       "whatItDoes": "Wella owns some of the best-known names in hair and nails: Wella and Clairol hair colour, OPI nail polish and ghd styling tools, sold to salons and in stores worldwide."
     },
     {
-      "dealSize": null,
-      "exchange": null,
+      "dealSize": "~$500M (Renaissance Capital estimate)",
+      "exchange": "Nasdaq",
       "expectedDate": null,
-      "expectedNote": "Filed — waiting for a listing date",
+      "expectedNote": "Filed — waiting for a listing date; refreshed its filing on Dec 11, 2026, still with no price range or share count",
       "filedDate": "2026-07-10",
       "name": "Tailored Brands",
       "priceRange": null,
@@ -371,15 +382,20 @@
         {
           "label": "StockAnalysis IPO filings — MW filed Jul 10, 2026",
           "url": "https://stockanalysis.com/ipos/filings/"
+        },
+        {
+          "label": "Renaissance Capital — weekly recap Dec 11, 2026: Tailored Brands refreshed its filing ahead of an estimated $500M IPO",
+          "url": "https://www.renaissancecapital.com/IPO-Center/News/123093/us-ipo-weekly-recap-no-pricings-as-sizable-filers-hold-off"
         }
       ],
       "status": "filed",
-      "story": "Men's Wearhouse was founded in 1973 and was a public company for decades. The group went through bankruptcy in 2020 and its Jul 10, 2026 filing is a comeback listing. No terms yet.",
+      "story": "Men's Wearhouse was founded in 1973 and was a public company for decades. The group went through bankruptcy in 2020 and its Jul 10, 2026 filing is a comeback listing. It refreshed the filing on Dec 11, 2026 (Amendment No. 2, with updated financials) and has applied to list on Nasdaq under the old Men's Wearhouse ticker, MW; the price range and share count are still blank, and Renaissance Capital estimates a ~$500M deal.",
       "ticker": "MW",
       "valuation": null,
       "watchNotes": [
+        "Refreshed its S-1 on Dec 11, 2026 with updated financials — a sign the deal is being kept ready to launch, though no terms or date are set yet",
         "A second-chance IPO — the business has already been public once",
-        "Uses the old Men's Wearhouse ticker, MW"
+        "Uses the old Men's Wearhouse ticker, MW, on Nasdaq"
       ],
       "whatItDoes": "Tailored Brands owns Men's Wearhouse and Jos. A. Bank — the suit shops famous for weddings, job interviews and 'you're going to like the way you look'."
     },
@@ -466,5 +482,5 @@
     }
   ],
   "note": "Curated upcoming US IPOs for Plain Earnings: companies with a scheduled listing date, plus notable companies that have publicly filed and are waiting for a date. After a company lists, its status becomes 'listed' (with listedDate and finalPrice) and it stays on the page for 10 days before being removed. Terms come from SEC filings as summarised by StockAnalysis and press reports; dates and terms can change. Maintained alongside company-list.md.",
-  "updated": "2026-12-05"
+  "updated": "2026-12-13"
 }
