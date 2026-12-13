@@ -1,6 +1,6 @@
 {
-  "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; only the publicly verifiable names - the full list is paywalled) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Raw collections live in startups-data/.",
-  "updated": "2026-12-04",
+  "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Raw collections live in startups-data/.",
+  "updated": "2026-12-13",
   "startups": [
     {
       "name": "Anthropic",
@@ -1654,7 +1654,9 @@
       "blurb": "Developer of an artificial intelligence-powered search engine designed to perform web searches at a large scale.",
       "blurbShort": "Developer of an artificial intelligence-powered search engine designed to perform web searches at a large scale.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised a $500M Series D on Dec 9, 2026 at a $7B valuation, led by Menlo Ventures — more than triple its $2.2B valuation seven months earlier (company announcement via TechCrunch)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -2038,7 +2040,9 @@
       "blurb": "Creator of FLUX, frontier visual intelligence models.",
       "blurbShort": "Creator of FLUX, frontier visual intelligence models.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Acquired Zurich robot-learning startup mimic robotics on Dec 10, 2026 in a nine-figure deal, forming a new Black Forest Labs Robotics division (company announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -2062,7 +2066,9 @@
       "blurb": "An AI platform that helps investment banks, private equity firms and other financial institutions automate work like preparing pitchbooks and running competitive analyses.",
       "blurbShort": "An AI platform that helps investment banks, private equity firms and other financial institutions automate work like…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised a $400M Series E on Dec 10, 2026 at a $3.75B valuation, co-led by Bessemer Venture Partners and General Catalyst, after passing $100M in annual recurring revenue (company announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -3393,6 +3399,32 @@
       ]
     },
     {
+      "name": "7AI",
+      "slug": "7ai",
+      "category": "Security",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "AI agents that investigate and respond to security alerts for security operations teams.",
+      "blurbShort": "AI agents that investigate and respond to security alerts for security operations teams.",
+      "story": null,
+      "facts": [
+        "Ranked #5 in Security at a $700M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Founded 2024 by Cybereason's founders (Boston); $36M seed + $130M Series A (Dec 2025, Index), $166M total."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
       "name": "Abby Care",
       "slug": "abby-care",
       "category": "Healthcare — home care",
@@ -3445,6 +3477,32 @@
       ]
     },
     {
+      "name": "Aria Networks",
+      "slug": "aria-networks",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Data-center networking — switches, software and AI agents — built for AI clusters across Nvidia, Google and other chips.",
+      "blurbShort": "Data-center networking — switches, software and AI agents — built for AI clusters across Nvidia, Google and other…",
+      "story": null,
+      "facts": [
+        "Ranked #4 in AI Infrastructure at a ~$700M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Founded 2025 in Palo Alto by Apstra founder Mansour Karam; $125M first round (Apr 2026; Sutter Hill, Atreides, Valor, Eclipse)."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
       "name": "Artemis Security",
       "slug": "artemis-security",
       "category": "Security",
@@ -3482,6 +3540,58 @@
       "story": null,
       "facts": [
         "More than $100M in annualized revenue with around 50 people and less than $10M raised; valued below $100M — Adamo calls it probably the bargain of the list. One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Axiom Bio",
+      "slug": "axiom-bio",
+      "category": "Deep Tech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "AI models that predict whether drug candidates will be toxic, starting with liver injury, to cut animal testing.",
+      "blurbShort": "AI models that predict whether drug candidates will be toxic, starting with liver injury, to cut animal testing.",
+      "story": null,
+      "facts": [
+        "Ranked #6 in Deep Tech at a $600M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. San Francisco; $15M seed (Amplify Partners, Dimension, Zetta), ~$23M total reported."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Boltz",
+      "slug": "boltz",
+      "category": "Deep Tech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Open-source AI models for biology that predict molecular structures and binding and design proteins.",
+      "blurbShort": "Open-source AI models for biology that predict molecular structures and binding and design proteins.",
+      "story": null,
+      "facts": [
+        "Ranked #3 in Deep Tech. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Spun out of MIT as a public benefit corporation (Boston); partners include Pfizer and Bristol Myers Squibb; $28M (Jan 2026) + $110M Series A led by Bessemer."
       ],
       "lists": [
         {
@@ -3922,6 +4032,58 @@
       ]
     },
     {
+      "name": "Furientis",
+      "slug": "furientis",
+      "category": "Deep Tech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Low-cost missile interceptors built from off-the-shelf parts for mass production, targeting under $250K each.",
+      "blurbShort": "Low-cost missile interceptors built from off-the-shelf parts for mass production, targeting under $250K each.",
+      "story": null,
+      "facts": [
+        "Ranked #7 in Deep Tech. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Founded 2025 in Los Angeles by ex-Virgin Galactic, Castelion and Virgin Orbit engineers; holds a Pentagon development contract; $25M seed (Oct 2026, Benchmark)."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Gero",
+      "slug": "gero",
+      "category": "Deep Tech",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Physics-first AI drug discovery aimed at slowing aging and treating age-related disease, using long-term human health data.",
+      "blurbShort": "Physics-first AI drug discovery aimed at slowing aging and treating age-related disease, using long-term human health…",
+      "story": null,
+      "facts": [
+        "Ranked #5 in Deep Tech. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Singapore / San Francisco; partnered with Chugai (Roche Group) in a deal worth up to $250M in milestones; $34M total equity."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
       "name": "Glow",
       "slug": "glow",
       "category": "Security",
@@ -3996,6 +4158,32 @@
         {
           "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
           "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Hone",
+      "slug": "hone",
+      "category": "Enterprise Apps & B2B",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "AI agents that own business outcomes over weeks or months, such as improving sales or customer retention, rather than single tasks.",
+      "blurbShort": "AI agents that own business outcomes over weeks or months, such as improving sales or customer retention, rather than…",
+      "story": null,
+      "facts": [
+        "Ranked #4 in Enterprise Apps & B2B at a $285M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Founded 2026 in San Francisco by former OpenAI and Cognition staff; $60M seed (Oct 2026; Benchmark, Index Ventures)."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
         }
       ]
     },
@@ -4100,6 +4288,58 @@
         {
           "label": "Forbes Next Billion-Dollar Startups 2026 (with TrueBridge)",
           "url": "https://beststartup.us/forbes-next-billion-dollar-startups-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Mecka AI",
+      "slug": "mecka-ai",
+      "category": "Robotics",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Pays people to record everyday tasks with body sensors and phones and sells the motion data to humanoid-robot developers.",
+      "blurbShort": "Pays people to record everyday tasks with body sensors and phones and sells the motion data to humanoid-robot…",
+      "story": null,
+      "facts": [
+        "Ranked #3 in Robotics. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Toronto / New York. Dec 9, 2026: raised a $126M Series C at a $1.4B valuation led by Lightspeed (with CapitalG and Sequoia), saying it passed $100M in annualized run-rate revenue by June 2026."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Mind Lab",
+      "slug": "mind-lab",
+      "category": "Asia",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "AI research lab behind the Macaron personal-agent app; post-trains large open models cheaply and sells a training platform for custom models.",
+      "blurbShort": "AI research lab behind the Macaron personal-agent app; post-trains large open models cheaply and sells a training…",
+      "story": null,
+      "facts": [
+        "Ranked #3 in Asia at a ~$600M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Beijing; founded 2025 by Macaron founder Chen Kaijie. Parent Mindverse raised $20M+ Pre-A (Ant Group lead) + $50M Series A (Jun 2026, Meituan lead) — this resolves the earlier unverified 'Mindverse' candidate."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
         }
       ]
     },
@@ -4219,7 +4459,7 @@
     {
       "name": "Nexstrom",
       "slug": "nexstrom",
-      "category": "Deep Tech",
+      "category": "Asia",
       "hq": null,
       "founded": null,
       "website": null,
@@ -4227,7 +4467,7 @@
       "blurbShort": "Works on next-generation transistor technology to solve a physical limit in AI compute: silicon transistors can no…",
       "story": null,
       "facts": [
-        "Incubated by Xora Innovation; its LinkedIn post (Nov 19, 2026) states Nexstrom and GridCARE were both named in The Information's 50 Most Promising Startups of 2026. Category is a best fit — not stated in the coverage."
+        "Incubated by Xora Innovation; its LinkedIn post (Nov 19, 2026) states Nexstrom and GridCARE were both named in The Information's 50 Most Promising Startups of 2026. Category is a best fit — not stated in the coverage. Ranked #5 in the Asia category in the Dec 13, 2026 full reconstruction (previously filed under Deep Tech)."
       ],
       "lists": [
         {
@@ -4451,6 +4691,32 @@
       ]
     },
     {
+      "name": "Reframe Systems",
+      "slug": "reframe-systems",
+      "category": "Robotics",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Robotic microfactories where robot arms build wall panels and modules for homes, from ADUs to small apartment buildings.",
+      "blurbShort": "Robotic microfactories where robot arms build wall panels and modules for homes, from ADUs to small apartment…",
+      "story": null,
+      "facts": [
+        "Ranked #7 in Robotics. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Independently corroborated: Reframe Systems announced its own selection to the 2026 list in the Robotics category (LinkedIn, Dec 3, 2026). Founded 2022 by former Amazon Robotics leaders; factory in Billerica, Massachusetts."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
       "name": "Ribon",
       "slug": "ribon",
       "category": "Security",
@@ -4503,6 +4769,32 @@
       ]
     },
     {
+      "name": "RoboCurve",
+      "slug": "robocurve",
+      "category": "Robotics",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Independent public-benefit lab that tests how well frontier AI models control real robots and publishes open robotics benchmarks.",
+      "blurbShort": "Independent public-benefit lab that tests how well frontier AI models control real robots and publishes open robotics…",
+      "story": null,
+      "facts": [
+        "Ranked #4 in Robotics. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Y Combinator, Summer 2026, San Francisco; $10M seed (Sep 2026, Initialized Capital)."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
       "name": "Runlayer",
       "slug": "runlayer",
       "category": "AI Infrastructure",
@@ -4513,7 +4805,85 @@
       "blurbShort": "Agent-governance tool that controls which applications employees' AI agents are allowed to connect to.",
       "story": null,
       "facts": [
-        "Named by Adamo in his discussion of the list's agent-governance infrastructure picks."
+        "Named by Adamo in his discussion of the list's agent-governance infrastructure picks. Raised a $90M Series B on Dec 10, 2026 at an $850M valuation, led by ICONIQ — its third round in 12 months, bringing total funding to $132M (company announcement; valuation via TechCrunch)."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "SkyPilot",
+      "slug": "skypilot",
+      "category": "AI Infrastructure",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Software that runs AI training and inference across many clouds, clusters and chip types from one control layer.",
+      "blurbShort": "Software that runs AI training and inference across many clouds, clusters and chip types from one control layer.",
+      "story": null,
+      "facts": [
+        "Ranked #3 in AI Infrastructure. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Independently corroborated: SkyPilot announced its own selection to the 2026 list in November 2026. Spun out of UC Berkeley's Sky Computing Lab; co-founded by Databricks co-founder Ion Stoica."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Sucess (Jiangsu) Semiconductor Equipment Technology",
+      "slug": "sucess-jiangsu-semiconductor-equipment-technology",
+      "category": "Asia",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Chinese maker of specialized equipment for producing next-generation chips.",
+      "blurbShort": "Chinese maker of specialized equipment for producing next-generation chips.",
+      "story": null,
+      "facts": [
+        "Ranked #6 in Asia at a $90M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Jiangsu, China; little public English-language coverage and funding not publicly disclosed."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Tacta Systems",
+      "slug": "tacta-systems",
+      "category": "Robotics",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Robot hand with a sense of touch plus a sensor glove that records skilled workers, so ordinary industrial arms can learn delicate factory tasks.",
+      "blurbShort": "Robot hand with a sense of touch plus a sensor glove that records skilled workers, so ordinary industrial arms can…",
+      "story": null,
+      "facts": [
+        "Ranked #5 in Robotics at a $146M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Founded 2023 in Palo Alto; deployments planned for early 2027; $75M raised (Jun 2025)."
       ],
       "lists": [
         {
@@ -4566,6 +4936,58 @@
       "story": null,
       "facts": [
         "The only startup carried over from the 2025 list, after changing its business model (per Adamo). One of the 14 names Dealroom could read."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Ultra Robotics",
+      "slug": "ultra-robotics",
+      "category": "Robotics",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "Rents AI warehouse robots by the month for order packing, sorting and returns, steered by remote human operators while they learn.",
+      "blurbShort": "Rents AI warehouse robots by the month for order packing, sorting and returns, steered by remote human operators…",
+      "story": null,
+      "facts": [
+        "Ranked #6 in Robotics. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Y Combinator, Summer 2024, Brooklyn / New York; partnered with Physical Intelligence; $50M Series A (Oct 2026, Framework Ventures), $62M total."
+      ],
+      "lists": [
+        {
+          "id": "information",
+          "rank": null
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Information 50 Most Promising Startups 2026",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026"
+        }
+      ]
+    },
+    {
+      "name": "Unify",
+      "slug": "unify",
+      "category": "Enterprise Apps & B2B",
+      "hq": null,
+      "founded": null,
+      "website": null,
+      "blurb": "AI sales platform that spots buying signals, such as a pricing-page visit, and runs personalized warm outbound campaigns.",
+      "blurbShort": "AI sales platform that spots buying signals, such as a pricing-page visit, and runs personalized warm outbound…",
+      "story": null,
+      "facts": [
+        "Ranked #7 in Enterprise Apps & B2B at a $260M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Founded 2023 in San Francisco; customers reported to include Perplexity and Cursor; $58.6M raised through a $40M Series B (Jul 2025, Battery Ventures)."
       ],
       "lists": [
         {
