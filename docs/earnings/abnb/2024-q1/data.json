@@ -1,0 +1,149 @@
+{
+  "ticker": "ABNB",
+  "company": "Airbnb",
+  "quarterLabel": "Q1 2024",
+  "quarterSlug": "2024-q1",
+  "periodEnd": "2024-03-31",
+  "reportedDate": "2024-05-08",
+  "revenueYoY": "+18%",
+  "verdict": "Airbnb earned $264M on $2.1B of revenue \u2014 its most profitable first quarter ever, a 12% profit margin \u2014 as a record 132.6M nights booked and an Easter timing boost lifted revenue 18%, though $202M of interest income supplied most of the profit above its $101M of operating income.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "+18%",
+      "note": "vs a year ago"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$0.41",
+      "note": "diluted"
+    },
+    {
+      "label": "Nights & seats booked",
+      "value": "132.6M",
+      "note": "+9.5% YoY"
+    },
+    {
+      "label": "Gross booking value",
+      "value": "$22.9B",
+      "note": "+12% YoY"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Stays & experiences",
+      "amountM": 2142,
+      "yoy": "+18%",
+      "note": "Service fees charged to hosts and guests on every booking \u2014 Airbnb owns almost no property, so its revenue is a cut of each stay. One revenue stream."
+    }
+  ],
+  "flow": {
+    "revenueM": 2142,
+    "costOfRevenueM": 480,
+    "grossProfitM": 1662,
+    "opex": [
+      {
+        "name": "Operations and support",
+        "amountM": 285,
+        "note": "Supporting hosts and guests \u2014 customer service, trust & safety and host insurance."
+      },
+      {
+        "name": "Product development",
+        "amountM": 475,
+        "note": "Building the app and new products like experiences and services."
+      },
+      {
+        "name": "Sales & marketing",
+        "amountM": 514,
+        "note": "Marketing to win travelers and hosts."
+      },
+      {
+        "name": "General & administrative",
+        "amountM": 287,
+        "note": "Running the company day to day."
+      }
+    ],
+    "operatingIncomeM": 101,
+    "otherIncomeM": 192,
+    "taxM": 29,
+    "netIncomeM": 264
+  },
+  "otherDetail": "Interest and other items netted +$192M: $202M of interest earned (Airbnb holds billions in guest payments before stays happen), partly offset by $10M of other expense, net. Stock-based pay was $295M in the quarter, the biggest single reason GAAP operating income ($101M) sits well below Adjusted EBITDA ($424M).",
+  "follow100": [
+    {
+      "label": "Stays & experiences",
+      "amount": 100.0
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -22.41
+    },
+    {
+      "label": "Operations & support",
+      "amount": -13.31
+    },
+    {
+      "label": "Product development",
+      "amount": -22.18
+    },
+    {
+      "label": "Sales & marketing",
+      "amount": -24.0
+    },
+    {
+      "label": "G&A",
+      "amount": -13.39
+    },
+    {
+      "label": "Other income",
+      "amount": 8.96
+    },
+    {
+      "label": "Tax",
+      "amount": -1.35
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 12.32
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "132.6M",
+      "statColor": "#3d7bc8",
+      "title": "Record Q1 bookings, led by Asia Pacific and Latin America",
+      "text": "Nights and experiences booked rose 9.5% to the highest first quarter ever, and gross booking value rose 12% to $22.9B as average daily rate rose 3% to $173. Asia Pacific nights grew 21% and Latin America 19%, nights booked on the app jumped 21% to 54% of the total, and active listings grew 15% even after Airbnb removed thousands of low-quality listings."
+    },
+    {
+      "stat": "$264M",
+      "statColor": "#3e8e5a",
+      "title": "Most profitable first quarter ever",
+      "text": "Net income more than doubled from $117M a year ago to $264M \u2014 a 12% margin, up from 6% \u2014 as revenue grew 18%, costs grew more slowly, and interest income reached $202M. Operating income was $101M, versus a $5M loss a year ago, and Adjusted EBITDA rose 62% to $424M, a 20% margin versus 14% a year ago."
+    },
+    {
+      "stat": "$1.9B",
+      "statColor": "#5b6b7c",
+      "title": "Record Q1 cash flow, with a Q2 timing headwind ahead",
+      "text": "Free cash flow was $1,909M, a first-quarter record, and trailing-twelve-month free cash flow reached $4.2B (41% margin). Airbnb repurchased $750M of stock, cutting the fully diluted share count from 697M a year ago to 677M. It guided Q2 revenue of $2.68\u20132.74B (+8\u201310%), warning that the Easter and Leap Day benefits that helped Q1 become headwinds in Q2."
+    }
+  ],
+  "oneTimers": [
+    "Timing flattered the quarter: Easter fell in Q1 2024 instead of Q2 as in 2023, and February had a Leap Day. Airbnb credited Easter for part of the 18% revenue growth and a higher 9.3% implied take rate (revenue divided by gross booking value), and warned the same shift becomes a headwind in Q2 2024.",
+    "General & administrative expense included about $35M of non-income and employee taxes, which Airbnb cited for that line growing faster than revenue. Adjusted EBITDA also excludes $6M of acquisition-related impacts in sales & marketing and $8M of lodging-tax and host-withholding tax reserves."
+  ],
+  "pngFooterNote": "Most profitable Q1 ever; Easter timing helped.",
+  "sources": [
+    {
+      "label": "Official shareholder letter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312524134183/d813800dex991.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312524134183/d813800d8k.htm"
+    },
+    {
+      "label": "Quarterly report, Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000017/abnb-20240331.htm"
+    }
+  ]
+}

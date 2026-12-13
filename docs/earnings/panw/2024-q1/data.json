@@ -1,0 +1,149 @@
+{
+  "company": "Palo Alto Networks",
+  "flow": {
+    "costOfRevenueM": 473,
+    "grossProfitM": 1405,
+    "netIncomeM": 194,
+    "operatingIncomeM": 215,
+    "opex": [
+      {
+        "amountM": 410,
+        "name": "Research & development",
+        "note": "Building the security platforms \u2014 engineers and new products, up 10% from a year ago."
+      },
+      {
+        "amountM": 660,
+        "name": "Sales & marketing",
+        "note": "Selling security platforms to enterprises \u2014 the largest running cost, 35% of revenue, up 7%."
+      },
+      {
+        "amountM": 120,
+        "name": "General & administrative",
+        "note": "Running the company day to day \u2014 up 21% from $100M a year ago."
+      }
+    ],
+    "otherIncomeM": 67,
+    "revenueM": 1878,
+    "taxM": 88
+  },
+  "follow100": [
+    {
+      "amount": 81.84,
+      "label": "Subscription & support"
+    },
+    {
+      "amount": 18.16,
+      "label": "Product"
+    },
+    {
+      "amount": -25.19,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -21.83,
+      "label": "R&D"
+    },
+    {
+      "amount": -35.14,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -6.39,
+      "label": "G&A"
+    },
+    {
+      "amount": 3.57,
+      "label": "Other income"
+    },
+    {
+      "amount": -4.69,
+      "label": "Tax"
+    },
+    {
+      "amount": 10.33,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Of every $100 of revenue, $10.33 was kept as GAAP profit. Rows add up exactly on the rounded figures shown.",
+  "footerNote": "Palo Alto Networks guided fiscal Q2 2024 revenue to $1.955B\u2013$1.985B and raised fiscal 2024 non-GAAP operating-margin and EPS guidance; fiscal 2024 revenue guidance is $8.15B\u2013$8.20B.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+20%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $1.38 non-GAAP",
+      "value": "$0.56"
+    },
+    {
+      "label": "Remaining performance obligation",
+      "note": "+26% YoY",
+      "value": "$10.4B"
+    },
+    {
+      "label": "Operating margin (GAAP)",
+      "note": "vs 1.0% a year ago",
+      "value": "11.5%"
+    }
+  ],
+  "oneTimers": [
+    "No single large one-time charge drove the quarter. The main gap between GAAP net income ($194.2M, $0.56 per share) and non-GAAP net income ($466.3M, $1.38 per share) is share-based compensation-related charges of $287.8M, which non-GAAP results exclude \u2014 but stock pay dilutes shareholders, and it is the biggest recurring gap between GAAP and non-GAAP profit.",
+    "Amortization of acquired intangible assets was $24.5M and litigation-related charges \u2014 amortization of intellectual-property licenses and a covenant not to sue \u2014 were just $1.8M; both are excluded from non-GAAP results, along with $1.0M of non-cash charges related to convertible notes and a $43.0M income-tax adjustment.",
+    "Product cost of revenue fell to $77.4M from $120.1M a year ago even as product revenue rose, lifting total gross margin to 74.8% from 70.5%. The release does not attribute the drop to a one-time item, so it is shown here as reported rather than treated as a one-off."
+  ],
+  "otherDetail": "Other income of $67M, net \u2014 $70.3M of other income, less $2.9M of interest expense (shown as $67M; the release reports to one decimal).",
+  "periodEnd": "2023-10-31",
+  "pngFooterNote": "GAAP profit rose as gross margin reached 74.8%.",
+  "quarterLabel": "Q1 FY24",
+  "quarterSlug": "2024-q1",
+  "reportedDate": "2023-11-15",
+  "revenueYoY": "+20%",
+  "segments": [
+    {
+      "amountM": 1537,
+      "name": "Subscription & support",
+      "note": "Security software subscriptions and support contracts \u2014 the recurring core, 82% of revenue, up 25% as customers consolidated onto its platforms.",
+      "yoy": "+25%"
+    },
+    {
+      "amountM": 341,
+      "name": "Product",
+      "note": "Firewall hardware and appliances shipped to customers \u2014 up just 3%, growing far more slowly than subscriptions.",
+      "yoy": "+3%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756723000030/ex991q124earningsrelease.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756723000030/panw-20231115.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+26%",
+      "statColor": "#3d7bc8",
+      "text": "Remaining performance obligations \u2014 contracted revenue not yet delivered \u2014 grew 26% to $10.4B, about 5.5\u00d7 this quarter's sales. Subscription and support revenue rose 25% to $1.54B and made up 82% of sales, while product revenue rose just 3% to $341M. CEO Nikesh Arora said customers are consolidating security spending onto its platforms to simplify their security architectures \u2014 the company's platformization push.",
+      "title": "Contracted future revenue keeps building"
+    },
+    {
+      "stat": "11.5%",
+      "statColor": "#b8443c",
+      "text": "GAAP operating income jumped to $215M from $15M a year ago, an 11.5% operating margin versus 1.0%, as gross margin widened to 74.8% from 70.5% and revenue grew faster than running costs. GAAP net income was $194M, or $0.56 per share, versus $20M a year ago. Non-GAAP net income \u2014 which excludes $288M of share-based compensation \u2014 rose 75% to $466M, or $1.38 per share.",
+      "title": "GAAP profit inflected as margins widened"
+    },
+    {
+      "stat": "$8.15\u20138.20B",
+      "statColor": "#3e8e5a",
+      "text": "Billings rose 16% to $2.02B, slower than revenue growth, which CFO Dipak Golechha said was impacted by the cost of money \u2014 customers financing purchases more cautiously at higher interest rates. Management guided fiscal Q2 revenue to $1.955\u2013$1.985B, up 18\u201320%, and raised fiscal 2024 guidance for non-GAAP operating margin (26.0\u201326.5%) and non-GAAP EPS, with full-year revenue of $8.15\u2013$8.20B, up 18\u201319%. The company held $2.49B of cash plus $4.39B of investments at quarter end, against $9.44B of deferred revenue \u2014 cash already collected for services still to be delivered.",
+      "title": "Guidance raised on margin, billings softer"
+    }
+  ],
+  "ticker": "PANW",
+  "verdict": "Palo Alto Networks grew revenue 20% to $1.88B as subscription and support sales rose 25%, and GAAP profit jumped to $194M from $20M a year ago as gross margin widened to 74.8% \u2014 though billings growth slowed to 16% as the cost of money weighed on customers."
+}
