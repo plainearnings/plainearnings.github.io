@@ -1,0 +1,152 @@
+{
+  "company": "DoorDash",
+  "flow": {
+    "costOfRevenueM": 1277,
+    "grossProfitM": 1026,
+    "netIncomeM": -156,
+    "operatingIncomeM": -89,
+    "opex": [
+      {
+        "amountM": 460,
+        "name": "Sales & marketing",
+        "note": "Marketing and promotions to win diners, merchants and couriers."
+      },
+      {
+        "amountM": 253,
+        "name": "Research & development",
+        "note": "Building the delivery platform, including AI and new categories."
+      },
+      {
+        "amountM": 320,
+        "name": "General & administrative",
+        "note": "Running the company day to day \u2014 this quarter including $50M of certain legal, tax, and regulatory settlements, reserves, and expenses."
+      },
+      {
+        "amountM": 82,
+        "name": "Depreciation & amortization",
+        "note": "Wear-and-tear on equipment, vehicles and software \u2014 the part not counted inside cost of revenue."
+      }
+    ],
+    "otherIncomeM": -50,
+    "revenueM": 2303,
+    "taxM": 17
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Marketplace services"
+    },
+    {
+      "amount": -55.45,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -19.97,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -10.99,
+      "label": "R&D"
+    },
+    {
+      "amount": -13.89,
+      "label": "G&A"
+    },
+    {
+      "amount": -3.56,
+      "label": "Depreciation & amort."
+    },
+    {
+      "amount": -2.17,
+      "label": "Other income"
+    },
+    {
+      "amount": -0.74,
+      "label": "Income tax"
+    },
+    {
+      "amount": -6.77,
+      "label": "Net loss"
+    }
+  ],
+  "footerNote": "DoorDash reports cost of revenue before depreciation. The $48M of depreciation tied to cost of revenue is included in cost above, so the gross profit shown ($1,026M) matches DoorDash's published figure. Net loss attributable to DoorDash stockholders was $154M (a $2M loss sat with redeemable non-controlling interests).",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+27% YoY",
+      "value": "$2.30B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $(1.65) a year ago",
+      "value": "$(0.39)"
+    },
+    {
+      "label": "Marketplace GOV",
+      "note": "+22% YoY",
+      "value": "$17.6B"
+    },
+    {
+      "label": "Total orders",
+      "note": "+23% YoY",
+      "value": "574M"
+    }
+  ],
+  "oneTimers": [
+    "The chart's net loss is $156M \u2014 net loss including redeemable non-controlling interests. After a $2M loss attributable to those interests, $154M was attributable to DoorDash common stockholders, the headline figure.",
+    "Other expense includes a $101M impairment of a strategic investment (a non-marketable equity security), down from a $312M impairment a year ago \u2014 the main reason the net loss stayed in triple digits despite a much smaller operating loss.",
+    "General and administrative costs include $50M of certain legal, tax, and regulatory settlements, reserves, and expenses, which DoorDash excludes from its adjusted figures.",
+    "Stock-based compensation expense and certain payroll tax expense was $272M in the quarter, up from $268M a year ago."
+  ],
+  "otherDetail": "Interest and other items netted \u2212$50M \u2014 $51M of interest income, net, less $101M of other expense, net, which was primarily the $101M impairment of a strategic investment. The quarter also carried a $17M income-tax provision.",
+  "periodEnd": "2023-12-31",
+  "pngFooterNote": "Cost of revenue includes $48M of depreciation.",
+  "quarterLabel": "Q4 2023",
+  "quarterSlug": "2023-q4",
+  "reportedDate": "2024-02-15",
+  "revenueYoY": "+27%",
+  "segments": [
+    {
+      "amountM": 2303,
+      "name": "Marketplace services",
+      "note": "Commissions from restaurants and stores, delivery fees, and DashPass/Wolt+ memberships across DoorDash's marketplaces. DoorDash reports one revenue stream.",
+      "yoy": "+27%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828024005043/dashq42023ex991-pressrelea.htm"
+    },
+    {
+      "label": "Form 8-K, filed Feb 15, 2024 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828024005043/dash-20240215.htm"
+    },
+    {
+      "label": "Form 10-K, year ended Dec 31, 2023 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828024005600/dash-20231231.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "574M",
+      "statColor": "#3d7bc8",
+      "text": "Total Orders rose 23% to 574 million and Marketplace GOV rose 22% to $17.6B, pushing revenue up 27% to $2.3B. Net Revenue Margin widened to 13.1% from 12.6% a year ago, helped by logistics efficiency and a growing contribution from advertising, and gross profit rose to $1.0B.",
+      "title": "Orders and revenue climbed"
+    },
+    {
+      "stat": "$156M",
+      "statColor": "#c0392b",
+      "text": "The GAAP net loss including redeemable non-controlling interests shrank to $156M from $642M a year ago, as revenue growth and disciplined fixed-cost management outpaced spending \u2014 the operating loss narrowed to $89M from $370M. The loss still included a $101M impairment of a strategic investment, after a $312M impairment a year ago.",
+      "title": "Loss narrowed sharply"
+    },
+    {
+      "stat": "$398M",
+      "statColor": "#5b6b7c",
+      "text": "Adjusted EBITDA hit an all-time high of $363M, up from $117M a year ago, and DoorDash generated $485M of operating cash flow and $398M of free cash flow in the quarter. For Q1 2024 it guided Marketplace GOV of $18.5\u201318.9B and Adjusted EBITDA of $320\u2013380M.",
+      "title": "Cash flow strong, 2024 outlook set"
+    }
+  ],
+  "ticker": "DASH",
+  "verdict": "DoorDash grew revenue 27% to $2.3 billion and cut its GAAP net loss to $156 million, from $642 million a year ago, even after a $101 million impairment of a strategic investment."
+}

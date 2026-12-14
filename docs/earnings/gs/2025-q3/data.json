@@ -1,0 +1,195 @@
+{
+  "company": "Goldman Sachs",
+  "flow": {
+    "costName": "Provision for credit losses",
+    "costOfRevenueM": 339,
+    "costPlain": "Money set aside for loans expected to go bad \u2014 this quarter mainly for the credit card portfolio, driven by net charge-offs (loans written off as uncollectible).",
+    "grossName": "Revenue after credit costs",
+    "grossNote": "after credit costs",
+    "grossProfitM": 14845,
+    "netIncomeM": 4098,
+    "opName": "Profit before tax",
+    "operatingIncomeM": 5392,
+    "opex": [
+      {
+        "amountM": 4680,
+        "name": "Compensation and benefits",
+        "note": "Pay and bonuses \u2014 Goldman's biggest cost by far, rising with the firm's strong results."
+      },
+      {
+        "amountM": 1968,
+        "name": "Transaction based",
+        "note": "Costs that rise and fall with trading and deal volume: brokerage, clearing and exchange fees.",
+        "shortName": "Transaction-based"
+      },
+      {
+        "amountM": 171,
+        "name": "Market development",
+        "note": "Marketing and developing new business."
+      },
+      {
+        "amountM": 545,
+        "name": "Communications and technology",
+        "note": "Trading systems, market data and communications.",
+        "shortName": "Comms & technology"
+      },
+      {
+        "amountM": 531,
+        "name": "Depreciation and amortization",
+        "note": "Spreading the cost of offices, systems and equipment over their useful lives.",
+        "shortName": "Depreciation & amort."
+      },
+      {
+        "amountM": 242,
+        "name": "Occupancy",
+        "note": "Rent and running costs for offices around the world."
+      },
+      {
+        "amountM": 432,
+        "name": "Professional fees",
+        "note": "Lawyers, accountants and outside advisers."
+      },
+      {
+        "amountM": 884,
+        "name": "Other expenses",
+        "note": "Everything else, including $131M of net provisions for litigation and regulatory proceedings and charitable contributions to Goldman Sachs Gives."
+      }
+    ],
+    "otherIncomeM": 0,
+    "revenueM": 15184,
+    "taxM": 1294
+  },
+  "follow100": [
+    {
+      "amount": 74.63,
+      "label": "Noninterest revenues"
+    },
+    {
+      "amount": 25.37,
+      "label": "Net interest income"
+    },
+    {
+      "amount": -2.23,
+      "label": "Credit-loss provision"
+    },
+    {
+      "amount": -30.82,
+      "label": "Compensation & benefits"
+    },
+    {
+      "amount": -12.96,
+      "label": "Transaction-based"
+    },
+    {
+      "amount": -1.13,
+      "label": "Market development"
+    },
+    {
+      "amount": -3.59,
+      "label": "Comms & technology"
+    },
+    {
+      "amount": -3.5,
+      "label": "Depreciation & amort."
+    },
+    {
+      "amount": -1.59,
+      "label": "Occupancy"
+    },
+    {
+      "amount": -2.85,
+      "label": "Professional fees"
+    },
+    {
+      "amount": -5.82,
+      "label": "Other expenses"
+    },
+    {
+      "amount": -8.52,
+      "label": "Tax"
+    },
+    {
+      "amount": 26.99,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "Banks don't report gross profit; this chart follows Goldman Sachs' own structure \u2014 revenue, less credit costs, less running costs. By business: Global Banking & Markets $10,115M (+18%), Asset & Wealth Management $4,399M (+17%), Platform Solutions $670M (+71%).",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+20% YoY",
+      "value": "$15.2B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "+46% YoY",
+      "value": "$12.25"
+    },
+    {
+      "label": "Assets under supervision",
+      "note": "at quarter-end",
+      "value": "$3.45T"
+    },
+    {
+      "label": "Share buybacks",
+      "note": "in the quarter",
+      "value": "$2.0B"
+    }
+  ],
+  "oneTimers": [
+    "Net provisions for litigation and regulatory proceedings were $131M (in other expenses), up from $41M a year ago; other expenses also included charitable contributions to Goldman Sachs Gives (amount not disclosed).",
+    "Private banking and lending revenue ($1,057M, +40%) was boosted by an interest payment on a previously impaired loan \u2014 the release does not disclose the amount.",
+    "Preferred stock dividends of $238M sit between net earnings ($4,098M) and the $3,860M applicable to common shareholders."
+  ],
+  "periodEnd": "2025-09-30",
+  "pngFooterNote": "By business: Banking & Markets $10.1B; Wealth $4.4B.",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "reportedDate": "2025-10-14",
+  "revenueYoY": "+20%",
+  "segments": [
+    {
+      "amountM": 11332,
+      "name": "Noninterest revenues",
+      "note": "Fees and trading: Global Banking & Markets brought in $10.1B (+18%), Asset & Wealth Management $4.4B (+17%) and Platform Solutions $670M (+71%)."
+    },
+    {
+      "amountM": 3852,
+      "name": "Net interest income",
+      "note": "Interest earned on loans and investments, minus interest paid \u2014 up 64% from a year ago as interest expense fell 11%.",
+      "yoy": "+64%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312525238058/d899312dex991.htm"
+    },
+    {
+      "label": "Earnings results presentation, Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312525238058/d899312dex992.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$2.66B",
+      "statColor": "#3d7bc8",
+      "text": "Investment banking fees rose 42% to $2.66B \u2014 Advisory +60% on a big jump in completed mergers, debt underwriting +30% on leveraged finance \u2014 helping Global Banking & Markets revenue rise 18% to $10.1B.",
+      "title": "Dealmaking fees surged"
+    },
+    {
+      "stat": "+64%",
+      "statColor": "#5b6b7c",
+      "text": "Net interest income jumped 64% to $3.85B as the interest Goldman paid fell 11% from a year ago, supplying a quarter of total revenue; Asset & Wealth Management also grew 17% to $4.4B.",
+      "title": "Net interest income did heavy lifting"
+    },
+    {
+      "stat": "$12.25",
+      "statColor": "#3e8e5a",
+      "text": "Net earnings rose 37% to $4.1B and diluted EPS rose 46% to $12.25, a 14.2% return on equity \u2014 helped by $2.0B of buybacks in the quarter shrinking the share count.",
+      "title": "Profit per share jumped 46%"
+    }
+  ],
+  "ticker": "GS",
+  "verdict": "Goldman's revenue jumped 20% to $15.2B as dealmaking fees surged and net interest income rose 64% \u2014 lifting net earnings 37% to $4.1B despite higher pay and litigation costs."
+}
