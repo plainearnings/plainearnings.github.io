@@ -1,6 +1,6 @@
 {
-  "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Raw collections live in startups-data/.",
-  "updated": "2026-12-13",
+  "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Variant names for the same company (Fireworks/Fireworks AI, Parallel/Parallel Web Systems, Higgsfield/Higgsfield AI, Saronic/Saronic Technologies) are merged via ALIASES in merge_startups.py (Dec 14, 2026); the long slugs serve redirect stubs. Raw collections live in startups-data/.",
+  "updated": "2026-12-14",
   "startups": [
     {
       "name": "Anthropic",
@@ -217,26 +217,34 @@
       ]
     },
     {
-      "name": "Fireworks",
+      "name": "Fireworks AI",
       "slug": "fireworks",
-      "category": "Developer Platforms",
-      "hq": null,
+      "category": "AI infrastructure",
+      "hq": "Redwood City, California",
       "founded": null,
       "website": null,
-      "blurb": "An inference platform for serving open and custom AI models — a platform for specialized intelligence.",
-      "blurbShort": "An inference platform for serving open and custom AI models — a platform for specialized intelligence.",
+      "blurb": "Lets developers and businesses run and customize AI models — especially open-source models — quickly and at large scale.",
+      "blurbShort": "Lets developers and businesses run and customize AI models — especially open-source models — quickly and at large…",
       "story": null,
       "facts": [],
       "lists": [
         {
           "id": "ai100",
           "rank": 9
+        },
+        {
+          "id": "linkedin",
+          "rank": 49
         }
       ],
       "sources": [
         {
           "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
           "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
         }
       ]
     },
@@ -468,7 +476,9 @@
       "blurb": "Developer of an online analytical processing database management system designed to generate analytical reports using SQL queries.",
       "blurbShort": "Developer of an online analytical processing database management system designed to generate analytical reports using…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised a $500M Series E on Dec 14, 2026 at a $25B valuation, led by Growth Equity at Goldman Sachs Alternatives, up from $15B at its January 2026 Series D (company announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -1045,26 +1055,34 @@
       ]
     },
     {
-      "name": "Saronic",
+      "name": "Saronic Technologies",
       "slug": "saronic",
-      "category": "Physical World",
-      "hq": null,
+      "category": "Defense & autonomous vessels",
+      "hq": "Austin, Texas",
       "founded": null,
       "website": null,
-      "blurb": "Maker of autonomous surface vessels.",
-      "blurbShort": "Maker of autonomous surface vessels.",
+      "blurb": "Designs and manufactures autonomous, AI-powered boats for military and maritime missions that can operate without a crew onboard.",
+      "blurbShort": "Designs and manufactures autonomous, AI-powered boats for military and maritime missions that can operate without a…",
       "story": null,
       "facts": [],
       "lists": [
         {
           "id": "ai100",
           "rank": 41
+        },
+        {
+          "id": "linkedin",
+          "rank": 45
         }
       ],
       "sources": [
         {
           "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
           "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
         }
       ]
     },
@@ -1469,26 +1487,34 @@
       ]
     },
     {
-      "name": "Higgsfield",
+      "name": "Higgsfield AI",
       "slug": "higgsfield",
-      "category": "Creative AI",
-      "hq": null,
+      "category": "AI video generation",
+      "hq": "San Francisco",
       "founded": null,
       "website": null,
-      "blurb": "Developer of an AI-driven video creation platform intended for cinematic content generation and editing purposes.",
-      "blurbShort": "Developer of an AI-driven video creation platform intended for cinematic content generation and editing purposes.",
+      "blurb": "A platform that lets creators generate and edit cinematic videos from text and images, with tools for camera movement, visual effects and character animation.",
+      "blurbShort": "A platform that lets creators generate and edit cinematic videos from text and images, with tools for camera…",
       "story": null,
       "facts": [],
       "lists": [
         {
           "id": "ai100",
           "rank": 58
+        },
+        {
+          "id": "linkedin",
+          "rank": 38
         }
       ],
       "sources": [
         {
           "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
           "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
         }
       ]
     },
@@ -1959,26 +1985,34 @@
       ]
     },
     {
-      "name": "Parallel",
+      "name": "Parallel Web Systems",
       "slug": "parallel",
-      "category": "Developer Platforms",
-      "hq": null,
+      "category": "AI infrastructure & web search",
+      "hq": "San Francisco",
       "founded": null,
       "website": null,
-      "blurb": "Web research infrastructure for AI.",
-      "blurbShort": "Web research infrastructure for AI.",
+      "blurb": "Founded by former Twitter CEO Parag Agrawal, it builds web-search infrastructure that lets AI agents retrieve and analyze information from the web for research and other complex tasks.",
+      "blurbShort": "Founded by former Twitter CEO Parag Agrawal, it builds web-search infrastructure that lets AI agents retrieve and…",
       "story": null,
       "facts": [],
       "lists": [
         {
           "id": "ai100",
           "rank": 78
+        },
+        {
+          "id": "linkedin",
+          "rank": 36
         }
       ],
       "sources": [
         {
           "label": "Bessemer AI 100 — official list (Newcomer / Bessemer)",
           "url": "https://ai100.newcomer.co/"
+        },
+        {
+          "label": "LinkedIn Top Startups 2026 — the U.S. list",
+          "url": "https://news.linkedin.com/2026/top-startups-2026"
         }
       ]
     },
@@ -2372,7 +2406,9 @@
       "blurb": "Unifies training, inference, and continuous improvement on one platform, so enterprises can turn their data into intelligence that improves with use.",
       "blurbShort": "Unifies training, inference, and continuous improvement on one platform, so enterprises can turn their data into…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Palo Alto Networks agreed on Nov 18, 2026 to acquire Applied Compute in an all-stock deal valued at $4.5B, expected to close in Palo Alto Networks' fiscal Q3 2027 subject to regulatory clearance (Palo Alto Networks announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -3077,30 +3113,6 @@
       ]
     },
     {
-      "name": "Parallel Web Systems",
-      "slug": "parallel-web-systems",
-      "category": "AI infrastructure & web search",
-      "hq": "San Francisco",
-      "founded": null,
-      "website": null,
-      "blurb": "Founded by former Twitter CEO Parag Agrawal, it builds web-search infrastructure that lets AI agents retrieve and analyze information from the web for research and other complex tasks.",
-      "blurbShort": "Founded by former Twitter CEO Parag Agrawal, it builds web-search infrastructure that lets AI agents retrieve and…",
-      "story": null,
-      "facts": [],
-      "lists": [
-        {
-          "id": "linkedin",
-          "rank": 36
-        }
-      ],
-      "sources": [
-        {
-          "label": "LinkedIn Top Startups 2026 — the U.S. list",
-          "url": "https://news.linkedin.com/2026/top-startups-2026"
-        }
-      ]
-    },
-    {
       "name": "Monaco",
       "slug": "monaco",
       "category": "Sales AI & CRM",
@@ -3115,30 +3127,6 @@
         {
           "id": "linkedin",
           "rank": 37
-        }
-      ],
-      "sources": [
-        {
-          "label": "LinkedIn Top Startups 2026 — the U.S. list",
-          "url": "https://news.linkedin.com/2026/top-startups-2026"
-        }
-      ]
-    },
-    {
-      "name": "Higgsfield AI",
-      "slug": "higgsfield-ai",
-      "category": "AI video generation",
-      "hq": "San Francisco",
-      "founded": null,
-      "website": null,
-      "blurb": "A platform that lets creators generate and edit cinematic videos from text and images, with tools for camera movement, visual effects and character animation.",
-      "blurbShort": "A platform that lets creators generate and edit cinematic videos from text and images, with tools for camera…",
-      "story": null,
-      "facts": [],
-      "lists": [
-        {
-          "id": "linkedin",
-          "rank": 38
         }
       ],
       "sources": [
@@ -3303,30 +3291,6 @@
       ]
     },
     {
-      "name": "Saronic Technologies",
-      "slug": "saronic-technologies",
-      "category": "Defense & autonomous vessels",
-      "hq": "Austin, Texas",
-      "founded": null,
-      "website": null,
-      "blurb": "Designs and manufactures autonomous, AI-powered boats for military and maritime missions that can operate without a crew onboard.",
-      "blurbShort": "Designs and manufactures autonomous, AI-powered boats for military and maritime missions that can operate without a…",
-      "story": null,
-      "facts": [],
-      "lists": [
-        {
-          "id": "linkedin",
-          "rank": 45
-        }
-      ],
-      "sources": [
-        {
-          "label": "LinkedIn Top Startups 2026 — the U.S. list",
-          "url": "https://news.linkedin.com/2026/top-startups-2026"
-        }
-      ]
-    },
-    {
       "name": "CareYaya Health Technologies",
       "slug": "careyaya-health-technologies",
       "category": "Elder care marketplace",
@@ -3365,30 +3329,6 @@
         {
           "id": "linkedin",
           "rank": 48
-        }
-      ],
-      "sources": [
-        {
-          "label": "LinkedIn Top Startups 2026 — the U.S. list",
-          "url": "https://news.linkedin.com/2026/top-startups-2026"
-        }
-      ]
-    },
-    {
-      "name": "Fireworks AI",
-      "slug": "fireworks-ai",
-      "category": "AI infrastructure",
-      "hq": "Redwood City, California",
-      "founded": null,
-      "website": null,
-      "blurb": "Lets developers and businesses run and customize AI models — especially open-source models — quickly and at large scale.",
-      "blurbShort": "Lets developers and businesses run and customize AI models — especially open-source models — quickly and at large…",
-      "story": null,
-      "facts": [],
-      "lists": [
-        {
-          "id": "linkedin",
-          "rank": 49
         }
       ],
       "sources": [
