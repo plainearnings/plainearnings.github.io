@@ -1,0 +1,183 @@
+{
+  "ticker": "ORCL",
+  "company": "Oracle",
+  "quarterLabel": "Q2 FY27",
+  "quarterSlug": "2027-q2",
+  "periodEnd": "2026-11-30",
+  "reportedDate": "2026-12-14",
+  "segments": [
+    {
+      "name": "Cloud",
+      "amountM": 14328,
+      "note": "Cloud infrastructure (OCI) of $10.0B, up 146%, plus cloud applications (SaaS) of $4.3B, up 10% \u2014 now 65% of all revenue.",
+      "yoy": "+80%"
+    },
+    {
+      "name": "Software",
+      "amountM": 5637,
+      "note": "Traditional on-premise software licenses and support \u2014 shrinking as customers migrate to Oracle's cloud.",
+      "yoy": "-4%"
+    },
+    {
+      "name": "Hardware",
+      "amountM": 723,
+      "note": "Servers and engineered systems \u2014 a small, shrinking slice as the business shifts to cloud capacity.",
+      "yoy": "-7%"
+    },
+    {
+      "name": "Services",
+      "amountM": 1401,
+      "note": "Consulting and support services that help customers run Oracle products.",
+      "yoy": "-2%"
+    }
+  ],
+  "flow": {
+    "revenueM": 22089,
+    "costOfRevenueM": 9120,
+    "grossProfitM": 12969,
+    "opex": [
+      {
+        "name": "Research & development",
+        "amountM": 2524,
+        "note": "Building cloud and AI products \u2014 roughly flat vs a year ago even as revenue jumped 38%."
+      },
+      {
+        "name": "Sales & marketing",
+        "amountM": 1823,
+        "note": "Selling the cloud \u2014 down 15% YoY, leaner even as sales boom."
+      },
+      {
+        "name": "General & administrative",
+        "amountM": 425,
+        "note": "Running the company day to day \u2014 up just 4% vs a year ago."
+      },
+      {
+        "name": "Amortization of intangible assets",
+        "amountM": 179,
+        "note": "Writing down the value of past acquisitions over time \u2014 down from $407M a year ago."
+      },
+      {
+        "name": "Restructuring and other",
+        "amountM": 588,
+        "note": "One-off reorganization costs \u2014 up 38% from $427M a year ago."
+      }
+    ],
+    "operatingIncomeM": 7430,
+    "otherIncomeM": -1193,
+    "taxM": 1279,
+    "netIncomeM": 4958
+  },
+  "oneTimers": [
+    "Last year's Q2 included a $2.7B pre-tax gain on the sale of Oracle's stake in chip company Ampere, which flattered the year-ago comparison \u2014 non-operating income fell from $2,668M to $338M this quarter.",
+    "The tax provision jumped to $1,279M from $207M a year ago, which by itself explains most of the net income decline.",
+    "Oracle raised $20B in the quarter through concurrent stock and senior-note offerings to fund its datacenter build-out \u2014 helpful for the balance sheet, dilutive for existing shareholders."
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+    }
+  ],
+  "verdict": "Oracle's operating profit jumped 57% to $7.4B as cloud infrastructure revenue surged 146% \u2014 yet net profit fell 19% to $5.0B, because last year's quarter included a $2.7B one-time gain and this year's tax bill jumped sixfold.",
+  "revenueYoY": "+38%",
+  "otherDetail": "Interest expense of $1,531M on Oracle's growing debt pile, partly offset by $338M of non-operating income.",
+  "footerNote": "Oracle reports its delivery costs as 'Cloud and software', 'Hardware' and 'Services' expense lines; those three are combined here as cost of revenue. Net income of $4,958M is before $81M of preferred stock dividends; the $1.58 EPS uses the $4,877M available to common shareholders.",
+  "pngFooterNote": "Delivery cost lines combined into cost of revenue.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "+38%",
+      "note": "to $22.1B, beating guidance by nearly $1B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$1.58",
+      "note": "down from $2.10; non-GAAP $2.04"
+    },
+    {
+      "label": "Backlog (RPO)",
+      "value": "$638B",
+      "note": "contracted future revenue, +$115B YoY"
+    },
+    {
+      "label": "Cloud infrastructure",
+      "value": "+146%",
+      "note": "to $10.0B \u2014 the growth engine"
+    }
+  ],
+  "follow100": [
+    {
+      "label": "Cloud",
+      "amount": 64.86
+    },
+    {
+      "label": "Software",
+      "amount": 25.52
+    },
+    {
+      "label": "Hardware",
+      "amount": 3.27
+    },
+    {
+      "label": "Services",
+      "amount": 6.34
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -41.29
+    },
+    {
+      "label": "R&D",
+      "amount": -11.43
+    },
+    {
+      "label": "Sales & marketing",
+      "amount": -8.25
+    },
+    {
+      "label": "G&A",
+      "amount": -1.92
+    },
+    {
+      "label": "Amortization",
+      "amount": -0.81
+    },
+    {
+      "label": "Restructuring",
+      "amount": -2.66
+    },
+    {
+      "label": "Other expense",
+      "amount": -5.4
+    },
+    {
+      "label": "Tax",
+      "amount": -5.79
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 22.45
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+57%",
+      "statColor": "#3e8e5a",
+      "title": "Operating profit surged, net profit fell",
+      "text": "The business itself had a blowout quarter \u2014 operating income rose 57% to $7.4B. Net income fell 19% only because Q2 FY26 included a $2.7B pre-tax gain on selling Oracle's Ampere stake, and this quarter's tax provision jumped to $1.28B from $207M."
+    },
+    {
+      "stat": "+146%",
+      "statColor": "#3d7bc8",
+      "title": "AI cloud is the engine",
+      "text": "Cloud infrastructure revenue jumped 146% to $10.0B. Oracle signed $42B of new cloud infrastructure contracts in the quarter \u2014 including with Google and Meta \u2014 and finished its gigawatt-scale Abilene, Texas AI datacenter ahead of schedule."
+    },
+    {
+      "stat": "-$24.4B",
+      "statColor": "#5b6b7c",
+      "title": "Building datacenters eats the cash",
+      "text": "Operating cash flow was $6.4B, but free cash flow was \u2212$24.4B after $30.8B of capital spending on datacenters. Oracle raised $20B of stock and debt in the quarter and reaffirmed $90\u201395B of FY27 capex."
+    }
+  ],
+  "follow100Note": "Kept-as-profit includes \u2212$5.40 of other expense per $100 of revenue; the rows add to $99.99 due to rounding."
+}
