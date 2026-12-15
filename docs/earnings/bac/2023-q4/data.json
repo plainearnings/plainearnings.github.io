@@ -1,0 +1,203 @@
+{
+  "company": "Bank of America",
+  "flow": {
+    "costName": "Provision for credit losses",
+    "costOfRevenueM": 1104,
+    "costPlain": "Money set aside for loans expected to go bad \u2014 the closest thing a bank has to a cost of goods sold.",
+    "grossName": "Revenue after credit costs",
+    "grossNote": "after credit costs",
+    "grossProfitM": 20855,
+    "netIncomeM": 3144,
+    "opName": "Profit before tax",
+    "operatingIncomeM": 3124,
+    "opex": [
+      {
+        "amountM": 9460,
+        "name": "Compensation and benefits",
+        "note": "Pay and benefits for the bank's employees \u2014 well over half of all running costs before the FDIC charge."
+      },
+      {
+        "amountM": 1690,
+        "compact": true,
+        "name": "Info processing & comms",
+        "note": "Technology, data processing and communications \u2014 the plumbing of a digital bank.",
+        "shortName": "Info processing & comms"
+      },
+      {
+        "amountM": 1794,
+        "compact": true,
+        "name": "Occupancy and equipment",
+        "note": "Branches, offices, ATMs and the equipment in them."
+      },
+      {
+        "amountM": 882,
+        "compact": true,
+        "name": "Product delivery",
+        "note": "The cost of moving money: processing payments, producing cards and handling transactions.",
+        "shortName": "Product delivery"
+      },
+      {
+        "amountM": 550,
+        "compact": true,
+        "name": "Professional fees",
+        "note": "Lawyers, auditors and outside consultants."
+      },
+      {
+        "amountM": 455,
+        "compact": true,
+        "name": "Marketing",
+        "note": "Advertising and promoting the bank's products."
+      },
+      {
+        "amountM": 2900,
+        "compact": true,
+        "name": "Other operating",
+        "note": "Everything else in the bank's running costs \u2014 this quarter including the $2.1B FDIC special assessment.",
+        "shortName": "Other operating"
+      }
+    ],
+    "otherIncomeM": 0,
+    "revenueM": 21959,
+    "taxM": -20
+  },
+  "follow100": [
+    {
+      "amount": 63.51,
+      "label": "Net interest income"
+    },
+    {
+      "amount": 36.49,
+      "label": "Fees & trading income"
+    },
+    {
+      "amount": -5.03,
+      "label": "Credit costs"
+    },
+    {
+      "amount": -43.08,
+      "label": "Compensation & benefits"
+    },
+    {
+      "amount": -7.7,
+      "label": "Info processing & comms"
+    },
+    {
+      "amount": -8.17,
+      "label": "Occupancy & equipment"
+    },
+    {
+      "amount": -4.02,
+      "label": "Product delivery"
+    },
+    {
+      "amount": -2.5,
+      "label": "Professional fees"
+    },
+    {
+      "amount": -2.07,
+      "label": "Marketing"
+    },
+    {
+      "amount": -13.21,
+      "label": "Other operating"
+    },
+    {
+      "amount": 0.09,
+      "label": "Tax benefit"
+    },
+    {
+      "amount": 14.31,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Two one-time charges dominate: the FDIC assessment sits in other operating costs, and the BSBY charge cut fees & trading income.",
+  "footerNote": "Banks don't report gross profit; the chart follows BAC's own structure.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "-10% YoY",
+      "value": "$22.0B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $0.85 a year ago",
+      "value": "$0.35"
+    },
+    {
+      "label": "Net interest income",
+      "note": "-5% YoY",
+      "value": "$13.9B"
+    },
+    {
+      "label": "CET1 ratio",
+      "note": "capital strength, standardized",
+      "value": "11.8%"
+    }
+  ],
+  "oneTimers": [
+    "Noninterest expense includes a $2.1B pretax FDIC special assessment \u2014 a one-time charge to refill the deposit insurance fund after the 2023 bank failures, worth $0.20 per diluted share. Excluding it, adjusted noninterest expense was $15.6B, up only $94M (about 1%) from a year ago.",
+    "Noninterest income includes a $1.6B pretax charge tied to the coming end of the Bloomberg Short-Term Bank Yield Index (BSBY), a loan reference rate being discontinued in November 2024; hedge accounting losses were moved into earnings now, worth $0.15 per diluted share. Excluding it, adjusted noninterest income was $9.6B and adjusted revenue fell 4% instead of 10%.",
+    "Excluding both the FDIC assessment and the BSBY charge, adjusted net income was $5.9B and adjusted diluted EPS was $0.70 instead of $0.35.",
+    "Sales and trading revenue includes net debit valuation adjustment (DVA) losses of $132M; excluding them, trading revenue rose 1% instead of 3%.",
+    "Preferred stock dividends of $306M sit between net income ($3,144M) and the $2,838M attributable to common shareholders.",
+    "Income tax was a $20M benefit, not a bill \u2014 the bank said the effective tax rate would have been about 14% excluding the FDIC and BSBY tax benefits and other discrete items, and about 24% further excluding recurring tax credits."
+  ],
+  "otherDetail": null,
+  "periodEnd": "2023-12-31",
+  "pngFooterNote": "Component lines are from its Q4 2023 financial supplement.",
+  "quarterLabel": "Q4 2023",
+  "quarterSlug": "2023-q4",
+  "reportedDate": "2024-01-12",
+  "revenueYoY": "-10%",
+  "segments": [
+    {
+      "amountM": 13946,
+      "name": "Net interest income",
+      "note": "The spread between what the bank earns on loans and securities and what it pays depositors and lenders \u2014 down 5% as higher deposit costs and lower deposit balances more than offset higher asset yields. On a fully taxable-equivalent basis it was $14,091M; average loans were $1.05 trillion and average deposits were $1.91 trillion.",
+      "yoy": "-5%"
+    },
+    {
+      "amountM": 8013,
+      "name": "Noninterest income",
+      "note": "Fees and trading: fees and commissions of $8,019M (asset management fees $3,012M, up 6%; investment banking fees $1,145M, up 7%), market making of only $998M after the $1.6B BSBY cessation charge, and a $1,004M other loss. Down 19% as reported; excluding the BSBY charge, adjusted noninterest income of $9.6B fell $264M.",
+      "shortName": "Fees & trading income",
+      "yoy": "-19%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000011/bac12312023ex991.htm"
+    },
+    {
+      "label": "Quarterly financial supplement (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000011/bac-12312023ex993.htm"
+    },
+    {
+      "label": "Form 8-K (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000011/bac-20240112.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$3.7B",
+      "statColor": "#3d7bc8",
+      "text": "Two pretax one-time items \u2014 the $2.1B FDIC special assessment in expenses and the $1.6B BSBY cessation charge in noninterest income \u2014 cut reported profit roughly in half. Net income fell 56% to $3,144M and diluted EPS was $0.35 versus $0.85 a year ago; excluding both items, adjusted net income was $5.9B and adjusted EPS was $0.70. The efficiency ratio jumped to 80.75% from 63.36% a year ago.",
+      "title": "Two one-time charges halved reported profit"
+    },
+    {
+      "stat": "+7%",
+      "statColor": "#3d7bc8",
+      "text": "Underneath the charges, fee businesses grew: investment banking fees rose 7% to $1,145M, asset management fees rose 6% to $3,012M, and sales and trading revenue rose 3% to $3,619M \u2014 equities up 13% to $1,540M, fixed income, currencies and commodities down 4% to $2,079M. But net interest income fell 5% to $13,946M as deposit costs rose, so adjusted revenue still fell 4%.",
+      "title": "Fees grew while interest income shrank"
+    },
+    {
+      "stat": "$2.7B",
+      "statColor": "#3e8e5a",
+      "text": "The provision for credit losses was nearly flat at $1,104M, up $12M from a year ago, even as net charge-offs climbed to $1,192M \u2014 0.45% of loans, up from $689M and 0.26% \u2014 because the bank released $88M of reserves instead of building $403M a year ago. Average deposits were $1.91 trillion, the CET1 capital ratio held at 11.8%, 181 basis points above the regulatory minimum, and the bank returned $2.7B to shareholders through dividends and share repurchases. Book value per share rose 9% to $33.34.",
+      "title": "Credit costs rose, capital stayed strong"
+    }
+  ],
+  "ticker": "BAC",
+  "verdict": "Bank of America's revenue fell 10% to $22.0B and net income fell 56% to $3.1B with EPS of $0.35, as a $2.1B FDIC special assessment and a $1.6B BSBY cessation charge \u2014 $0.35 a share combined \u2014 overwhelmed growth in investment banking, asset management and trading fees; excluding both, adjusted EPS was $0.70."
+}

@@ -1,0 +1,174 @@
+{
+  "company": "Mastercard",
+  "flow": {
+    "costOfRevenueM": 0,
+    "grossName": "Net revenue",
+    "grossNote": "already net of $4.1B of rebates",
+    "grossPlain": "Mastercard reports revenue already net of the $4,108M of rebates and incentives it pays banks and merchants to win card business \u2014 so there is no separate cost-of-revenue line in its books. The costs were taken out before revenue was counted.",
+    "grossProfitM": 6548,
+    "netIncomeM": 2791,
+    "operatingIncomeM": 3372,
+    "opex": [
+      {
+        "amountM": 2399,
+        "name": "General and administrative",
+        "note": "Salaries, technology and offices for the people who run the network."
+      },
+      {
+        "amountM": 264,
+        "compact": true,
+        "name": "Advertising and marketing",
+        "note": "Brand campaigns, sponsorships and the 'Priceless' advertising."
+      },
+      {
+        "amountM": 205,
+        "compact": true,
+        "name": "Depreciation and amortization",
+        "note": "Spreading the cost of buildings, data centers, equipment and acquired technology."
+      },
+      {
+        "amountM": 308,
+        "compact": true,
+        "name": "Provision for litigation",
+        "note": "Settlements with U.K. and Pan-European merchants and a higher estimate for U.S. merchant class opt-out claims \u2014 Mastercard flags this as a special item."
+      }
+    ],
+    "otherIncomeM": -51,
+    "revenueM": 6548,
+    "taxM": 530
+  },
+  "follow100": [
+    {
+      "amount": 59.42,
+      "label": "Payment network"
+    },
+    {
+      "amount": 40.58,
+      "label": "Value-added services"
+    },
+    {
+      "amount": -36.64,
+      "label": "General and administrative"
+    },
+    {
+      "amount": -4.03,
+      "label": "Advertising and marketing"
+    },
+    {
+      "amount": -3.13,
+      "label": "Depreciation and amortization"
+    },
+    {
+      "amount": -4.7,
+      "label": "Provision for litigation"
+    },
+    {
+      "amount": -0.78,
+      "label": "Other expense, net"
+    },
+    {
+      "amount": -8.09,
+      "label": "Tax"
+    },
+    {
+      "amount": 42.63,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Mastercard keeps $42.63 of every $100 (exact $42.62; a rounding cent is added so the rows sum to $100) \u2014 a net margin most businesses can only dream of \u2014 even after a $308M litigation charge this quarter. And $4,108M of the $7,998M it billed in assessments went straight back to banks as rebates before revenue was even counted.",
+  "footerNote": "Mastercard nets its $4,108M of rebates and incentives against revenue before reporting it; the gross assessments behind them ($7,998M) are full-year 2023 Form 10-K figures minus the nine-month Form 10-Q figures.",
+  "kpis": [
+    {
+      "label": "Net revenue",
+      "note": "+13% YoY",
+      "value": "$6.5B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $3.18 adjusted",
+      "value": "$2.97"
+    },
+    {
+      "label": "Cross-border volume",
+      "note": "growth, local currency",
+      "value": "+18%"
+    },
+    {
+      "label": "Value-added services",
+      "note": "net revenue, +19% YoY",
+      "value": "$2.7B"
+    }
+  ],
+  "oneTimers": [
+    "A $308M litigation provision before tax \u2014 $175M for settlements with a number of U.K. and Pan-European merchants and $133M from a change in estimate for merchants who opted out of the U.S. merchant class litigation \u2014 weighed on the quarter; Mastercard flags it as a special item. Excluding that and $34M of gains on equity investments, adjusted net income was $2,985M and adjusted EPS was $3.18.",
+    "The $34M of net gains on equity investments were primarily realized and unrealized fair-value adjustments on marketable and nonmarketable equity securities \u2014 mostly paper gains, not cash in the door, and a swing from $12M of losses a year ago.",
+    "The effective tax rate fell to 16.0% from 18.3% a year ago, primarily due to a tax benefit recognized in the quarter associated with certain tax capital losses.",
+    "Mastercard bought back 4.5 million shares for $1.8B in the quarter and paid $534M in dividends; a further 1.4 million shares for $586M were repurchased through January 26, leaving $13.6B authorized for buybacks."
+  ],
+  "otherDetail": "Investment income of $89M and equity-investment gains of $34M, outweighed by $148M of interest expense and $26M of other expense \u2014 net \u2212$51M.",
+  "periodEnd": "2023-12-31",
+  "pngFooterNote": "Revenue is reported net of $4,108M of rebates and incentives.",
+  "quarterLabel": "Q4 2023",
+  "quarterSlug": "2023-q4",
+  "reportedDate": "2024-01-31",
+  "revenueYoY": "+13%",
+  "segments": [
+    {
+      "amountM": 3891,
+      "name": "Payment network",
+      "note": "The toll for running the card network \u2014 the fees banks pay per swipe, after the $4,108M of rebates Mastercard pays to win and keep card business. Gross assessments before those rebates were $7,998M: domestic $2,384M, cross-border $2,198M, transaction processing $3,165M, other $251M.",
+      "yoy": "+9%"
+    },
+    {
+      "amountM": 2657,
+      "name": "Value-added services and solutions",
+      "note": "Everything beyond the swipe: fraud screening, data analytics, consulting, identity and cybersecurity tools sold to banks and merchants \u2014 now 41% of net revenue and the faster-growing part.",
+      "shortName": "Value-added services",
+      "yoy": "+19%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001141391/000114139124000011/ma12312023-exx991xearnings.htm"
+    },
+    {
+      "label": "8-K filing (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139124000011/ma-20240131.htm"
+    },
+    {
+      "label": "Form 10-K, year ended Dec 31, 2023, full-year revenue split (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139124000022/ma-20231231.htm"
+    },
+    {
+      "label": "Form 10-Q, quarter ended Sep 30, 2023, nine-month revenue split (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139123000157/ma-20230930.htm"
+    },
+    {
+      "label": "Mastercard investor relations",
+      "url": "https://investor.mastercard.com"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+18%",
+      "statColor": "#3d7bc8",
+      "text": "Cross-border volume jumped 18% on a local-currency basis, gross dollar volume grew 10% to $2.4 trillion and switched transactions rose 12% \u2014 people are spending, and spending abroad.",
+      "title": "Cross-border is the volume story"
+    },
+    {
+      "stat": "$2.7B",
+      "statColor": "#3e8e5a",
+      "text": "Value-added services net revenue hit $2,657M \u2014 fraud tools, data and consulting now bring in 41 cents of every revenue dollar, and they grew much faster than the payment network itself (+9%), even as rebates paid to win card business jumped 19%.",
+      "title": "The services side keeps outgrowing the network"
+    },
+    {
+      "stat": "$308M",
+      "statColor": "#5b6b7c",
+      "text": "Operating expenses rose 21% and the operating margin fell to 51.5% from 54.7%, almost entirely because the litigation provision jumped to $308M from $15M a year ago; excluding special items, the adjusted margin actually rose to 56.2%.",
+      "title": "A legal charge dented the margin"
+    }
+  ],
+  "ticker": "MA",
+  "verdict": "Net revenue rose 13% to $6.5 billion as cross-border spending jumped 18% and value-added services grew 19%, and profit reached $2.8 billion \u2014 a 43% net margin despite a $308M litigation charge."
+}

@@ -1,0 +1,155 @@
+{
+  "company": "Intuit",
+  "flow": {
+    "costOfRevenueM": 883,
+    "costPlain": "Running Intuit's cloud services and customer support ($824M), product costs ($15M), and amortization of acquired technology ($44M).",
+    "grossProfitM": 3002,
+    "netIncomeM": 446,
+    "operatingIncomeM": 534,
+    "opex": [
+      {
+        "amountM": 1082,
+        "name": "Selling and marketing",
+        "note": "Selling TurboTax, QuickBooks and Credit Karma \u2014 the spend builds ahead of tax season, when the year's customers are won."
+      },
+      {
+        "amountM": 843,
+        "name": "Research & development",
+        "note": "Building QuickBooks, TurboTax, Credit Karma and Mailchimp \u2014 increasingly, AI agents that do bookkeeping and tax prep."
+      },
+      {
+        "amountM": 422,
+        "name": "General and administrative",
+        "note": "Running the company day to day."
+      },
+      {
+        "amountM": 121,
+        "compact": true,
+        "name": "Amortization",
+        "note": "Spreading the cost of customer relationships and other assets from acquisitions like Mailchimp and Credit Karma."
+      }
+    ],
+    "otherIncomeM": 27,
+    "revenueM": 3885,
+    "taxM": 115
+  },
+  "follow100": [
+    {
+      "amount": 76.99,
+      "label": "Global Business Solutions"
+    },
+    {
+      "amount": 23.01,
+      "label": "Consumer"
+    },
+    {
+      "amount": -22.73,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -27.85,
+      "label": "Selling & marketing"
+    },
+    {
+      "amount": -21.7,
+      "label": "R&D"
+    },
+    {
+      "amount": -10.86,
+      "label": "G&A"
+    },
+    {
+      "amount": -3.11,
+      "label": "Amortization"
+    },
+    {
+      "amount": 0.69,
+      "label": "Other income"
+    },
+    {
+      "amount": -2.96,
+      "label": "Tax"
+    },
+    {
+      "amount": 11.48,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "This is Intuit's seasonally quiet first quarter, well before tax season peaks: it kept $11.48 of every $100. Rows may not add exactly due to rounding.",
+  "footerNote": "Cost combines Intuit's three reported cost-of-revenue lines.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+18% YoY",
+      "value": "$3.9B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $3.34 non-GAAP",
+      "value": "$1.59"
+    },
+    {
+      "label": "Global Business Solutions",
+      "note": "+18% YoY; online ecosystem +21%",
+      "value": "$3.0B"
+    },
+    {
+      "label": "Credit Karma",
+      "note": "+27% YoY \u2014 personal loans, cards and auto insurance",
+      "value": "$651M"
+    }
+  ],
+  "otherDetail": "Interest and other income, net of $85M \u2014 including $34M of net gains on other long-term investments \u2014 less $58M of interest expense, added $27M.",
+  "periodEnd": "2025-10-31",
+  "pngFooterNote": "Cost combines Intuit's three reported cost-of-revenue lines.",
+  "quarterLabel": "Q1 FY26",
+  "quarterSlug": "2026-q1",
+  "reportedDate": "2025-11-20",
+  "revenueYoY": "+18%",
+  "segments": [
+    {
+      "amountM": 2991,
+      "name": "Global Business Solutions",
+      "note": "QuickBooks and Mailchimp for small and mid-sized businesses. The online ecosystem brought in $2.4B (+21%), with QuickBooks Online accounting revenue up 25% \u2014 higher prices, customer growth and a richer mix \u2014 and Online Services up 17% on money and payroll.",
+      "yoy": "+18%"
+    },
+    {
+      "amountM": 894,
+      "name": "Consumer",
+      "note": "Credit Karma ($651M, +27%), TurboTax ($198M, +6% \u2014 well ahead of tax season) and ProTax for professional preparers ($45M, +15%).",
+      "yoy": "+21%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000046/fy26q1earningspressrelease.htm"
+    },
+    {
+      "label": "Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000048/intu-20251031.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+18%",
+      "statColor": "#3e8e5a",
+      "text": "Revenue rose 18% to $3,885M even though Q1 sits well before tax season. Global Business Solutions grew 18% and Consumer 21%, and Intuit reiterated its full-year guidance.",
+      "title": "Strong growth in the quiet quarter"
+    },
+    {
+      "stat": "$651M",
+      "statColor": "#3d7bc8",
+      "text": "Credit Karma revenue jumped 27% to $651M on personal loans, credit cards and auto insurance, while TurboTax grew 6% to $198M and ProTax 15% to $45M.",
+      "title": "Credit Karma leads Consumer"
+    },
+    {
+      "stat": "+97%",
+      "statColor": "#5b6b7c",
+      "text": "GAAP operating income rose 97% to $534M and net income more than doubled to $446M, as revenue growth outran a 13% rise in running costs. GAAP EPS was $1.59; non-GAAP EPS was $3.34.",
+      "title": "Profit nearly doubled"
+    }
+  ],
+  "ticker": "INTU",
+  "verdict": "Intuit grew revenue 18% to $3.9B in its seasonally quiet first quarter, as QuickBooks' online ecosystem and Consumer both jumped 21%, nearly doubling GAAP operating income to $534M."
+}
