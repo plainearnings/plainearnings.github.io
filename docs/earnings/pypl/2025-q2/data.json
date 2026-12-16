@@ -1,0 +1,166 @@
+{
+  "ticker": "PYPL",
+  "company": "PayPal",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "periodEnd": "2025-06-30",
+  "reportedDate": "2025-07-29",
+  "revenueYoY": "+5%",
+  "verdict": "PayPal moved $444B of payments (+6%) and grew revenue 5% to $8.3B, with GAAP net income up 12% to $1.3B \u2014 strong enough that it raised its full-year guidance.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$8.3B",
+      "note": "+5% YoY"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$1.29",
+      "note": "vs $1.40 non-GAAP"
+    },
+    {
+      "label": "Total payment volume",
+      "value": "$444B",
+      "note": "+6% YoY"
+    },
+    {
+      "label": "Active accounts",
+      "value": "438M",
+      "note": "+2% YoY"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Transaction revenues",
+      "amountM": 7441,
+      "note": "The cut PayPal takes on every payment it processes \u2014 $443.5B of payment volume flowed through in the quarter, up 6%, across 6.2 billion transactions.",
+      "yoy": "+4%"
+    },
+    {
+      "name": "Revenues from other value added services",
+      "amountM": 847,
+      "note": "Interest on customer balances, partner fees and other services around the core payment.",
+      "shortName": "Other value-added services",
+      "yoy": "+16%"
+    }
+  ],
+  "flow": {
+    "revenueM": 8288,
+    "costName": "Transaction costs & credit losses",
+    "costOfRevenueM": 4444,
+    "costPlain": "What each payment costs PayPal to run: $3,968M of transaction expense (card-network and processing fees) plus $476M of transaction and credit losses on its loans.",
+    "grossName": "Transaction margin",
+    "grossNote": "transaction margin",
+    "grossProfitM": 3844,
+    "opex": [
+      {
+        "name": "Customer support and operations",
+        "amountM": 413,
+        "note": "Support staff and the cost of running payment operations."
+      },
+      {
+        "name": "Sales and marketing",
+        "amountM": 583,
+        "note": "Marketing, and winning merchants and users."
+      },
+      {
+        "name": "Technology and development",
+        "amountM": 767,
+        "note": "Building and running the PayPal and Venmo platforms."
+      },
+      {
+        "name": "General and administrative",
+        "amountM": 461,
+        "note": "Running the company: finance, legal, risk and offices."
+      },
+      {
+        "name": "Restructuring and other",
+        "amountM": 116,
+        "note": "Severance and reshaping costs as PayPal works through its transformation plan."
+      }
+    ],
+    "operatingIncomeM": 1504,
+    "otherIncomeM": 25,
+    "taxM": 268,
+    "netIncomeM": 1261
+  },
+  "otherDetail": "Other income (expense), net was +$25M, including a $12M net gain on PayPal's strategic investments and crypto assets.",
+  "follow100": [
+    {
+      "label": "Transaction revenues",
+      "amount": 89.78
+    },
+    {
+      "label": "Other value-added services",
+      "amount": 10.22
+    },
+    {
+      "label": "Transaction costs & losses",
+      "amount": -53.62
+    },
+    {
+      "label": "Customer support & ops",
+      "amount": -4.98
+    },
+    {
+      "label": "Sales & marketing",
+      "amount": -7.03
+    },
+    {
+      "label": "Technology & development",
+      "amount": -9.25
+    },
+    {
+      "label": "G&A",
+      "amount": -5.56
+    },
+    {
+      "label": "Restructuring",
+      "amount": -1.4
+    },
+    {
+      "label": "Other income",
+      "amount": 0.3
+    },
+    {
+      "label": "Tax",
+      "amount": -3.23
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 15.21
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$444B",
+      "statColor": "#3d7bc8",
+      "title": "The payment pipes keep growing",
+      "text": "Total payment volume rose 6% to $443.5B with 438 million active accounts, even as reported transactions fell 5% to 6.2 billion \u2014 excluding unbranded card processing, transactions rose 6%."
+    },
+    {
+      "stat": "+5%",
+      "statColor": "#5b6b7c",
+      "title": "Margin grew faster than revenue",
+      "text": "Revenue grew 5%: transaction revenues +4% and value-added services +16%. Transaction margin dollars rose 7% to $3.8B, and PayPal raised its full-year transaction-margin and EPS guidance."
+    },
+    {
+      "stat": "$1.29",
+      "statColor": "#3e8e5a",
+      "title": "EPS jumped 20%",
+      "text": "GAAP EPS rose 20% to $1.29 (non-GAAP $1.40) as operating income rose 14% to $1.5B, and PayPal returned $1.5B to stockholders through buybacks in the quarter."
+    }
+  ],
+  "oneTimers": [
+    "GAAP EPS includes about a $0.01 boost from PayPal's strategic investment portfolio, versus an immaterial impact in Q2 2024.",
+    "Restructuring and other charges were $116M in the quarter as PayPal reshapes the organization."
+  ],
+  "footerNote": "Transaction margin is revenue after transaction expense and credit losses.",
+  "pngFooterNote": "Transaction margin = revenue after transaction costs.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391725000158/pypl2q-25earningsrelease.htm"
+    }
+  ]
+}

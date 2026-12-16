@@ -1,0 +1,201 @@
+{
+  "ticker": "GS",
+  "company": "Goldman Sachs",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "periodEnd": "2025-03-31",
+  "reportedDate": "2025-04-14",
+  "revenueYoY": "+6%",
+  "verdict": "Goldman's revenue rose 6% to $15.1B \u2014 its third-highest quarter ever \u2014 as record equities trading and net interest income that more than doubled lifted net earnings 15% to $4.7B.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$15.1B",
+      "note": "+6% YoY"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$14.12",
+      "note": "+22% YoY"
+    },
+    {
+      "label": "Assets under supervision",
+      "value": "$3.17T",
+      "note": "record, at quarter-end"
+    },
+    {
+      "label": "Share buybacks",
+      "value": "$4.36B",
+      "note": "in the quarter"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Noninterest revenues",
+      "amountM": 12167,
+      "note": "Fees and trading: Global Banking & Markets brought in $10.71B (+10%), Asset & Wealth Management $3.68B (\u22123%) and Platform Solutions $676M (\u22123%)."
+    },
+    {
+      "name": "Net interest income",
+      "amountM": 2895,
+      "note": "Interest earned on loans and investments, minus interest paid \u2014 more than double a year ago as interest expense fell 9%.",
+      "yoy": "+111%"
+    }
+  ],
+  "flow": {
+    "revenueM": 15062,
+    "costName": "Provision for credit losses",
+    "costOfRevenueM": 287,
+    "costPlain": "Money set aside for loans expected to go bad \u2014 this quarter mainly net provisions related to the credit card portfolio.",
+    "grossName": "Revenue after credit costs",
+    "grossNote": "after credit costs",
+    "grossProfitM": 14775,
+    "opex": [
+      {
+        "name": "Compensation and benefits",
+        "amountM": 4876,
+        "note": "Pay and bonuses \u2014 Goldman's biggest cost by far, up 6% with the firm's stronger results."
+      },
+      {
+        "name": "Transaction based",
+        "shortName": "Transaction-based",
+        "amountM": 1850,
+        "note": "Costs that rise and fall with trading and deal volume: brokerage, clearing and exchange fees \u2014 up 24% in a busy quarter."
+      },
+      {
+        "name": "Market development",
+        "amountM": 156,
+        "note": "Marketing and developing new business.",
+        "compact": true
+      },
+      {
+        "name": "Comms & technology",
+        "shortName": "Comms & technology",
+        "amountM": 506,
+        "note": "Trading systems, market data and communications.",
+        "compact": true
+      },
+      {
+        "name": "Depreciation & amort.",
+        "shortName": "Depreciation & amort.",
+        "amountM": 506,
+        "note": "Spreading the cost of offices, systems and equipment over their useful lives \u2014 down 19% on lower consolidated investment entities expenses, including impairments.",
+        "compact": true
+      },
+      {
+        "name": "Occupancy",
+        "amountM": 233,
+        "note": "Rent and running costs for offices around the world.",
+        "compact": true
+      },
+      {
+        "name": "Professional fees",
+        "amountM": 424,
+        "note": "Lawyers, accountants and outside advisers.",
+        "compact": true
+      },
+      {
+        "name": "Other",
+        "amountM": 577,
+        "note": "Other expenses \u2014 everything else, including a net litigation and regulatory benefit of $11M, versus a $23M charge a year ago.",
+        "compact": true
+      }
+    ],
+    "opName": "Profit before tax",
+    "operatingIncomeM": 5647,
+    "otherIncomeM": 0,
+    "taxM": 909,
+    "netIncomeM": 4738
+  },
+  "follow100": [
+    {
+      "label": "Noninterest revenues",
+      "amount": 80.78
+    },
+    {
+      "label": "Net interest income",
+      "amount": 19.22
+    },
+    {
+      "label": "Credit-loss provision",
+      "amount": -1.91
+    },
+    {
+      "label": "Compensation & benefits",
+      "amount": -32.37
+    },
+    {
+      "label": "Transaction-based",
+      "amount": -12.28
+    },
+    {
+      "label": "Market development",
+      "amount": -1.04
+    },
+    {
+      "label": "Comms & technology",
+      "amount": -3.36
+    },
+    {
+      "label": "Depreciation & amort.",
+      "amount": -3.36
+    },
+    {
+      "label": "Occupancy",
+      "amount": -1.55
+    },
+    {
+      "label": "Professional fees",
+      "amount": -2.82
+    },
+    {
+      "label": "Other expenses",
+      "amount": -3.83
+    },
+    {
+      "label": "Tax",
+      "amount": -6.04
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 31.46
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$4.19B",
+      "statColor": "#3d7bc8",
+      "title": "Record equities trading led",
+      "text": "Equities revenue jumped 27% to a record $4.19B and FICC rose 2% to $4.40B, taking Global Banking & Markets revenue up 10% to $10.71B \u2014 more than two-thirds of the firm total \u2014 even as investment banking fees fell 8% to $1.91B on weaker Advisory."
+    },
+    {
+      "stat": "+111%",
+      "statColor": "#5b6b7c",
+      "title": "Net interest income more than doubled",
+      "text": "Net interest income jumped 111% to $2.90B as the interest Goldman paid fell 9% from a year ago. That offset a 3% dip in Asset & Wealth Management to $3.68B, where equity-investment revenue was slightly negative (\u2212$5M) on much lower private-equity gains."
+    },
+    {
+      "stat": "$14.12",
+      "statColor": "#3e8e5a",
+      "title": "Profit per share jumped 22%",
+      "text": "Net earnings rose 15% to $4.74B and diluted EPS rose 22% to $14.12, a 16.9% return on equity. Goldman also bought back $4.36B of stock and declared a $3.00 quarterly dividend per share."
+    }
+  ],
+  "oneTimers": [
+    "Net provisions for litigation and regulatory proceedings were a net benefit of $11M (in other expenses), versus a $23M charge a year ago.",
+    "Tax benefits from settling employee share-based awards cut the tax bill by about $525M, adding $1.63 to EPS; the effective tax rate was 16.1%.",
+    "Preferred stock dividends of $155M sit between net earnings ($4,738M) and the $4,583M applicable to common shareholders."
+  ],
+  "footerNote": "Banks don't report gross profit; this chart follows Goldman Sachs' own structure \u2014 revenue, less credit costs, less running costs. By business: Global Banking & Markets $10.71B (+10%), Asset & Wealth Management $3.68B (\u22123%), Platform Solutions $676M (\u22123%).",
+  "pngFooterNote": "By business: Banking & Markets $10.7B; Wealth $3.7B.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312525079625/d750054dex991.htm"
+    },
+    {
+      "label": "Earnings results presentation, Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312525079625/d750054dex992.htm"
+    }
+  ]
+}
