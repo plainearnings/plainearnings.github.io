@@ -1,6 +1,6 @@
 {
   "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Variant names for the same company (Fireworks/Fireworks AI, Parallel/Parallel Web Systems, Higgsfield/Higgsfield AI, Saronic/Saronic Technologies) are merged via ALIASES in merge_startups.py (Dec 14, 2026); the long slugs serve redirect stubs. Raw collections live in startups-data/.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "startups": [
     {
       "name": "Anthropic",
@@ -70,7 +70,9 @@
       "blurb": "A data and AI company that puts models next to enterprise data.",
       "blurbShort": "A data and AI company that puts models next to enterprise data.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised $4B in a funding round valuing it at $236B, announced Dec 16, 2026, led by TPG with Clearlake, J.P. Morgan Asset Management and T. Rowe Price co-leading (company announcement via Reuters)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -202,7 +204,9 @@
       "blurb": "Smart financial infrastructure that helps companies save time and money on every dollar they spend.",
       "blurbShort": "Smart financial infrastructure that helps companies save time and money on every dollar they spend.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised $3B in a primary financing round at a $78B valuation, announced Dec 16, 2026, led by Coatue with Thrive Capital, Founders Fund and TPG co-leading — up from $60B two months earlier (company announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -1226,7 +1230,9 @@
       "blurb": "An agentic software creation platform for anyone to build anything without learning code.",
       "blurbShort": "An agentic software creation platform for anyone to build anything without learning code.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Acquired Cline, the open-source AI coding agent (15M+ downloads), announced Dec 16, 2026 — its fourth and largest acquisition; the full Cline team joins Replit and Cline stays open source under Apache 2.0; terms undisclosed (company announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
