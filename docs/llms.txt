@@ -4,46 +4,46 @@
 
 ## Key pages
 
-- [Home — search all companies](https://bragdoc.net/)
-- [Upcoming IPOs](https://bragdoc.net/ipos/): companies about to list, with filing terms in plain English
-- [Top Startups](https://bragdoc.net/startups/): the 200 most promising private companies, from four published rankings
-- [Weekly digest](https://bragdoc.net/weekly-digest/): everything new on the site each week, in plain English — subscribe by RSS at https://bragdoc.net/weekly-digest/feed.xml
-- [RSS feed](https://bragdoc.net/feed.xml): every new report, site-wide
+- [Home — search all companies](https://plainearnings.com/)
+- [Upcoming IPOs](https://plainearnings.com/ipos/): companies about to list, with filing terms in plain English
+- [Top Startups](https://plainearnings.com/startups/): the 200 most promising private companies, from four published rankings
+- [Weekly digest](https://plainearnings.com/weekly-digest/): everything new on the site each week, in plain English — subscribe by RSS at https://plainearnings.com/weekly-digest/feed.xml
+- [RSS feed](https://plainearnings.com/feed.xml): every new report, site-wide
 
 ## Most-read companies
 
-- [Advanced Micro Devices (AMD)](https://bragdoc.net/earnings/amd/)
-- [Alphabet Inc. (Class A) (GOOGL)](https://bragdoc.net/earnings/googl/)
-- [Amazon (AMZN)](https://bragdoc.net/earnings/amzn/)
-- [AppLovin (APP)](https://bragdoc.net/earnings/app/)
-- [Apple Inc. (AAPL)](https://bragdoc.net/earnings/aapl/)
-- [Berkshire Hathaway (BRK.B)](https://bragdoc.net/earnings/brkb/)
-- [Broadcom (AVGO)](https://bragdoc.net/earnings/avgo/)
-- [Coinbase (COIN)](https://bragdoc.net/earnings/coin/)
-- [Costco (COST)](https://bragdoc.net/earnings/cost/)
-- [JPMorgan Chase (JPM)](https://bragdoc.net/earnings/jpm/)
-- [Lilly (Eli) (LLY)](https://bragdoc.net/earnings/lly/)
-- [McDonald's (MCD)](https://bragdoc.net/earnings/mcd/)
-- [Meta Platforms (META)](https://bragdoc.net/earnings/meta/)
-- [Micron Technology (MU)](https://bragdoc.net/earnings/mu/)
-- [Microsoft (MSFT)](https://bragdoc.net/earnings/msft/)
-- [Netflix (NFLX)](https://bragdoc.net/earnings/nflx/)
-- [Nike, Inc. (NKE)](https://bragdoc.net/earnings/nke/)
-- [Nvidia (NVDA)](https://bragdoc.net/earnings/nvda/)
-- [Oracle Corporation (ORCL)](https://bragdoc.net/earnings/orcl/)
-- [Palantir Technologies (PLTR)](https://bragdoc.net/earnings/pltr/)
-- [Reddit (RDDT)](https://bragdoc.net/earnings/rddt/)
-- [Robinhood Markets (HOOD)](https://bragdoc.net/earnings/hood/)
-- [Salesforce (CRM)](https://bragdoc.net/earnings/crm/)
-- [Starbucks (SBUX)](https://bragdoc.net/earnings/sbux/)
-- [Taiwan Semiconductor (TSM)](https://bragdoc.net/earnings/tsm/)
-- [Tesla, Inc. (TSLA)](https://bragdoc.net/earnings/tsla/)
-- [Uber (UBER)](https://bragdoc.net/earnings/uber/)
-- [Visa Inc. (V)](https://bragdoc.net/earnings/v/)
-- [Walmart (WMT)](https://bragdoc.net/earnings/wmt/)
-- [Walt Disney Company (The) (DIS)](https://bragdoc.net/earnings/dis/)
+- [Advanced Micro Devices (AMD)](https://plainearnings.com/earnings/amd/)
+- [Alphabet Inc. (Class A) (GOOGL)](https://plainearnings.com/earnings/googl/)
+- [Amazon (AMZN)](https://plainearnings.com/earnings/amzn/)
+- [AppLovin (APP)](https://plainearnings.com/earnings/app/)
+- [Apple Inc. (AAPL)](https://plainearnings.com/earnings/aapl/)
+- [Berkshire Hathaway (BRK.B)](https://plainearnings.com/earnings/brkb/)
+- [Broadcom (AVGO)](https://plainearnings.com/earnings/avgo/)
+- [Coinbase (COIN)](https://plainearnings.com/earnings/coin/)
+- [Costco (COST)](https://plainearnings.com/earnings/cost/)
+- [JPMorgan Chase (JPM)](https://plainearnings.com/earnings/jpm/)
+- [Lilly (Eli) (LLY)](https://plainearnings.com/earnings/lly/)
+- [McDonald's (MCD)](https://plainearnings.com/earnings/mcd/)
+- [Meta Platforms (META)](https://plainearnings.com/earnings/meta/)
+- [Micron Technology (MU)](https://plainearnings.com/earnings/mu/)
+- [Microsoft (MSFT)](https://plainearnings.com/earnings/msft/)
+- [Netflix (NFLX)](https://plainearnings.com/earnings/nflx/)
+- [Nike, Inc. (NKE)](https://plainearnings.com/earnings/nke/)
+- [Nvidia (NVDA)](https://plainearnings.com/earnings/nvda/)
+- [Oracle Corporation (ORCL)](https://plainearnings.com/earnings/orcl/)
+- [Palantir Technologies (PLTR)](https://plainearnings.com/earnings/pltr/)
+- [Reddit (RDDT)](https://plainearnings.com/earnings/rddt/)
+- [Robinhood Markets (HOOD)](https://plainearnings.com/earnings/hood/)
+- [Salesforce (CRM)](https://plainearnings.com/earnings/crm/)
+- [Starbucks (SBUX)](https://plainearnings.com/earnings/sbux/)
+- [Taiwan Semiconductor (TSM)](https://plainearnings.com/earnings/tsm/)
+- [Tesla, Inc. (TSLA)](https://plainearnings.com/earnings/tsla/)
+- [Uber (UBER)](https://plainearnings.com/earnings/uber/)
+- [Visa Inc. (V)](https://plainearnings.com/earnings/v/)
+- [Walmart (WMT)](https://plainearnings.com/earnings/wmt/)
+- [Walt Disney Company (The) (DIS)](https://plainearnings.com/earnings/dis/)
 
 ## Full index and machine-readable data
 
-- All 550 companies (S&P 500, Nasdaq-100 and major AI names) live under https://bragdoc.net/earnings/{ticker-lowercase}/ — the complete list is at https://bragdoc.net/companies.json and in the sitemap at https://bragdoc.net/sitemap.xml
-- Every report page has a structured JSON twin: https://bragdoc.net/earnings/{ticker}/{fiscal-year}-q{n}/data.json (verdict, key figures, segment flows, sources)
+- All 550 companies (S&P 500, Nasdaq-100 and major AI names) live under https://plainearnings.com/earnings/{ticker-lowercase}/ — the complete list is at https://plainearnings.com/companies.json and in the sitemap at https://plainearnings.com/sitemap.xml
+- Every report page has a structured JSON twin: https://plainearnings.com/earnings/{ticker}/{fiscal-year}-q{n}/data.json (verdict, key figures, segment flows, sources)

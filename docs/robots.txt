@@ -46,4 +46,4 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://bragdoc.net/sitemap.xml
+Sitemap: https://plainearnings.com/sitemap.xml
