@@ -1,6 +1,6 @@
 {
   "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Variant names for the same company (Fireworks/Fireworks AI, Parallel/Parallel Web Systems, Higgsfield/Higgsfield AI, Saronic/Saronic Technologies) are merged via ALIASES in merge_startups.py (Dec 14, 2026); the long slugs serve redirect stubs. Raw collections live in startups-data/.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "startups": [
     {
       "name": "Anthropic",
@@ -502,7 +502,9 @@
       "blurb": "An AI-powered search engine that answers questions conversationally and links back to the original sources it cites.",
       "blurbShort": "An AI-powered search engine that answers questions conversationally and links back to the original sources it cites.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Closed a new funding round at a $35B valuation with substantial backing from Nvidia, CEO Aravind Srinivas announced Dec 14, 2026 — up from $20B in Sep 2025; round size undisclosed (company announcement via TechCrunch)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -1946,7 +1948,9 @@
       "blurb": "Developer of a livestock management software designed to monitor, manage and optimize pasture-based farming operations.",
       "blurbShort": "Developer of a livestock management software designed to monitor, manage and optimize pasture-based farming…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised $255M in Series F funding at a $5.3B post-money valuation on Dec 15, 2026, led by Blackbird with ICONIQ and DST Global joining — more than double its valuation since the start of the year (company announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
