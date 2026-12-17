@@ -1,6 +1,6 @@
 {
   "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Variant names for the same company (Fireworks/Fireworks AI, Parallel/Parallel Web Systems, Higgsfield/Higgsfield AI, Saronic/Saronic Technologies) are merged via ALIASES in merge_startups.py (Dec 14, 2026); the long slugs serve redirect stubs. Raw collections live in startups-data/.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "startups": [
     {
       "name": "Anthropic",
@@ -147,7 +147,7 @@
       "blurbShort": "Maker of Devin, an autonomous AI software engineer that can independently build and deploy applications, fix bugs and…",
       "story": null,
       "facts": [
-        "Raised over $3B at a $78B post-money valuation on Dec 3, 2026 — triple its May valuation — with revenue run-rate topping $1.4B (company announcement via Reuters)."
+        "Raised over $3B at a $78B post-money valuation on Dec 3, 2026 — triple its May valuation — with revenue run-rate topping $1.4B (company announcement via Reuters). Acquired security research firm Zellic and its autonomous security system V12 on Dec 16, 2026 to power Devin Security, terms undisclosed (company announcement)."
       ],
       "lists": [
         {
@@ -644,7 +644,9 @@
       "blurb": "Developer of AI software designed to use learning algorithms to create robots.",
       "blurbShort": "Developer of AI software designed to use learning algorithms to create robots.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised over $1.5B on Dec 16, 2026 at a $20.6B valuation, led by existing backers Avenir and Lux Capital, alongside the launch of its π1 robot model (Reuters)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -1304,7 +1306,9 @@
       "blurb": "Helps companies find and classify sensitive data across cloud systems, SaaS apps and databases, and track and control how that data is used.",
       "blurbShort": "Helps companies find and classify sensitive data across cloud systems, SaaS apps and databases, and track and control…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised $1B in Series H funding on Dec 16, 2026 at a $20B valuation, led by Cyberstarts, up from $12B in June 2026 (company announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
