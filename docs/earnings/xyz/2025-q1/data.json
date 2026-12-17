@@ -1,0 +1,193 @@
+{
+  "ticker": "XYZ",
+  "company": "Block",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "periodEnd": "2025-03-31",
+  "reportedDate": "2025-05-01",
+  "revenueYoY": "-3%",
+  "verdict": "Block's gross profit grew 9% to $2.3B as Cash App and Square each grew about 10%, but a $93M bitcoin revaluation loss cut net income to $189M even as total revenue slipped 3% on softer bitcoin trading.",
+  "kpis": [
+    {
+      "label": "Gross profit",
+      "value": "$2.3B",
+      "note": "+9% YoY \u2014 the number Block steers by"
+    },
+    {
+      "label": "Revenue",
+      "value": "$5.8B",
+      "note": "-3% YoY; +8% excluding bitcoin"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$0.30",
+      "note": "vs $0.56 adjusted"
+    },
+    {
+      "label": "Adjusted operating income",
+      "value": "$466M",
+      "note": "+28% YoY \u2014 a 20% margin on gross profit"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Transaction-based",
+      "amountM": 1550.731,
+      "yoy": "+3%",
+      "note": "Fees Block keeps when sellers and Cash App users transact. Square's gross payment volume grew 7% to $54.1B; costs of $904M left $647M of gross profit."
+    },
+    {
+      "name": "Subscription & services",
+      "amountM": 1890.973,
+      "yoy": "+12%",
+      "note": "Cash App Borrow and Afterpay lending, the Cash App Card, Square software and banking features. The profit engine: just $275M of costs against $1,891M of revenue left $1,616M of gross profit."
+    },
+    {
+      "name": "Hardware",
+      "amountM": 28.69,
+      "yoy": "-12%",
+      "note": "Square readers and terminals sold to sellers. Sold below cost \u2014 $53M of costs against $29M of revenue \u2014 to get sellers onto the platform."
+    },
+    {
+      "name": "Bitcoin",
+      "amountM": 2301.402,
+      "yoy": "-16%",
+      "note": "Bitcoin bought and sold through Cash App. Revenue fell as bitcoin trading cooled; $2,236M of costs against $2,301M of revenue left just $65M of gross profit."
+    }
+  ],
+  "flow": {
+    "revenueM": 5771.796,
+    "costOfRevenueM": 3482.193,
+    "grossProfitM": 2289.603,
+    "costPlain": "What Block pays to run each transaction and product: card-network fees, the cost of Cash App and Square services, hardware, and the bitcoin Block buys to resell \u2014 $2,236M of the total is bitcoin cost alone.",
+    "opex": [
+      {
+        "name": "Product development",
+        "amountM": 760.699,
+        "note": "Engineers and designers building Square, Cash App and Block's bitcoin products. Up 6%, driven by restructuring costs and higher cloud costs."
+      },
+      {
+        "name": "Sales and marketing",
+        "amountM": 504.46,
+        "note": "Winning sellers for Square and new users for Cash App. Up 14%, driven by go-to-market investment, especially for Square."
+      },
+      {
+        "name": "General and administrative",
+        "amountM": 491.797,
+        "note": "Running the company \u2014 finance, legal, people and offices. Up 4%, driven mainly by restructuring costs."
+      },
+      {
+        "name": "Transaction & loan losses",
+        "amountM": 169.689,
+        "note": "Money Block expects not to collect on Cash App Borrow, Afterpay and seller loans \u2014 the cost of being a lender. Up 2% year over year."
+      },
+      {
+        "name": "Amortization",
+        "amountM": 33.656,
+        "compact": true,
+        "note": "Spreading the cost of companies Block has bought."
+      }
+    ],
+    "operatingIncomeM": 329.302,
+    "otherIncomeM": -102.252,
+    "taxM": 38.328,
+    "netIncomeM": 188.722
+  },
+  "otherDetail": "A $93M paper loss from revaluing Block's bitcoin holdings and $17M of net interest expense, partly offset by $8M of other income \u2014 a net $102M loss below operating income.",
+  "follow100": [
+    {
+      "label": "Transaction-based",
+      "amount": 26.87
+    },
+    {
+      "label": "Subscription & services",
+      "amount": 32.76
+    },
+    {
+      "label": "Hardware",
+      "amount": 0.5
+    },
+    {
+      "label": "Bitcoin",
+      "amount": 39.87
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -60.33
+    },
+    {
+      "label": "Product development",
+      "amount": -13.18
+    },
+    {
+      "label": "Sales & marketing",
+      "amount": -8.74
+    },
+    {
+      "label": "G&A",
+      "amount": -8.52
+    },
+    {
+      "label": "Transaction & loan losses",
+      "amount": -2.94
+    },
+    {
+      "label": "Amortization",
+      "amount": -0.58
+    },
+    {
+      "label": "Interest expense",
+      "amount": -0.3
+    },
+    {
+      "label": "Bitcoin revaluation loss",
+      "amount": -1.62
+    },
+    {
+      "label": "Other income",
+      "amount": 0.14
+    },
+    {
+      "label": "Tax",
+      "amount": -0.66
+    },
+    {
+      "label": "Net income",
+      "amount": 3.27
+    }
+  ],
+  "follow100Note": "For every $100 of revenue, Block's products earned $39.67 of gross profit \u2014 then running costs left $5.71 of operating income, and a bitcoin revaluation loss cut net income to $3.27 per $100. Rows may not add exactly due to rounding.",
+  "takeaways": [
+    {
+      "stat": "+9%",
+      "statColor": "#3e8e5a",
+      "title": "Gross profit growth slowed",
+      "text": "Gross profit rose 9% to $2,290M \u2014 Cash App contributed $1,380M (+10%) and Square $898M (+9%). Block set its full-year 2025 gross profit outlook at $9.96B, for 12% growth, expecting growth to accelerate in the second half."
+    },
+    {
+      "stat": "57M",
+      "statColor": "#3d7bc8",
+      "title": "Same Cash App users, more profit each",
+      "text": "Cash App held 57 million monthly transacting actives, flat year over year, with gross profit per active up 9% to $81 and Cash App Card actives up to 25 million. Square GPV grew 7% to $54.1B."
+    },
+    {
+      "stat": "$189M",
+      "statColor": "#cf5f4e",
+      "title": "A bitcoin loss cut the bottom line",
+      "text": "GAAP net income of $189M (EPS $0.30) ran below adjusted net income of $355M ($0.56) mainly because of a $93M bitcoin revaluation loss and $78M of restructuring charges. Adjusted operating income grew 28% to $466M."
+    }
+  ],
+  "oneTimers": [
+    "A $93M non-cash loss from revaluing Block's bitcoin holdings cut GAAP net income to $189M \u2014 well below adjusted net income of $355M, which strips the loss out.",
+    "Operating expenses include $78M of contingencies, restructuring and other charges, plus $11M of restructuring share-based compensation.",
+    "Adjusted figures strip out amortization, contingencies and restructuring charges and the bitcoin loss: adjusted operating income was $466M versus $329M GAAP, and adjusted EPS was $0.56 versus $0.30 GAAP."
+  ],
+  "footerNote": "Net income attributable to common stockholders was $190M.",
+  "pngFooterNote": "Bitcoin loss cut net income \u2014 see one-time items.",
+  "sources": [
+    {
+      "label": "Official Q1 2025 shareholder letter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312525109972/d943129dex991.htm"
+    }
+  ]
+}

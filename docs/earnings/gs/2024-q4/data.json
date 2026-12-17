@@ -1,0 +1,202 @@
+{
+  "company": "Goldman Sachs",
+  "flow": {
+    "costName": "Provision for credit losses",
+    "costOfRevenueM": 351,
+    "costPlain": "Money set aside for loans expected to go bad \u2014 this quarter mainly net provisions related to the credit card portfolio, down 39% from a year ago.",
+    "grossName": "Revenue after credit costs",
+    "grossNote": "after credit costs",
+    "grossProfitM": 13518,
+    "netIncomeM": 4111,
+    "opName": "Profit before tax",
+    "operatingIncomeM": 5257,
+    "opex": [
+      {
+        "amountM": 3759,
+        "name": "Compensation and benefits",
+        "note": "Pay and bonuses \u2014 Goldman's biggest cost by far, up only 4% despite revenue rising 23%."
+      },
+      {
+        "amountM": 1872,
+        "name": "Transaction based",
+        "note": "Costs that rise and fall with trading and deal volume: brokerage, clearing and exchange fees \u2014 up 29% in a busy quarter.",
+        "shortName": "Transaction-based"
+      },
+      {
+        "amountM": 181,
+        "compact": true,
+        "name": "Market development",
+        "note": "Marketing and developing new business."
+      },
+      {
+        "amountM": 523,
+        "compact": true,
+        "name": "Comms & technology",
+        "note": "Trading systems, market data and communications.",
+        "shortName": "Comms & technology"
+      },
+      {
+        "amountM": 498,
+        "compact": true,
+        "name": "Depreciation & amort.",
+        "note": "Spreading the cost of offices, systems and equipment over their useful lives \u2014 down 36% as commercial real estate impairments in consolidated investment entities faded.",
+        "shortName": "Depreciation & amort."
+      },
+      {
+        "amountM": 240,
+        "compact": true,
+        "name": "Occupancy",
+        "note": "Rent and running costs for offices around the world."
+      },
+      {
+        "amountM": 475,
+        "compact": true,
+        "name": "Professional fees",
+        "note": "Lawyers, accountants and outside advisers."
+      },
+      {
+        "amountM": 713,
+        "compact": true,
+        "name": "Other",
+        "note": "Other expenses \u2014 everything else, down 42% because the year-ago quarter included an FDIC special assessment fee; this quarter included a net litigation and regulatory benefit of $2M."
+      }
+    ],
+    "otherIncomeM": 0,
+    "revenueM": 13869,
+    "taxM": 1146
+  },
+  "follow100": [
+    {
+      "amount": 83.09,
+      "label": "Noninterest revenues"
+    },
+    {
+      "amount": 16.91,
+      "label": "Net interest income"
+    },
+    {
+      "amount": -2.53,
+      "label": "Credit-loss provision"
+    },
+    {
+      "amount": -27.1,
+      "label": "Compensation & benefits"
+    },
+    {
+      "amount": -13.5,
+      "label": "Transaction-based"
+    },
+    {
+      "amount": -1.31,
+      "label": "Market development"
+    },
+    {
+      "amount": -3.77,
+      "label": "Comms & technology"
+    },
+    {
+      "amount": -3.59,
+      "label": "Depreciation & amort."
+    },
+    {
+      "amount": -1.73,
+      "label": "Occupancy"
+    },
+    {
+      "amount": -3.42,
+      "label": "Professional fees"
+    },
+    {
+      "amount": -5.14,
+      "label": "Other expenses"
+    },
+    {
+      "amount": -8.26,
+      "label": "Tax"
+    },
+    {
+      "amount": 29.64,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "Banks don't report gross profit; this chart follows Goldman Sachs' own structure \u2014 revenue, less credit costs, less running costs. By business: Global Banking & Markets $8.48B (+33%), Asset & Wealth Management $4.72B (+8%), Platform Solutions $669M (+16%).",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+23% YoY",
+      "value": "$13.9B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "+118% YoY",
+      "value": "$11.95"
+    },
+    {
+      "label": "Assets under supervision",
+      "note": "record, at quarter-end",
+      "value": "$3.14T"
+    },
+    {
+      "label": "Share buybacks",
+      "note": "in the quarter",
+      "value": "$2.00B"
+    }
+  ],
+  "oneTimers": [
+    "The year-ago comparison is flattered by charges that did not repeat at the same scale: Q4 2023 included an FDIC special assessment fee (in other expenses, down 42% this quarter) and commercial real estate impairments in consolidated investment entities (largely in depreciation and amortization, down 36%).",
+    "Net provisions for litigation and regulatory proceedings were a net benefit of $2M (in other expenses), versus a $9M charge a year ago.",
+    "Preferred stock dividends of $188M sit between net earnings ($4,111M) and the $3,923M applicable to common shareholders."
+  ],
+  "periodEnd": "2024-12-31",
+  "pngFooterNote": "By business: Banking & Markets $8.5B; Wealth $4.7B.",
+  "quarterLabel": "Q4 2024",
+  "quarterSlug": "2024-q4",
+  "reportedDate": "2025-01-15",
+  "revenueYoY": "+23%",
+  "segments": [
+    {
+      "amountM": 11524,
+      "name": "Noninterest revenues",
+      "note": "Fees and trading: Global Banking & Markets brought in $8.48B (+33%), Asset & Wealth Management $4.72B (+8%) and Platform Solutions $669M (+16%).",
+      "yoy": "+15%"
+    },
+    {
+      "amountM": 2345,
+      "name": "Net interest income",
+      "note": "Interest earned on loans and investments, minus interest paid \u2014 up sharply as interest income rose 8% while interest expense rose only 3%.",
+      "yoy": "+75%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312525006554/d903229dex991.htm"
+    },
+    {
+      "label": "Earnings results presentation, Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312525006554/d903229dex992.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+33%",
+      "statColor": "#3d7bc8",
+      "text": "Global Banking & Markets revenue jumped 33% to $8.48B \u2014 over 60% of the firm total \u2014 as FICC rose 35% to $2.74B, Equities rose 32% to $3.45B and investment banking fees rose 24% to $2.05B on stronger equity and debt underwriting.",
+      "title": "Banking & Markets drove the quarter"
+    },
+    {
+      "stat": "+75%",
+      "statColor": "#5b6b7c",
+      "text": "Net interest income jumped 75% to $2.35B as interest income rose 8% but interest expense only 3%. Asset & Wealth Management grew 8% to $4.72B on higher management fees and incentive fees, and Platform Solutions rose 16% to $669M.",
+      "title": "Net interest income surged"
+    },
+    {
+      "stat": "$11.95",
+      "statColor": "#3e8e5a",
+      "text": "Net earnings rose 105% to $4.11B and diluted EPS rose 118% to $11.95, a 14.6% return on equity, helped by operating expenses falling 3% to $8.26B. Goldman bought back $2.00B of stock and declared a $3.00 quarterly dividend per share.",
+      "title": "Profit per share more than doubled"
+    }
+  ],
+  "ticker": "GS",
+  "verdict": "Goldman's revenue jumped 23% to $13.9B as Global Banking & Markets surged 33%, and with running costs down 3% from a charge-heavy year-ago quarter, net earnings more than doubled to $4.1B."
+}

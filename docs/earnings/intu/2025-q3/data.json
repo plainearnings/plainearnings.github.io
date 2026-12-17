@@ -1,0 +1,170 @@
+{
+  "company": "Intuit",
+  "flow": {
+    "costOfRevenueM": 1194,
+    "costPlain": "Running Intuit's cloud services and customer support ($1,138M), product costs ($18M), and amortization of acquired technology ($38M).",
+    "grossProfitM": 6560,
+    "netIncomeM": 2820,
+    "operatingIncomeM": 3720,
+    "opex": [
+      {
+        "amountM": 1618,
+        "name": "Selling and marketing",
+        "note": "Selling TurboTax, QuickBooks and Credit Karma, including tax-season advertising. Up from $1,419M a year ago."
+      },
+      {
+        "amountM": 707,
+        "name": "Research & development",
+        "note": "Building QuickBooks, TurboTax, Credit Karma and Mailchimp \u2014 increasingly, AI agents that do bookkeeping and tax prep."
+      },
+      {
+        "amountM": 394,
+        "name": "General and administrative",
+        "note": "Running the company day to day."
+      },
+      {
+        "amountM": 120,
+        "compact": true,
+        "name": "Amortization",
+        "note": "Spreading the cost of customer relationships and other assets from acquisitions like Mailchimp and Credit Karma."
+      },
+      {
+        "amountM": 1,
+        "compact": true,
+        "name": "Restructuring",
+        "note": "The tail of last year's reorganization \u2014 just $1M this quarter."
+      }
+    ],
+    "otherIncomeM": -36,
+    "revenueM": 7754,
+    "taxM": 864
+  },
+  "follow100": [
+    {
+      "amount": 36.74,
+      "label": "Global Business Solutions"
+    },
+    {
+      "amount": 63.26,
+      "label": "Consumer"
+    },
+    {
+      "amount": -15.4,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -20.87,
+      "label": "Selling & marketing"
+    },
+    {
+      "amount": -9.12,
+      "label": "R&D"
+    },
+    {
+      "amount": -5.08,
+      "label": "G&A"
+    },
+    {
+      "amount": -1.55,
+      "label": "Amortization"
+    },
+    {
+      "amount": -0.01,
+      "label": "Restructuring"
+    },
+    {
+      "amount": -0.46,
+      "label": "Other expense"
+    },
+    {
+      "amount": -11.14,
+      "label": "Tax"
+    },
+    {
+      "amount": 36.37,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "This is Intuit's tax-season quarter, when TurboTax revenue peaks: it kept $36.37 of every $100 of revenue as profit. Rows may not add exactly due to rounding.",
+  "footerNote": "Cost combines Intuit's three reported cost-of-revenue lines. Consumer combines Consumer Group, Credit Karma and ProTax, matching Intuit's segment structure from August 1, 2025.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+15% YoY",
+      "value": "$7.8B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $11.65 non-GAAP",
+      "value": "$10.02"
+    },
+    {
+      "label": "Consumer Group",
+      "note": "+11% YoY \u2014 TurboTax in tax season",
+      "value": "$4.0B"
+    },
+    {
+      "label": "Credit Karma",
+      "note": "+31% YoY \u2014 credit cards, personal loans and auto insurance",
+      "value": "$579M"
+    }
+  ],
+  "oneTimers": [
+    "Restructuring was just $1M this quarter, the tail of the July 2024 reorganization.",
+    "Non-GAAP figures strip out $469M of share-based compensation and $158M of acquisition amortization: non-GAAP operating income was $4,343M versus $3,720M GAAP, and non-GAAP EPS was $11.65 versus $10.02 GAAP.",
+    "Intuit recognized an $18M excess tax benefit on share-based compensation in its tax provision this quarter."
+  ],
+  "otherDetail": "Interest expense of $68M, partly offset by $32M of interest and other income, net, subtracted $36M.",
+  "periodEnd": "2025-04-30",
+  "pngFooterNote": "Cost combines Intuit's three cost-of-revenue lines.",
+  "quarterLabel": "Q3 FY25",
+  "quarterSlug": "2025-q3",
+  "reportedDate": "2025-05-22",
+  "revenueYoY": "+15%",
+  "segments": [
+    {
+      "amountM": 2849,
+      "name": "Global Business Solutions",
+      "note": "QuickBooks and Mailchimp for small and mid-sized businesses. The online ecosystem brought in $2.1B (+20%), with QuickBooks Online accounting revenue up 21% \u2014 higher prices, customer growth and a richer mix \u2014 and Online Services up 18% on money and payroll.",
+      "yoy": "+19%"
+    },
+    {
+      "amountM": 4905,
+      "name": "Consumer",
+      "note": "TurboTax through the Consumer Group ($4,048M, +11% in tax season), Credit Karma ($579M, +31% on credit cards, personal loans and auto insurance) and ProTax for professional preparers ($278M, +9%).",
+      "yoy": "+13%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000020/fy25q3earningspressrelease.htm"
+    },
+    {
+      "label": "Form 10-Q for Q3 FY25 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000022/intu-20250430.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+15%",
+      "statColor": "#3e8e5a",
+      "text": "Revenue rose 15% to $7,754M in Intuit's tax-season quarter. Consumer Group revenue grew 11% to $4,048M as TurboTax Live \u2014 assisted tax help from experts \u2014 gained momentum.",
+      "title": "Tax season drove the quarter"
+    },
+    {
+      "stat": "+19%",
+      "statColor": "#3d7bc8",
+      "text": "Global Business Solutions revenue grew 19% to $2,849M, with the online ecosystem up 20% to $2.1B. Credit Karma jumped 31% to $579M on credit cards, personal loans and auto insurance.",
+      "title": "Business software and Credit Karma grew fast"
+    },
+    {
+      "stat": "$3,720M",
+      "statColor": "#5b6b7c",
+      "text": "GAAP operating income rose 20% to $3,720M \u2014 nearly half of revenue \u2014 and net income reached $2,820M. GAAP EPS was $10.02; non-GAAP EPS was $11.65.",
+      "title": "Nearly half of revenue became operating profit"
+    }
+  ],
+  "ticker": "INTU",
+  "verdict": "Intuit grew revenue 15% to $7.8B in its tax-season quarter, as TurboTax, QuickBooks and Credit Karma all grew double digits and GAAP operating income rose 20% to $3,720M."
+}
