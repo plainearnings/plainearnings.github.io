@@ -1,0 +1,203 @@
+{
+  "company": "Goldman Sachs",
+  "ticker": "GS",
+  "quarterLabel": "Q3 2024",
+  "quarterSlug": "2024-q3",
+  "periodEnd": "2024-09-30",
+  "reportedDate": "2024-10-15",
+  "revenueYoY": "+7%",
+  "verdict": "Goldman's revenue rose 7% to $12.7B as Banking & Markets and Wealth both grew, and with running costs down 8% from a charge-heavy year-ago quarter, net earnings jumped 45% to $3.0B.",
+  "footerNote": "Banks don't report gross profit; this chart follows Goldman Sachs' own structure \u2014 revenue, less credit costs, less running costs. By business: Global Banking & Markets $8.55B (+7%), Asset & Wealth Management $3.75B (+16%), Platform Solutions $391M (-32%).",
+  "pngFooterNote": "By business: Banking & Markets $8.6B; Wealth $3.8B.",
+  "segments": [
+    {
+      "name": "Noninterest revenues",
+      "amountM": 10076,
+      "yoy": "-2%",
+      "note": "Fees and trading: Global Banking & Markets brought in $8.55B (+7%), Asset & Wealth Management $3.75B (+16%) and Platform Solutions $391M (-32%)."
+    },
+    {
+      "name": "Net interest income",
+      "amountM": 2623,
+      "yoy": "+70%",
+      "note": "Interest earned on loans and investments, minus interest paid \u2014 up sharply as interest income rose 17% while interest expense rose 13%."
+    }
+  ],
+  "flow": {
+    "revenueM": 12699,
+    "costName": "Provision for credit losses",
+    "costOfRevenueM": 397,
+    "costPlain": "Money set aside for loans expected to go bad \u2014 this quarter mainly net provisions related to the credit card portfolio, partly offset by a net benefit on wholesale loans; a year ago it was just $7M after a GreenSky reserve release.",
+    "grossName": "Revenue after credit costs",
+    "grossNote": "after credit costs",
+    "grossProfitM": 12302,
+    "opex": [
+      {
+        "name": "Compensation and benefits",
+        "amountM": 4122,
+        "note": "Pay and bonuses \u2014 Goldman's biggest cost by far, down 2% from a year ago despite revenue rising 7%."
+      },
+      {
+        "name": "Transaction based",
+        "shortName": "Transaction-based",
+        "amountM": 1701,
+        "note": "Costs that rise and fall with trading and deal volume: brokerage, clearing and exchange fees \u2014 up 17% in a busy quarter."
+      },
+      {
+        "name": "Market development",
+        "compact": true,
+        "amountM": 159,
+        "note": "Marketing and developing new business \u2014 up 17% from a year ago."
+      },
+      {
+        "name": "Comms & technology",
+        "shortName": "Comms & technology",
+        "compact": true,
+        "amountM": 498,
+        "note": "Trading systems, market data and communications \u2014 up 6%."
+      },
+      {
+        "name": "Depreciation & amort.",
+        "shortName": "Depreciation & amort.",
+        "compact": true,
+        "amountM": 621,
+        "note": "Spreading the cost of offices, systems and equipment over their useful lives \u2014 down 59% as a GreenSky intangible write-down and real-estate impairments in the year-ago quarter did not repeat, partly offset by a GM credit-card intangible write-down."
+      },
+      {
+        "name": "Occupancy",
+        "compact": true,
+        "amountM": 242,
+        "note": "Rent and running costs for offices around the world \u2014 down 9%."
+      },
+      {
+        "name": "Professional fees",
+        "compact": true,
+        "amountM": 400,
+        "note": "Lawyers, accountants and outside advisers \u2014 up 6%."
+      },
+      {
+        "name": "Other",
+        "compact": true,
+        "amountM": 572,
+        "note": "Other expenses \u2014 everything else, down 13%; this quarter included $41M of net litigation and regulatory provisions, versus $15M a year ago."
+      }
+    ],
+    "opName": "Profit before tax",
+    "operatingIncomeM": 3987,
+    "otherIncomeM": 0,
+    "taxM": 997,
+    "netIncomeM": 2990
+  },
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$12.7B",
+      "note": "+7% YoY"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$8.40",
+      "note": "+54% YoY"
+    },
+    {
+      "label": "Assets under supervision",
+      "value": "$3.10T",
+      "note": "record, at quarter-end"
+    },
+    {
+      "label": "Share buybacks",
+      "value": "$1.00B",
+      "note": "in the quarter"
+    }
+  ],
+  "follow100": [
+    {
+      "label": "Noninterest revenues",
+      "amount": 79.34
+    },
+    {
+      "label": "Net interest income",
+      "amount": 20.66
+    },
+    {
+      "label": "Credit-loss provision",
+      "amount": -3.13
+    },
+    {
+      "label": "Compensation & benefits",
+      "amount": -32.46
+    },
+    {
+      "label": "Transaction-based",
+      "amount": -13.39
+    },
+    {
+      "label": "Market development",
+      "amount": -1.25
+    },
+    {
+      "label": "Comms & technology",
+      "amount": -3.92
+    },
+    {
+      "label": "Depreciation & amort.",
+      "amount": -4.89
+    },
+    {
+      "label": "Occupancy",
+      "amount": -1.91
+    },
+    {
+      "label": "Professional fees",
+      "amount": -3.15
+    },
+    {
+      "label": "Other expenses",
+      "amount": -4.5
+    },
+    {
+      "label": "Tax",
+      "amount": -7.85
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 23.55
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+16%",
+      "statColor": "#3d7bc8",
+      "title": "Wealth grew fastest",
+      "text": "Asset & Wealth Management revenue rose 16% to $3.75B on record management and other fees of $2.62B and equity-investment gains versus losses a year ago, while assets under supervision hit a record $3.10T."
+    },
+    {
+      "stat": "+70%",
+      "statColor": "#5b6b7c",
+      "title": "Net interest income surged",
+      "text": "Net interest income jumped 70% to $2.62B as interest income rose 17% but interest expense only 13%. Global Banking & Markets grew 7% to $8.55B \u2014 investment banking fees up 20% and Equities up 18%, partly offset by FICC down 12%."
+    },
+    {
+      "stat": "$8.40",
+      "statColor": "#3e8e5a",
+      "title": "Profit jumped 45%",
+      "text": "Net earnings rose 45% to $2.99B and diluted EPS rose to $8.40 from $5.47, a 10.4% return on equity, helped by operating expenses falling 8% to $8.32B. Goldman bought back $1.00B of stock and declared a $3.00 quarterly dividend per share."
+    }
+  ],
+  "oneTimers": [
+    "Platform Solutions revenue fell 32% to $391M, including a loss on the planned transition of the GM credit card program to another issuer, and depreciation and amortization included a write-down of intangibles related to that program.",
+    "The year-ago comparison is flattered by charges that did not repeat at the same scale: Q3 2023 included a GreenSky intangible write-down and significantly higher consolidated real-estate impairments (largely in depreciation and amortization, down 59% this quarter), while its credit-loss provision was just $7M after a $637M GreenSky reserve release.",
+    "Net provisions for litigation and regulatory proceedings were $41M (in other expenses), versus $15M a year ago.",
+    "Preferred stock dividends of $210M sit between net earnings ($2,990M) and the $2,780M applicable to common shareholders."
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312524237206/d824176dex991.htm"
+    },
+    {
+      "label": "Earnings results presentation, Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312524237206/d824176dex992.htm"
+    }
+  ]
+}

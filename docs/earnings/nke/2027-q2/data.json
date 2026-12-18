@@ -1,0 +1,163 @@
+{
+  "ticker": "NKE",
+  "company": "Nike",
+  "quarterLabel": "Q2 FY27",
+  "quarterSlug": "2027-q2",
+  "periodEnd": "2026-11-30",
+  "reportedDate": "2026-12-17",
+  "verdict": "Nike's reset kept shrinking the business: revenue fell 11% to $11.0B \u2014 Greater China down 29% and Converse down 27% \u2014 and a 31.5% tax rate, lifted by a China deferred-tax valuation allowance, pushed net income down 31% to $543M even as gross margin ticked up to 40.8%.",
+  "revenueYoY": "-11%",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "-11%",
+      "note": "vs a year ago"
+    },
+    {
+      "label": "Diluted EPS",
+      "value": "$0.37",
+      "note": "-30% YoY"
+    },
+    {
+      "label": "Gross margin",
+      "value": "40.8%",
+      "note": "+0.2 pts YoY"
+    },
+    {
+      "label": "Greater China revenue",
+      "value": "$1.0B",
+      "note": "-29% \u2014 the steepest regional drop"
+    }
+  ],
+  "segments": [
+    {
+      "name": "North America",
+      "amountM": 5210,
+      "note": "Nike's home market and nearly half of revenue \u2014 down 8% as the product reset continues.",
+      "yoy": "-8%"
+    },
+    {
+      "name": "Europe, Middle East & Africa",
+      "amountM": 2975,
+      "note": "Down 12% reported (11% before currency moves), with footwear down 16%.",
+      "yoy": "-12%"
+    },
+    {
+      "name": "Asia Pacific & Latin America",
+      "amountM": 1614,
+      "note": "The most resilient region \u2014 down just 3%, with apparel and equipment still growing.",
+      "yoy": "-3%"
+    },
+    {
+      "name": "Greater China",
+      "amountM": 1014,
+      "note": "The deepest hole \u2014 down 29% (32% before currency), with footwear down 33% as Nike repositions the brand.",
+      "yoy": "-29%"
+    },
+    {
+      "name": "Converse & other",
+      "amountM": 210,
+      "note": "Converse revenue of $218M, down 27% in every territory, plus $6M of Global Brand Divisions licensing, less a $14M Corporate revenue adjustment."
+    }
+  ],
+  "flow": {
+    "revenueM": 11023,
+    "costOfRevenueM": 6524,
+    "grossProfitM": 4499,
+    "opex": [
+      {
+        "name": "Demand creation",
+        "amountM": 1150,
+        "note": "Advertising and sports marketing \u2014 down 10% as Nike trimmed brand spending."
+      },
+      {
+        "name": "Operating overhead",
+        "amountM": 2529,
+        "note": "Salaries, stores, technology and running the business \u2014 down 9%, but not as fast as revenue fell."
+      }
+    ],
+    "operatingIncomeM": 820,
+    "otherIncomeM": -27,
+    "taxM": 250,
+    "netIncomeM": 543
+  },
+  "follow100": [
+    {
+      "label": "North America",
+      "amount": 47.26
+    },
+    {
+      "label": "Europe, Middle East & Africa",
+      "amount": 26.99
+    },
+    {
+      "label": "Asia Pacific & Latin America",
+      "amount": 14.64
+    },
+    {
+      "label": "Greater China",
+      "amount": 9.2
+    },
+    {
+      "label": "Converse & other",
+      "amount": 1.91
+    },
+    {
+      "label": "Cost of sales",
+      "amount": -59.19
+    },
+    {
+      "label": "Demand creation",
+      "amount": -10.43
+    },
+    {
+      "label": "Operating overhead",
+      "amount": -22.94
+    },
+    {
+      "label": "Other expense",
+      "amount": -0.24
+    },
+    {
+      "label": "Tax",
+      "amount": -2.27
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 4.93
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "-29%",
+      "statColor": "#5b6b7c",
+      "title": "China and Converse lead the decline",
+      "text": "Revenue fell 11% to $11.0B, with Greater China down 29% and Converse down 27%. Performance Sports was nearly flat; Sportswear and Jordan, the lifestyle lines being reset, fell hardest."
+    },
+    {
+      "stat": "40.8%",
+      "statColor": "#3e8e5a",
+      "title": "Margin held, profit didn't",
+      "text": "Gross margin rose 0.2 points to 40.8% on lower North America tariffs and product costs, and expenses were cut 9% \u2014 but on 11% less revenue, operating income still fell 18% to $820M."
+    },
+    {
+      "stat": "31.5%",
+      "statColor": "#b8443c",
+      "title": "Taxes deepened the drop",
+      "text": "A valuation allowance on deferred tax assets in China lifted the tax rate to 31.5% from 20.7%, turning an 18% operating decline into a 31% fall in net income, to $543M (EPS $0.37)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm"
+    }
+  ],
+  "otherDetail": "Other expense of $27M, net \u2014 $2M of net interest expense plus $25M of other expense.",
+  "oneTimers": [
+    "A valuation allowance on deferred tax assets in China was the main reason the effective tax rate jumped to 31.5% from 20.7% a year ago; Nike does not quantify the allowance separately, and still guides to a mid-20% tax rate for the full year.",
+    "Nike's 'Pace' restructuring program targets about $2.5B of annualized savings by fiscal 2031, with about $0.3B of severance charges expected in fiscal 2027 (roughly $0.15 per share, excluded from its adjusted EPS outlook). Any Pace charge inside this quarter's GAAP results is not separately disclosed."
+  ],
+  "footerNote": "Segment revenues are Nike's divisional revenues; 'Converse & other' ($210M) combines Converse ($218M) and Global Brand Divisions ($6M), less Corporate (-$14M, mostly currency-hedge results on segment revenues), so no segment is negative.",
+  "pngFooterNote": "Converse & other includes Global Brand and Corporate."
+}

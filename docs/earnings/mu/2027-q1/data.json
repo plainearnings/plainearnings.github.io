@@ -1,0 +1,173 @@
+{
+  "ticker": "MU",
+  "company": "Micron",
+  "quarterLabel": "Q1 FY27",
+  "quarterSlug": "2027-q1",
+  "periodEnd": "2026-12-03",
+  "reportedDate": "2026-12-17",
+  "verdict": "Micron's revenue more than quadrupled in a year to a record $63.6B \u2014 AI data centers are buying every memory chip it can make, and 74 cents of each sales dollar survived as net profit.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "+366%",
+      "note": "vs a year ago"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$41.19",
+      "note": "vs $4.60 a year ago"
+    },
+    {
+      "label": "Gross margin",
+      "value": "86.7%",
+      "note": "vs 56.0% a year ago"
+    },
+    {
+      "label": "Operating cash flow",
+      "value": "$48.2B",
+      "note": "in a single quarter"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Cloud Memory",
+      "amountM": 20909,
+      "note": "HBM \u2014 the high-bandwidth memory stacked onto AI chips \u2014 plus memory for the giant cloud companies; an 83% gross margin business.",
+      "yoy": "+296%"
+    },
+    {
+      "name": "Core Data Center",
+      "amountM": 20892,
+      "note": "SSDs and memory for data-center builders \u2014 nearly nine times the year-ago quarter, at a 90% gross margin.",
+      "yoy": "+778%"
+    },
+    {
+      "name": "Mobile and Client",
+      "amountM": 13485,
+      "note": "Memory and storage for phones and PCs \u2014 device makers are paying shortage prices to secure supply, at a 90% gross margin.",
+      "yoy": "+217%"
+    },
+    {
+      "name": "Automotive and Embedded",
+      "amountM": 8323,
+      "note": "Chips for cars, factories and connected gadgets, at an 85% gross margin.",
+      "yoy": "+384%"
+    },
+    {
+      "name": "All other",
+      "amountM": 4,
+      "note": "Small leftovers outside the four business units."
+    }
+  ],
+  "flow": {
+    "revenueM": 63613,
+    "costOfRevenueM": 8448,
+    "grossProfitM": 55165,
+    "opex": [
+      {
+        "name": "Research & development",
+        "amountM": 1855,
+        "note": "Designing denser, faster memory \u2014 just 2.9% of revenue at this scale, because sales exploded."
+      },
+      {
+        "name": "Selling, general & administrative",
+        "amountM": 544,
+        "note": "Selling chips and running the company."
+      },
+      {
+        "name": "Other operating expense",
+        "amountM": 3,
+        "note": "Negligible this quarter \u2014 down from $524M last quarter, which included a $500M patent-license charge."
+      }
+    ],
+    "operatingIncomeM": 52763,
+    "otherIncomeM": 2486,
+    "taxM": 8038,
+    "netIncomeM": 47211
+  },
+  "follow100": [
+    {
+      "label": "Cloud Memory",
+      "amount": 32.87
+    },
+    {
+      "label": "Core Data Center",
+      "amount": 32.84
+    },
+    {
+      "label": "Mobile and Client",
+      "amount": 21.2
+    },
+    {
+      "label": "Automotive and Embedded",
+      "amount": 13.08
+    },
+    {
+      "label": "All other",
+      "amount": 0.01
+    },
+    {
+      "label": "Cost of goods sold",
+      "amount": -13.28
+    },
+    {
+      "label": "R&D",
+      "amount": -2.92
+    },
+    {
+      "label": "SG&A",
+      "amount": -0.86
+    },
+    {
+      "label": "Other operating expense",
+      "amount": -0.0
+    },
+    {
+      "label": "Other income",
+      "amount": 3.91
+    },
+    {
+      "label": "Tax",
+      "amount": -12.64
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 74.22
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+366%",
+      "statColor": "#3d7bc8",
+      "title": "Memory is printing money",
+      "text": "Revenue went from $13.6B to a record $63.6B in a year, at an 86.7% gross margin. Micron kept about 74 cents of every sales dollar as net profit."
+    },
+    {
+      "stat": "66%",
+      "statColor": "#3e8e5a",
+      "title": "Data center is now the company",
+      "text": "Core Data Center (+778% year over year) plus Cloud Memory (+296%) brought in $41.8B \u2014 two-thirds of revenue \u2014 and customers prepaid $13.7B in the quarter to lock in future supply."
+    },
+    {
+      "stat": "$68.0B",
+      "statColor": "#5b6b7c",
+      "title": "Next quarter: bigger",
+      "text": "Micron guided the current quarter to about $68.0B of revenue at roughly an 87% gross margin \u2014 it expects the shortage, and the pricing power, to continue."
+    }
+  ],
+  "oneTimers": [
+    "A $1,537M gain on equity investments sits inside other non-operating income. Beginning this quarter Micron excludes such gains from its non-GAAP results, so GAAP net income ($47.2B, $41.19 a share) is unusually higher than non-GAAP ($45.9B, $39.93 a share) \u2014 the non-GAAP figures are the cleaner read on the memory business itself.",
+    "Stock-based compensation was $409M ($167M in cost of goods sold, $242M in operating expenses), excluded from non-GAAP as usual. There was no repeat of last quarter's $500M patent-license charge."
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+    }
+  ],
+  "revenueYoY": "+366%",
+  "otherDetail": "Interest income of $1,064M on Micron's growing cash pile plus $1,422M of other non-operating income \u2014 mostly the $1,537M gain on equity investments \u2014 for a net +$2,486M; interest expense was $0.",
+  "follow100Note": "Other income adds $3.91 per $100 of revenue; the rows reconcile to $100 at this rounding.",
+  "footerNote": "Business-unit revenues are as reported by Micron; 'All other' is the small residual outside the four units.",
+  "pngFooterNote": "All other is the residual outside the four business units."
+}
