@@ -1,0 +1,193 @@
+{
+  "company": "Block",
+  "flow": {
+    "costOfRevenueM": 3726.116,
+    "costPlain": "What Block pays to run each transaction and product: card-network fees, the cost of Cash App and Square services, hardware, and the bitcoin Block buys to resell \u2014 $2,364M of the total is bitcoin cost alone.",
+    "grossProfitM": 2249.685,
+    "netIncomeM": 281.136,
+    "operatingIncomeM": 323.009,
+    "opex": [
+      {
+        "amountM": 710.983,
+        "name": "Product development",
+        "note": "Engineers and designers building Square, Cash App and Block's bitcoin products. Roughly flat year over year; software and cloud infrastructure fees rose."
+      },
+      {
+        "amountM": 511.755,
+        "name": "Sales and marketing",
+        "note": "Winning sellers for Square and new users for Cash App. Up 7% \u2014 Cash App marketing rose 6% and other marketing, mainly Square, rose 8%."
+      },
+      {
+        "amountM": 475.855,
+        "name": "General and administrative",
+        "note": "Running the company \u2014 finance, legal, people and offices. Down 1%, mainly on lower personnel and facilities expenses."
+      },
+      {
+        "amountM": 192.062,
+        "name": "Transaction & loan losses",
+        "note": "Money Block expects not to collect on Cash App Borrow, Afterpay and seller loans \u2014 the cost of being a lender. Up 8%, mainly as Cash App Borrow grew."
+      },
+      {
+        "amountM": 36.021,
+        "compact": true,
+        "name": "Amortization",
+        "note": "Spreading the cost of companies Block has bought."
+      }
+    ],
+    "otherIncomeM": 1.138,
+    "revenueM": 5975.801,
+    "taxM": 43.011
+  },
+  "follow100": [
+    {
+      "amount": 28.66,
+      "label": "Transaction-based"
+    },
+    {
+      "amount": 30.09,
+      "label": "Subscription & services"
+    },
+    {
+      "amount": 0.62,
+      "label": "Hardware"
+    },
+    {
+      "amount": 40.64,
+      "label": "Bitcoin"
+    },
+    {
+      "amount": -62.35,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -11.9,
+      "label": "Product development"
+    },
+    {
+      "amount": -8.56,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -7.96,
+      "label": "G&A"
+    },
+    {
+      "amount": -3.21,
+      "label": "Transaction & loan losses"
+    },
+    {
+      "amount": -0.6,
+      "label": "Amortization"
+    },
+    {
+      "amount": -0.23,
+      "label": "Interest expense"
+    },
+    {
+      "amount": 0.25,
+      "label": "Other income"
+    },
+    {
+      "amount": -0.72,
+      "label": "Tax"
+    },
+    {
+      "amount": 4.7,
+      "label": "Net income"
+    }
+  ],
+  "follow100Note": "For every $100 of revenue, Block's products earned $37.65 of gross profit \u2014 then running costs left $5.41 of operating income, and net income was $4.70 per $100 after interest, other income and tax. Rows may not add exactly due to rounding.",
+  "footerNote": "Net income attributable to common stockholders was $284M.",
+  "kpis": [
+    {
+      "label": "Gross profit",
+      "note": "+19% YoY \u2014 the number Block steers by",
+      "value": "$2.2B"
+    },
+    {
+      "label": "Revenue",
+      "note": "+6% YoY; +11% excluding bitcoin",
+      "value": "$6.0B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "Diluted, vs $0.88 adjusted",
+      "value": "$0.45"
+    },
+    {
+      "label": "Adjusted operating income",
+      "note": "Up from $90M a year ago \u2014 a 20% margin on gross profit",
+      "value": "$444M"
+    }
+  ],
+  "oneTimers": [
+    "Operating expenses included $67M of contingencies, restructuring and other charges plus $1M of acquisition-related and integration costs; together with $53M of intangible amortization, they explain most of the gap between GAAP operating income of $323M and adjusted operating income of $444M.",
+    "A $5M non-cash gain from revaluing Block's bitcoin holdings boosted pre-tax income; adjusted figures strip it out.",
+    "Adjusted EPS was $0.88 versus $0.45 GAAP \u2014 the adjusted figure also adds back $324M of share-based compensation (paying staff partly in shares), partly offset by its tax effect."
+  ],
+  "otherDetail": "$15M of other income, including a $5M paper gain from revaluing Block's bitcoin holdings, mostly offset by $14M of net interest expense \u2014 a net $1M gain below operating income.",
+  "periodEnd": "2024-09-30",
+  "pngFooterNote": "Gross profit +19%; operating income turned positive.",
+  "quarterLabel": "Q3 2024",
+  "quarterSlug": "2024-q3",
+  "reportedDate": "2024-11-07",
+  "revenueYoY": "+6%",
+  "segments": [
+    {
+      "amountM": 1712.421,
+      "name": "Transaction-based",
+      "note": "Fees Block keeps when sellers and Cash App users transact. Square's gross payment volume grew about 8% to $59.9B; costs of $1,011M left $701M of gross profit.",
+      "yoy": "+3%"
+    },
+    {
+      "amountM": 1797.933,
+      "name": "Subscription & services",
+      "note": "Cash App Borrow and Afterpay lending, the Cash App Card, Square software and banking features. The profit engine: just $271M of costs against $1,798M of revenue left $1,527M of gross profit.",
+      "yoy": "+20%"
+    },
+    {
+      "amountM": 36.839,
+      "name": "Hardware",
+      "note": "Square readers and terminals sold to sellers. Sold below cost \u2014 $62M of costs against $37M of revenue \u2014 to get sellers onto the platform.",
+      "yoy": "-13%"
+    },
+    {
+      "amountM": 2428.608,
+      "name": "Bitcoin",
+      "note": "Bitcoin bought and sold through Cash App. Revenue was roughly flat; $2,364M of costs against $2,429M of revenue left just $65M of gross profit.",
+      "yoy": "0%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Q3 2024 shareholder letter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001512673/000119312524253135/d835206dex991.htm"
+    },
+    {
+      "label": "Q3 2024 Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828024046294/sq-20240930.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+19%",
+      "statColor": "#3e8e5a",
+      "text": "Gross profit rose 19% to $2,250M \u2014 Cash App contributed $1,306M (+21%) and Square $932M (+16%). Block kept its full-year gross-profit outlook at at least $8.89B and raised adjusted operating income guidance to at least $1.56B.",
+      "title": "Gross profit kept growing double digits"
+    },
+    {
+      "stat": "57M",
+      "statColor": "#3d7bc8",
+      "text": "Cash App held 57 million monthly transacting actives, up 3% year over year, with gross profit per active up 16% to $75 and Cash App Card actives up 11% to 24 million. Square GPV grew about 8% to $59.9B.",
+      "title": "More profit from each Cash App user"
+    },
+    {
+      "stat": "$323M",
+      "statColor": "#3e8e5a",
+      "text": "Operating income swung to $323M from a $10M loss a year ago as gross profit grew and operating expenses rose just 1%. Adjusted operating income jumped to $444M from $90M, and GAAP net income was $281M (EPS $0.45).",
+      "title": "Profitability swung positive"
+    }
+  ],
+  "ticker": "XYZ",
+  "verdict": "Block's gross profit grew 19% to $2.2B as Cash App rose 21% and Square 16%, and disciplined costs swung operating income to $323M from a loss a year ago \u2014 net income was $281M."
+}

@@ -1,0 +1,128 @@
+{
+  "company": "Home Depot",
+  "flow": {
+    "costName": "Cost of sales",
+    "costOfRevenueM": 26397,
+    "costPlain": "What Home Depot paid suppliers for the merchandise it sold, plus the cost of getting it into stores.",
+    "grossProfitM": 13459,
+    "netIncomeM": 3433,
+    "operatingIncomeM": 5133,
+    "opex": [
+      {
+        "amountM": 7530,
+        "name": "Selling, general & administrative",
+        "note": "Store payroll, rent, advertising and running the head office.",
+        "shortName": "SG&A"
+      },
+      {
+        "amountM": 796,
+        "name": "Depreciation & amortization",
+        "note": "Spreading the cost of stores, warehouses and equipment over their useful lives.",
+        "shortName": "Depreciation & amort."
+      }
+    ],
+    "otherIncomeM": -591,
+    "revenueM": 39856,
+    "taxM": 1109
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Net sales"
+    },
+    {
+      "amount": -66.23,
+      "label": "Cost of sales"
+    },
+    {
+      "amount": -18.89,
+      "label": "SG&A"
+    },
+    {
+      "amount": -2.0,
+      "label": "Depreciation & amortization"
+    },
+    {
+      "amount": -1.48,
+      "label": "Interest & other"
+    },
+    {
+      "amount": -2.78,
+      "label": "Tax"
+    },
+    {
+      "amount": 8.61,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Two-thirds of every $100 goes straight back out as the cost of the merchandise itself \u2014 retail keeps a much thinner slice than software does. Rows may not add exactly due to rounding.",
+  "footerNote": "Fiscal 2025 guidance (reaffirmed): sales +~2.8%, comparable sales +~1.0%, diluted EPS down ~3%.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+9.4% YoY",
+      "value": "$39.9B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $3.56 adjusted",
+      "value": "$3.45"
+    },
+    {
+      "label": "Comparable sales",
+      "note": "+0.2% in the U.S.",
+      "value": "-0.3%"
+    },
+    {
+      "label": "Customer transactions",
+      "note": "+2.1% YoY; average ticket $90.71, flat",
+      "value": "394.8M"
+    }
+  ],
+  "oneTimers": [
+    "Adjusted results exclude $139M of amortization from acquired intangible assets ($87M of it related to SRS, acquired June 18, 2024) \u2014 on that basis EPS was $3.56 instead of the GAAP $3.45. It is a recurring accounting charge, not a one-off."
+  ],
+  "otherDetail": "Interest and other, net was a $591M cost: $615M of interest expense on Home Depot's debt, partly offset by $24M of interest income and other, net.",
+  "periodEnd": "2025-05-04",
+  "pngFooterNote": "FY25 guidance reaffirmed: sales +~2.8%, EPS -~3%.",
+  "quarterLabel": "Q1 FY25",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2025-05-20",
+  "revenueYoY": "+9.4%",
+  "segments": [
+    {
+      "amountM": 39856,
+      "name": "Net sales",
+      "note": "Everything sold through 2,350 Home Depot retail stores and its website, plus over 790 branches serving professional customers, including the SRS professional-supply business acquired in 2024.",
+      "yoy": "+9.4%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000133/hd_exhibit991x05042025.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "-0.3%",
+      "statColor": "#3d7bc8",
+      "text": "Total sales rose 9.4% to $39.86B, helped by acquisitions such as SRS, but comparable sales \u2014 sales at stores open at least a year \u2014 fell 0.3% (up 0.2% in the U.S.). Foreign exchange cut about 70 basis points \u2014 0.7 of a percentage point \u2014 from comparable sales, while customer transactions rose 2.1% and the average ticket was flat at $90.71.",
+      "title": "Headline sales up, comparable sales slightly down"
+    },
+    {
+      "stat": "$3.43B",
+      "statColor": "#cf5f4e",
+      "text": "Gross profit rose 8.3% to $13.46B, but running costs rose faster: SG&A was up 12.9% and depreciation and amortization up 15.9%. Operating income rose just 1.1% to $5.13B, and higher interest expense and tax pulled net earnings down 4.6% to $3.43B, or $3.45 a share versus $3.63 a year earlier.",
+      "title": "Higher sales, lower profit"
+    },
+    {
+      "stat": "~+2.8%",
+      "statColor": "#5b6b7c",
+      "text": "Home Depot kept its fiscal 2025 outlook: total sales growth of about 2.8%, comparable sales growth of about 1.0%, roughly 13 new stores, and diluted EPS down about 3% from $14.91 \u2014 adjusted EPS down about 2% from $15.24.",
+      "title": "Fiscal 2025 guidance reaffirmed"
+    }
+  ],
+  "ticker": "HD",
+  "verdict": "Home Depot's sales rose 9.4% to $39.9B, helped by acquisitions, but comparable sales slipped 0.3% and higher running and interest costs cut profit 4.6% to $3.4B."
+}
