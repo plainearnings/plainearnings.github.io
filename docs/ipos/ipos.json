@@ -1,6 +1,39 @@
 {
   "ipos": [
     {
+      "dealSize": null,
+      "exchange": "Nasdaq",
+      "expectedDate": null,
+      "expectedNote": "Filed — direct listing, waiting for a listing date; existing shareholders sell, so the company raises no new capital",
+      "filedDate": "2026-12-17",
+      "name": "ConsumerDirect, Inc.",
+      "priceRange": null,
+      "sector": "Fintech — credit & identity protection",
+      "sharesOffered": "Up to 79.9M (resale by existing shareholders)",
+      "slug": "consumerdirect",
+      "sources": [
+        {
+          "label": "Renaissance Capital — ConsumerDirect files for a direct listing on the Nasdaq",
+          "url": "https://www.renaissancecapital.com/IPO-Center/News/123162/credit-and-identity-protection-platform-consumerdirect-files-for-a-direct"
+        },
+        {
+          "label": "ConsumerDirect — press release on the S-1 filing (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423499/0/en/consumerdirect-announces-filing-of-registration-statement-for-proposed-public-direct-listing-of-its-common-stock-on-the-nasdaq-global-market.html"
+        }
+      ],
+      "status": "filed",
+      "story": "Founded in 2003 and based in Irvine, California, ConsumerDirect filed publicly on Dec 17, 2026 (after a confidential filing on Apr 10) to list directly on Nasdaq under CNDR, with Maxim Group as financial advisor and no underwriters. It booked $151M of revenue in the 12 months ended Sep 30, 2026, and had about 366,000 consumer subscribers at the end of 2025. In February 2026 it terminated its agreement with its largest distribution partner, which had accounted for about 28% of 2025 revenue.",
+      "ticker": "CNDR",
+      "valuation": null,
+      "watchNotes": [
+        "A direct listing, not a traditional IPO: up to 79.9M shares may be sold by existing shareholders — including shares from converting preferred stock and a convertible note and exercising a warrant — and the company itself receives no proceeds",
+        "Its main product, SmartCredit, is sold mostly through commissioned distribution partners under co-branded and white-label arrangements, and also directly to consumers",
+        "Losing its largest partner (about 28% of 2025 revenue) in February 2026 is the big question hanging over growth",
+        "No price range or listing date yet — in a direct listing the opening price is set by the market, not by underwriters"
+      ],
+      "whatItDoes": "ConsumerDirect sells subscription services that help people watch and improve their credit, protect their identity and privacy, and get ready to borrow — mainly through its SmartCredit platform."
+    },
+    {
       "dealSize": "~$250M (Renaissance Capital estimate)",
       "exchange": "NYSE",
       "expectedDate": null,
@@ -482,5 +515,5 @@
     }
   ],
   "note": "Curated upcoming US IPOs for Plain Earnings: companies with a scheduled listing date, plus notable companies that have publicly filed and are waiting for a date. After a company lists, its status becomes 'listed' (with listedDate and finalPrice) and it stays on the page for 10 days before being removed. Terms come from SEC filings as summarised by StockAnalysis and press reports; dates and terms can change. Maintained alongside company-list.md.",
-  "updated": "2026-12-13"
+  "updated": "2026-12-17"
 }
