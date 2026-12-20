@@ -1,0 +1,203 @@
+{
+  "company": "Goldman Sachs",
+  "ticker": "GS",
+  "quarterLabel": "Q1 2024",
+  "quarterSlug": "2024-q1",
+  "periodEnd": "2024-03-31",
+  "reportedDate": "2024-04-15",
+  "revenueYoY": "+16%",
+  "verdict": "Goldman's revenue rose 16% to $14.2B with growth in all three businesses, and with running costs up only 3%, net earnings rose 28% to $4.1B despite swinging from a credit-loss benefit a year ago to a $318M provision.",
+  "footerNote": "Banks don't report gross profit; this chart follows Goldman Sachs' own structure \u2014 revenue, less credit costs, less running costs. By business: Global Banking & Markets $9.73B (+15%), Asset & Wealth Management $3.79B (+18%), Platform Solutions $698M (+24%).",
+  "pngFooterNote": "By business: Banking & Markets $9.7B; Wealth $3.8B.",
+  "segments": [
+    {
+      "name": "Noninterest revenues",
+      "amountM": 12605,
+      "yoy": "+21%",
+      "note": "Fees and trading: Global Banking & Markets brought in $9.73B (+15%), Asset & Wealth Management $3.79B (+18%) and Platform Solutions $698M (+24%)."
+    },
+    {
+      "name": "Net interest income",
+      "amountM": 1608,
+      "yoy": "-10%",
+      "note": "Interest earned on loans and investments, minus interest paid \u2014 down as interest expense rose 36%, faster than interest income's 31% rise."
+    }
+  ],
+  "flow": {
+    "revenueM": 14213,
+    "costName": "Provision for credit losses",
+    "costOfRevenueM": 318,
+    "costPlain": "Money set aside for loans expected to go bad \u2014 this quarter net provisions on both the credit card portfolio (driven by net charge-offs) and wholesale loans (driven by impairments); a year ago it was a $171M net benefit.",
+    "grossName": "Revenue after credit costs",
+    "grossNote": "after credit costs",
+    "grossProfitM": 13895,
+    "opex": [
+      {
+        "name": "Compensation and benefits",
+        "amountM": 4585,
+        "note": "Pay and bonuses \u2014 Goldman's biggest cost by far, up 12% reflecting improved operating performance."
+      },
+      {
+        "name": "Transaction based",
+        "shortName": "Transaction-based",
+        "amountM": 1497,
+        "note": "Costs that rise and fall with trading and deal volume: brokerage, clearing and exchange fees \u2014 up 7% in a busy quarter."
+      },
+      {
+        "name": "Market development",
+        "compact": true,
+        "amountM": 153,
+        "note": "Marketing and developing new business \u2014 down 11% from a year ago."
+      },
+      {
+        "name": "Comms & technology",
+        "shortName": "Comms & technology",
+        "compact": true,
+        "amountM": 470,
+        "note": "Trading systems, market data and communications \u2014 up 1%."
+      },
+      {
+        "name": "Depreciation & amort.",
+        "shortName": "Depreciation & amort.",
+        "compact": true,
+        "amountM": 627,
+        "note": "Spreading the cost of offices, systems and equipment over their useful lives \u2014 down 35% as impairments on consolidated real-estate investments were significantly lower than a year ago."
+      },
+      {
+        "name": "Occupancy",
+        "compact": true,
+        "amountM": 247,
+        "note": "Rent and running costs for offices around the world \u2014 down 7%."
+      },
+      {
+        "name": "Professional fees",
+        "compact": true,
+        "amountM": 384,
+        "note": "Lawyers, accountants and outside advisers \u2014 essentially flat."
+      },
+      {
+        "name": "Other",
+        "compact": true,
+        "amountM": 695,
+        "note": "Other expenses \u2014 everything else, up 7%, including an incremental FDIC special assessment fee and $23M of net litigation and regulatory provisions."
+      }
+    ],
+    "opName": "Profit before tax",
+    "operatingIncomeM": 5237,
+    "otherIncomeM": 0,
+    "taxM": 1105,
+    "netIncomeM": 4132
+  },
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$14.2B",
+      "note": "+16% YoY"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$11.58",
+      "note": "+32% YoY"
+    },
+    {
+      "label": "Assets under supervision",
+      "value": "$2.85T",
+      "note": "record, at quarter-end"
+    },
+    {
+      "label": "Share buybacks",
+      "value": "$1.50B",
+      "note": "in the quarter"
+    }
+  ],
+  "follow100": [
+    {
+      "label": "Noninterest revenues",
+      "amount": 88.69
+    },
+    {
+      "label": "Net interest income",
+      "amount": 11.31
+    },
+    {
+      "label": "Credit-loss provision",
+      "amount": -2.24
+    },
+    {
+      "label": "Compensation & benefits",
+      "amount": -32.26
+    },
+    {
+      "label": "Transaction-based",
+      "amount": -10.53
+    },
+    {
+      "label": "Market development",
+      "amount": -1.08
+    },
+    {
+      "label": "Comms & technology",
+      "amount": -3.31
+    },
+    {
+      "label": "Depreciation & amort.",
+      "amount": -4.41
+    },
+    {
+      "label": "Occupancy",
+      "amount": -1.74
+    },
+    {
+      "label": "Professional fees",
+      "amount": -2.7
+    },
+    {
+      "label": "Other expenses",
+      "amount": -4.89
+    },
+    {
+      "label": "Tax",
+      "amount": -7.77
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 29.07
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+15%",
+      "statColor": "#3d7bc8",
+      "title": "Banking & Markets led",
+      "text": "Global Banking & Markets revenue rose 15% to $9.73B: investment banking fees up 32% to $2.08B on leveraged finance and completed mergers, FICC up 10% to $4.32B (including record financing revenue) and Equities up 10% to $3.31B."
+    },
+    {
+      "stat": "$2.85T",
+      "statColor": "#5b6b7c",
+      "title": "Wealth hit a record",
+      "text": "Asset & Wealth Management revenue rose 18% to $3.79B with record management and other fees of $2.45B, and assets under supervision rose $36B in the quarter to a record $2.85T. Platform Solutions grew 24% to $698M on higher credit card and deposit balances."
+    },
+    {
+      "stat": "$11.58",
+      "statColor": "#3e8e5a",
+      "title": "Costs grew slower than revenue",
+      "text": "Operating expenses rose just 3% to $8.66B, so the efficiency ratio improved to 60.9% from 68.7% a year ago. Net earnings rose 28% to $4.13B and diluted EPS to $11.58 from $8.79, a 14.8% annualized return on equity; Goldman bought back $1.50B of stock."
+    }
+  ],
+  "oneTimers": [
+    "The year-ago comparison carries Marcus portfolio effects: Q1 2023 private banking and lending included about $(470)M from a partial sale of the Marcus loans portfolio and transferring the rest to held for sale, while its credit-loss line was a $171M net benefit including an approximately $440M reserve reduction tied to that sale (partly offset by card/point-of-sale provisions and a provision on a term deposit with First Republic Bank) \u2014 versus a $318M provision this quarter.",
+    "Other expenses included an incremental FDIC special assessment fee (amount not disclosed in the release) and $23M of net litigation and regulatory provisions, versus $72M a year ago.",
+    "Depreciation and amortization fell 35% as impairments related to consolidated real-estate investments were significantly lower than a year ago.",
+    "Preferred stock dividends of $201M sit between net earnings ($4,132M) and the $3,931M applicable to common shareholders."
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312524095511/d817877dex991.htm"
+    },
+    {
+      "label": "Earnings results presentation, Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312524095511/d817877dex992.htm"
+    }
+  ]
+}

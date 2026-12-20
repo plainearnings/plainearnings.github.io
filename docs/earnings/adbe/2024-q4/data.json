@@ -1,0 +1,167 @@
+{
+  "company": "Adobe",
+  "flow": {
+    "costOfRevenueM": 616,
+    "costPlain": "Running Adobe's cloud services \u2014 data centers, customer support and the cost of delivering its software.",
+    "grossProfitM": 4990,
+    "netIncomeM": 1683,
+    "operatingIncomeM": 1957,
+    "opex": [
+      {
+        "amountM": 999,
+        "name": "Research & development",
+        "note": "Building Photoshop, Acrobat, Firefly AI and the rest of the product line."
+      },
+      {
+        "amountM": 1536,
+        "name": "Sales & marketing",
+        "note": "Sales teams, advertising and marketing \u2014 Adobe's biggest running cost."
+      },
+      {
+        "amountM": 456,
+        "name": "General & administrative",
+        "note": "Running the company day to day: finance, legal, HR, offices."
+      },
+      {
+        "amountM": 42,
+        "compact": true,
+        "name": "Amortization",
+        "note": "Spreading the cost of technology and customer relationships bought in past acquisitions."
+      }
+    ],
+    "otherIncomeM": 34,
+    "revenueM": 5606,
+    "taxM": 308
+  },
+  "follow100": [
+    {
+      "amount": 95.71,
+      "label": "Subscription"
+    },
+    {
+      "amount": 1.44,
+      "label": "Product"
+    },
+    {
+      "amount": 2.85,
+      "label": "Services & other"
+    },
+    {
+      "amount": -10.99,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -17.82,
+      "label": "R&D"
+    },
+    {
+      "amount": -27.4,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -8.13,
+      "label": "G&A"
+    },
+    {
+      "amount": -0.75,
+      "label": "Amortization"
+    },
+    {
+      "amount": 0.61,
+      "label": "Other income"
+    },
+    {
+      "amount": -5.5,
+      "label": "Tax"
+    },
+    {
+      "amount": 30.02,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Adobe keeps about $30.02 of every $100 \u2014 and note that sales & marketing ($27.40) still costs it more per $100 than research & development ($17.82). Rows may not add exactly due to rounding.",
+  "footerNote": "Revenue is split by type, not by customer group.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+11% YoY \u2014 a record fourth quarter",
+      "value": "$5.6B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $4.81 non-GAAP",
+      "value": "$3.79"
+    },
+    {
+      "label": "Remaining performance obligations",
+      "note": "work customers have committed to; +16% YoY",
+      "value": "$19.96B"
+    },
+    {
+      "label": "Operating cash flow",
+      "note": "a record $2.92B for a quarter",
+      "value": "$2.9B"
+    }
+  ],
+  "oneTimers": [
+    "GAAP operating expenses include $100M of lease-related asset impairments and other charges tied to optimizing Adobe's leased facilities, which Adobe excludes from its non-GAAP results.",
+    "Adobe's non-GAAP net income of $2,132M (EPS $4.81) mainly excludes $455M of stock-based and deferred compensation, $84M of intangible amortization and the $100M lease-related charges \u2014 most of the gap to GAAP is paying employees in shares."
+  ],
+  "otherDetail": "Non-operating items added $34M: $70M of other income and $14M of investment gains, less $50M of interest expense.",
+  "periodEnd": "2024-11-29",
+  "pngFooterNote": "Revenue is split by type, not by customer group.",
+  "quarterLabel": "Q4 FY24",
+  "quarterSlug": "2024-q4",
+  "reportedDate": "2024-12-11",
+  "revenueYoY": "+11%",
+  "segments": [
+    {
+      "amountM": 5365,
+      "name": "Subscription",
+      "note": "Creative Cloud, Document Cloud and Experience Cloud subscriptions \u2014 96 cents of every revenue dollar. By segment, Digital Media paid $4.15B (+12%) and Digital Experience $1.40B (+10%).",
+      "yoy": "+13%"
+    },
+    {
+      "amountM": 81,
+      "name": "Product",
+      "note": "One-time software licenses \u2014 a small legacy line from before Adobe moved to subscriptions.",
+      "shortName": "Product",
+      "yoy": "-29%"
+    },
+    {
+      "amountM": 160,
+      "name": "Services and other",
+      "note": "Consulting, training and support services sold alongside the software.",
+      "shortName": "Services & other",
+      "yoy": "-6%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000250/adbeex991q424.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$5.61B",
+      "statColor": "#3e8e5a",
+      "text": "Revenue hit a fourth-quarter record of $5,606M, up 11% as reported and in constant currency, closing fiscal 2024 at $21.51B. GAAP net income was $1,683M, and Adobe targeted fiscal 2025 revenue of $23.30B\u2013$23.55B.",
+      "title": "A record quarter closes fiscal 2024"
+    },
+    {
+      "stat": "$17.33B",
+      "statColor": "#3d7bc8",
+      "text": "Subscription revenue grew 13% to $5.37B. Digital Media revenue rose 12% to $4.15B, with Digital Media ARR exiting the quarter at $17.33B after $578M of net new ARR; Digital Experience revenue rose 10% to $1.40B.",
+      "title": "Subscriptions keep compounding"
+    },
+    {
+      "stat": "$19.96B",
+      "statColor": "#5b6b7c",
+      "text": "Remaining performance obligations \u2014 work customers have already committed to \u2014 reached a record $19.96B, up 16% year over year. Operating cash flow was a record $2.92B, and Adobe repurchased about 4.6 million shares in the quarter.",
+      "title": "A record committed backlog"
+    }
+  ],
+  "ticker": "ADBE",
+  "verdict": "Adobe closed fiscal 2024 with record fourth-quarter revenue of $5.61B, up 11%, as subscription revenue grew 13% and remaining performance obligations rose 16% to $19.96B."
+}
