@@ -1,6 +1,6 @@
 {
   "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Variant names for the same company (Fireworks/Fireworks AI, Parallel/Parallel Web Systems, Higgsfield/Higgsfield AI, Saronic/Saronic Technologies) are merged via ALIASES in merge_startups.py (Dec 14, 2026); the long slugs serve redirect stubs. Raw collections live in startups-data/.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "startups": [
     {
       "name": "Anthropic",
@@ -424,7 +424,9 @@
       "blurb": "A generative media infrastructure platform.",
       "blurbShort": "A generative media infrastructure platform.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Acquired Stencil Labs, maker of the open-source omp coding agent, announced Dec 17, 2026 (terms undisclosed); fal plans to run omp under fal Agent and fal Worlds while keeping the standalone CLI independent (company announcement via Dealroom)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -3363,7 +3365,7 @@
       "blurbShort": "AI agents that investigate and respond to security alerts for security operations teams.",
       "story": null,
       "facts": [
-        "Ranked #5 in Security at a $700M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Founded 2024 by Cybereason's founders (Boston); $36M seed + $130M Series A (Dec 2025, Index), $166M total."
+        "Ranked #5 in Security at a $700M valuation. Named in a full reconstruction of The Information's 50 Most Promising Startups of 2026 (Ashok Mehan, ashokmehan.com, read Dec 13, 2026), which reproduces the list's categories, ranks and pre-money valuations and matches all 34 previously verified names. Founded 2024 by Cybereason's founders (Boston); $36M seed + $130M Series A (Dec 2025, Index), $166M total. Independently corroborated: a Dec 2026 security-industry roundup (Jonathan Rees on LinkedIn) reports 7AI says it was named to The Information 50's 2026 list."
       ],
       "lists": [
         {
@@ -4204,7 +4206,7 @@
       "blurbShort": "Hosts browsers for AI agents so they can operate on the web.",
       "story": null,
       "facts": [
-        "Kernel's LinkedIn page states it was named one of The Information's 50 most promising startups of 2026 in AI infrastructure; Adamo also names it in his agent-infrastructure discussion."
+        "Kernel's LinkedIn page states it was named one of The Information's 50 most promising startups of 2026 in AI infrastructure; Adamo also names it in his agent-infrastructure discussion. Raised a $60M Series B at a $600M valuation, announced Dec 1, 2026, led by Lightspeed Venture Partners — total funding $82M (company announcement via Business Wire)."
       ],
       "lists": [
         {
