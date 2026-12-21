@@ -1,0 +1,203 @@
+{
+  "company": "Goldman Sachs",
+  "flow": {
+    "costName": "Provision for credit losses",
+    "costOfRevenueM": 577,
+    "costPlain": "Money set aside for loans expected to go bad \u2014 this quarter net provisions on both the credit card portfolio (net charge-offs and seasonal growth, partly offset by a $160M reserve reduction on transferring the General Motors card portfolio to held for sale) and wholesale loans (impairments); a year ago it was $972M.",
+    "grossName": "Revenue after credit costs",
+    "grossNote": "after credit costs",
+    "grossProfitM": 10741,
+    "netIncomeM": 2008,
+    "opName": "Profit before tax",
+    "operatingIncomeM": 2254,
+    "opex": [
+      {
+        "amountM": 3602,
+        "name": "Compensation and benefits",
+        "note": "Pay and bonuses \u2014 Goldman's biggest cost by far, down 4% from a year ago."
+      },
+      {
+        "amountM": 1456,
+        "name": "Transaction based",
+        "note": "Costs that rise and fall with trading and deal volume: brokerage, clearing and exchange fees \u2014 up 2%.",
+        "shortName": "Transaction-based"
+      },
+      {
+        "amountM": 175,
+        "compact": true,
+        "name": "Market development",
+        "note": "Marketing and developing new business \u2014 down 19% from a year ago."
+      },
+      {
+        "amountM": 503,
+        "compact": true,
+        "name": "Comms & technology",
+        "note": "Trading systems, market data and communications \u2014 up 5%.",
+        "shortName": "Comms & technology"
+      },
+      {
+        "amountM": 780,
+        "compact": true,
+        "name": "Depreciation & amort.",
+        "note": "Spreading the cost of offices, systems and equipment over their useful lives \u2014 up 7%.",
+        "shortName": "Depreciation & amort."
+      },
+      {
+        "amountM": 268,
+        "compact": true,
+        "name": "Occupancy",
+        "note": "Rent and running costs for offices around the world \u2014 up 3%."
+      },
+      {
+        "amountM": 471,
+        "compact": true,
+        "name": "Professional fees",
+        "note": "Lawyers, accountants and outside advisers \u2014 down 5%."
+      },
+      {
+        "amountM": 1232,
+        "compact": true,
+        "name": "Other",
+        "note": "Other expenses \u2014 everything else, up 73%, including the $529M FDIC special assessment fee and $9M of net litigation and regulatory provisions."
+      }
+    ],
+    "otherIncomeM": 0,
+    "revenueM": 11318,
+    "taxM": 246
+  },
+  "follow100": [
+    {
+      "amount": 88.17,
+      "label": "Noninterest revenues"
+    },
+    {
+      "amount": 11.83,
+      "label": "Net interest income"
+    },
+    {
+      "amount": -5.1,
+      "label": "Credit-loss provision"
+    },
+    {
+      "amount": -31.83,
+      "label": "Compensation & benefits"
+    },
+    {
+      "amount": -12.86,
+      "label": "Transaction-based"
+    },
+    {
+      "amount": -1.55,
+      "label": "Market development"
+    },
+    {
+      "amount": -4.44,
+      "label": "Comms & technology"
+    },
+    {
+      "amount": -6.89,
+      "label": "Depreciation & amort."
+    },
+    {
+      "amount": -2.37,
+      "label": "Occupancy"
+    },
+    {
+      "amount": -4.16,
+      "label": "Professional fees"
+    },
+    {
+      "amount": -10.89,
+      "label": "Other expenses"
+    },
+    {
+      "amount": -2.17,
+      "label": "Tax"
+    },
+    {
+      "amount": 17.74,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "Banks don't report gross profit; this chart follows Goldman Sachs' own structure \u2014 revenue, less credit costs, less running costs. By business: Global Banking & Markets $6.35B (-3%), Asset & Wealth Management $4.39B (+23%), Platform Solutions $577M (+12%).",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+7% YoY",
+      "value": "$11.3B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "+65% YoY",
+      "value": "$5.48"
+    },
+    {
+      "label": "Assets under supervision",
+      "note": "record, at quarter-end",
+      "value": "$2.81T"
+    },
+    {
+      "label": "Share buybacks",
+      "note": "in the quarter",
+      "value": "$1.00B"
+    }
+  ],
+  "oneTimers": [
+    "Other expenses included the $529M FDIC special assessment fee, the main reason operating expenses rose 5% year over year, plus $9M of net litigation and regulatory provisions, versus $169M a year ago.",
+    "Asset & Wealth Management's Equity investments revenue included a $349M gain related to the sale of Personal Financial Management, partly offset by significantly lower net gains from real estate investments.",
+    "The $577M credit-loss provision was partly offset by a $160M reserve reduction related to transferring the General Motors card portfolio to held for sale; Consumer platforms revenue also absorbed mark-downs on the GreenSky held-for-sale loan portfolio (amount not disclosed in the release).",
+    "Preferred stock dividends of $141M sit between net earnings ($2,008M) and the $1,867M applicable to common shareholders."
+  ],
+  "periodEnd": "2023-12-31",
+  "pngFooterNote": "By business: Banking & Markets $6.4B; Wealth $4.4B.",
+  "quarterLabel": "Q4 2023",
+  "quarterSlug": "2023-q4",
+  "reportedDate": "2024-01-16",
+  "revenueYoY": "+7%",
+  "segments": [
+    {
+      "amountM": 9979,
+      "name": "Noninterest revenues",
+      "note": "Fees and trading: Global Banking & Markets brought in $6.35B (-3%), Asset & Wealth Management $4.39B (+23%) and Platform Solutions $577M (+12%).",
+      "yoy": "+17%"
+    },
+    {
+      "amountM": 1339,
+      "name": "Net interest income",
+      "note": "Interest earned on loans and investments, minus interest paid \u2014 down as interest expense rose 66%, faster than interest income's 49% rise.",
+      "yoy": "-35%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312524008077/d615098dex991.htm"
+    },
+    {
+      "label": "Earnings results presentation, Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312524008077/d615098dex992.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+23%",
+      "statColor": "#3d7bc8",
+      "text": "Asset & Wealth Management revenue rose 23% to $4.39B on significantly higher Equity investments ($838M, including a $349M gain on selling Personal Financial Management) and Debt investments, plus higher management fees of $2.45B; assets under supervision ended the year at a record $2.81T. Platform Solutions grew 12% to $577M on higher credit card balances.",
+      "title": "Wealth carried the quarter"
+    },
+    {
+      "stat": "-3%",
+      "statColor": "#5b6b7c",
+      "text": "Global Banking & Markets revenue fell 3% to $6.35B: investment banking fees down 12% to $1.65B on weaker advisory volumes and FICC down 24% to $2.03B, partly offset by Equities up 26% to $2.61B on stronger derivatives and prime financing.",
+      "title": "Banking & Markets dipped"
+    },
+    {
+      "stat": "$5.48",
+      "statColor": "#3e8e5a",
+      "text": "Operating expenses rose 5% to $8.49B, mainly the $529M FDIC special assessment, but a smaller credit-loss provision ($577M vs $972M a year ago) helped net earnings rise 51% to $2.01B and diluted EPS to $5.48 from $3.32, a 7.1% annualized return on equity; Goldman bought back $1.00B of stock.",
+      "title": "Profit jumped despite the FDIC fee"
+    }
+  ],
+  "ticker": "GS",
+  "verdict": "Goldman's revenue rose 7% to $11.3B as a 23% jump in Asset & Wealth Management outweighed a 3% dip in Global Banking & Markets, and net earnings rose 51% to $2.0B even after a $529M FDIC special assessment fee."
+}

@@ -1,0 +1,159 @@
+{
+  "company": "Intuit",
+  "flow": {
+    "costOfRevenueM": 1067,
+    "costPlain": "Running Intuit's cloud services and customer support ($1,014M), product costs ($17M), and amortization of acquired technology ($36M).",
+    "grossProfitM": 5670,
+    "netIncomeM": 2389,
+    "operatingIncomeM": 3105,
+    "opex": [
+      {
+        "amountM": 1419,
+        "name": "Selling and marketing",
+        "note": "Selling QuickBooks, TurboTax, Credit Karma and Mailchimp \u2014 up from $1,203M a year ago."
+      },
+      {
+        "amountM": 671,
+        "name": "Research & development",
+        "note": "Building QuickBooks, TurboTax, Credit Karma and Mailchimp, including Intuit's AI-driven expert platform."
+      },
+      {
+        "amountM": 355,
+        "name": "General and administrative",
+        "note": "Running the company day to day."
+      },
+      {
+        "amountM": 120,
+        "compact": true,
+        "name": "Amortization",
+        "note": "Spreading the cost of customer relationships and other assets from acquisitions like Mailchimp and Credit Karma."
+      }
+    ],
+    "otherIncomeM": -33,
+    "revenueM": 6737,
+    "taxM": 683
+  },
+  "follow100": [
+    {
+      "amount": 35.43,
+      "label": "Global Business Solutions"
+    },
+    {
+      "amount": 64.57,
+      "label": "Consumer"
+    },
+    {
+      "amount": -15.84,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -21.06,
+      "label": "Selling & marketing"
+    },
+    {
+      "amount": -9.96,
+      "label": "R&D"
+    },
+    {
+      "amount": -5.27,
+      "label": "G&A"
+    },
+    {
+      "amount": -1.78,
+      "label": "Amortization"
+    },
+    {
+      "amount": -0.49,
+      "label": "Other expense"
+    },
+    {
+      "amount": -10.14,
+      "label": "Tax"
+    },
+    {
+      "amount": 35.46,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "In tax season, Intuit kept $35.46 of every $100 of revenue as GAAP profit. Rows may not add exactly due to rounding.",
+  "footerNote": "Cost combines Intuit's three reported cost-of-revenue lines. Consumer combines Consumer Group, Credit Karma and ProTax, matching Intuit's segment structure from August 1, 2025; as originally reported, they were separate segments. Global Business Solutions was renamed from Small Business & Self-Employed in August 2024. Segment revenue is as reported in the Q3 FY24 Form 10-Q segment note.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+12% YoY",
+      "value": "$6.7B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $9.88 non-GAAP",
+      "value": "$8.42"
+    },
+    {
+      "label": "Global Business Solutions",
+      "note": "+18% YoY; online ecosystem +19%",
+      "value": "$2.4B"
+    },
+    {
+      "label": "Credit Karma",
+      "note": "+8% YoY \u2014 Credit Karma Money, credit cards, auto insurance and personal loans",
+      "value": "$443M"
+    }
+  ],
+  "oneTimers": [
+    "Non-GAAP figures strip out $451M of share-based compensation, $156M of acquisition amortization ($36M in cost of revenue and $120M in operating expenses), a $9M loss on disposal of a business and a $1M net loss on debt securities and other investments: non-GAAP operating income was $3,712M versus $3,105M GAAP, and non-GAAP EPS was $9.88 versus $8.42 GAAP.",
+    "Intuit recognized $40M of excess tax benefits on share-based compensation in the quarter, bringing its effective tax rate to about 22%; excluding discrete tax items, the rate was about 24%."
+  ],
+  "otherDetail": "Interest and other income of $27M, partly offset by $60M of interest expense, subtracted $33M.",
+  "periodEnd": "2024-04-30",
+  "pngFooterNote": "Cost combines Intuit's three cost-of-revenue lines.",
+  "quarterLabel": "Q3 FY24",
+  "quarterSlug": "2024-q3",
+  "reportedDate": "2024-05-23",
+  "revenueYoY": "+12%",
+  "segments": [
+    {
+      "amountM": 2387,
+      "name": "Global Business Solutions",
+      "note": "QuickBooks and Mailchimp for small and mid-sized businesses, reported this quarter as Small Business & Self-Employed. The online ecosystem brought in $1,754M (+19%) \u2014 QuickBooks Online accounting up 19% on customer growth, higher prices and mix, Online Services up 20% on payments, payroll and Mailchimp \u2014 while the desktop ecosystem brought in $633M.",
+      "yoy": "+18%"
+    },
+    {
+      "amountM": 4350,
+      "name": "Consumer",
+      "note": "TurboTax through the Consumer Group ($3,653M, +9% in tax season), Credit Karma ($443M, +8% on Credit Karma Money, credit cards, auto insurance and personal loans) and ProTax for professional preparers ($254M, +3%).",
+      "yoy": "+9%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000024/fy24q3earningspressrelease.htm"
+    },
+    {
+      "label": "Form 10-Q for Q3 FY24 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000026/intu-20240430.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+12%",
+      "statColor": "#3e8e5a",
+      "text": "Revenue rose 12% to $6,737M in tax season. Consumer revenue grew 9% to $4,350M, led by TurboTax at $3,653M, while Global Business Solutions grew 18% to $2,387M with the online ecosystem up 19% to $1,754M, and Credit Karma grew 8% to $443M.",
+      "title": "Tax season and QuickBooks drove growth"
+    },
+    {
+      "stat": "$2.4B",
+      "statColor": "#5b6b7c",
+      "text": "GAAP operating income rose 12% to $3,105M and net income rose to $2,389M, or $8.42 per share, up 14% \u2014 Intuit kept $35.46 of every $100 of revenue as profit. Excluding share-based compensation and acquisition amortization, non-GAAP operating income was $3,712M and non-GAAP EPS was $9.88.",
+      "title": "Most of the tax-season revenue became profit"
+    },
+    {
+      "stat": "~13%",
+      "statColor": "#3d7bc8",
+      "text": "Intuit raised its full-year guidance, now expecting fiscal 2024 revenue of $16.164B to $16.200B, growth of about 13%, and GAAP EPS of $10.78 to $10.83, up from previous guidance for 11% to 12% revenue growth.",
+      "title": "Full-year guidance raised"
+    }
+  ],
+  "ticker": "INTU",
+  "verdict": "Intuit grew revenue 12% to $6.7B in tax season as TurboTax and QuickBooks grew, keeping $2.4B as GAAP profit, or $8.42 per share, and raised its full-year guidance."
+}
