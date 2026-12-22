@@ -1,6 +1,6 @@
 {
   "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Variant names for the same company (Fireworks/Fireworks AI, Parallel/Parallel Web Systems, Higgsfield/Higgsfield AI, Saronic/Saronic Technologies) are merged via ALIASES in merge_startups.py (Dec 14, 2026); the long slugs serve redirect stubs. Raw collections live in startups-data/.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "startups": [
     {
       "name": "Anthropic",
@@ -368,7 +368,9 @@
       "blurb": "A digital biology company intended to redefine drug discovery with the power of artificial intelligence.",
       "blurbShort": "A digital biology company intended to redefine drug discovery with the power of artificial intelligence.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Raised a $5B Series C announced Nov 17, 2026, co-led by Greenoaks and Sequoia Capital with Andreessen Horowitz joining and Alphabet continuing to invest; valuation not disclosed by the company (company announcement)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -1106,7 +1108,9 @@
       "blurb": "Developer of AI infrastructure and cloud computing platforms intended to support artificial intelligence workloads.",
       "blurbShort": "Developer of AI infrastructure and cloud computing platforms intended to support artificial intelligence workloads.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Filed a public Form S-1 for a NYSE listing (proposed ticker NSCL) on Sep 18, 2026, amended Nov 12, 2026; Bloomberg reported Dec 3, 2026 that the IPO was pushed into 2027, with March the likeliest window."
+      ],
       "lists": [
         {
           "id": "ai100",
