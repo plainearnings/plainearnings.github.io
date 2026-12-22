@@ -1,0 +1,169 @@
+{
+  "company": "PayPal",
+  "flow": {
+    "costName": "Transaction costs & losses",
+    "costOfRevenueM": 4354,
+    "costPlain": "What each payment costs PayPal to run: $3,958M of transaction expense (card-network and processing fees) plus $396M of transaction and credit losses on its loans.",
+    "grossName": "Transaction margin",
+    "grossNote": "transaction margin",
+    "grossProfitM": 3672,
+    "netIncomeM": 1402,
+    "operatingIncomeM": 1728,
+    "opex": [
+      {
+        "amountM": 465,
+        "name": "Customer support & operations",
+        "note": "Support staff and the cost of running payment operations \u2014 down from $541M a year earlier.",
+        "compact": true
+      },
+      {
+        "amountM": 466,
+        "name": "Sales & marketing",
+        "note": "Marketing, and winning merchants and users \u2014 down from $524M a year earlier."
+      },
+      {
+        "amountM": 770,
+        "name": "Technology & development",
+        "note": "Building and running the PayPal and Venmo platforms \u2014 down from $822M a year earlier."
+      },
+      {
+        "amountM": 554,
+        "name": "G&A",
+        "note": "Running the company: finance, legal, risk and offices \u2014 up from $515M a year earlier."
+      },
+      {
+        "amountM": -311,
+        "name": "Restructuring credit",
+        "note": "A $311M net credit, not a cost: the gain on selling Happy Returns (a $339M pre-tax gain, net of transaction costs) outweighed restructuring charges \u2014 versus a $25M charge a year earlier.",
+        "compact": true
+      }
+    ],
+    "otherIncomeM": 65,
+    "revenueM": 8026,
+    "taxM": 391
+  },
+  "follow100": [
+    {
+      "amount": 90.7,
+      "label": "Transaction revenues"
+    },
+    {
+      "amount": 9.3,
+      "label": "Other value-added services"
+    },
+    {
+      "amount": -54.25,
+      "label": "Transaction costs & losses"
+    },
+    {
+      "amount": -5.79,
+      "label": "Customer support & ops"
+    },
+    {
+      "amount": -5.81,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -9.59,
+      "label": "Technology & development"
+    },
+    {
+      "amount": -6.9,
+      "label": "G&A"
+    },
+    {
+      "amount": 3.88,
+      "label": "Restructuring credit"
+    },
+    {
+      "amount": 0.81,
+      "label": "Other income"
+    },
+    {
+      "amount": -4.87,
+      "label": "Tax"
+    },
+    {
+      "amount": 17.5,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference.",
+  "footerNote": "Transaction margin is revenue after transaction expense and credit losses.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+9% YoY",
+      "value": "$8.0B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $1.48 non-GAAP",
+      "value": "$1.29"
+    },
+    {
+      "label": "Total payment volume",
+      "note": "+15% YoY",
+      "value": "$410B"
+    },
+    {
+      "label": "Active accounts",
+      "note": "-2% YoY",
+      "value": "426M"
+    }
+  ],
+  "oneTimers": [
+    "GAAP EPS included about a $0.25 positive impact from the gain on the sale of Happy Returns \u2014 a $339M pre-tax gain, net of transaction costs \u2014 which turned restructuring and other into a $311M net credit, versus a $25M charge a year earlier.",
+    "GAAP EPS included about a $0.01 negative impact from PayPal's strategic investment portfolio (a $4M net loss in the quarter), versus about a $0.11 negative impact a year earlier."
+  ],
+  "otherDetail": "Other income (expense), net was +$65M, including a $4M net loss on PayPal's strategic investments.",
+  "periodEnd": "2023-12-31",
+  "pngFooterNote": "Transaction margin = revenue after transaction costs.",
+  "quarterLabel": "Q4 2023",
+  "quarterSlug": "2023-q4",
+  "reportedDate": "2024-02-07",
+  "revenueYoY": "+9%",
+  "segments": [
+    {
+      "amountM": 7283,
+      "name": "Transaction revenues",
+      "note": "The cut PayPal takes on every payment it processes \u2014 $409.8B of payment volume flowed through in the quarter, up 15%, across 6.8 billion transactions.",
+      "yoy": "+9%"
+    },
+    {
+      "amountM": 743,
+      "name": "Revenues from other value added services",
+      "note": "Interest on customer balances, partner fees and other services around the core payment.",
+      "shortName": "Other value-added services",
+      "yoy": "+9%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391724000022/q423paypalearningsreleas.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$410B",
+      "statColor": "#3d7bc8",
+      "text": "Total payment volume rose 15% to $409.8B and payment transactions rose 13% to 6.8 billion, while active accounts slipped 2% to 426 million \u2014 each account transacted more, with transactions per active account up 14% to 58.7.",
+      "title": "More volume, fewer accounts"
+    },
+    {
+      "stat": "$3.7B",
+      "statColor": "#5b6b7c",
+      "text": "Revenue grew 9% to $8.0B, but transaction margin dollars were flat at $3.7B as transaction expense climbed faster \u2014 the profit growth came from cost cuts below that line, not from the core margin.",
+      "title": "Margin dollars stayed flat"
+    },
+    {
+      "stat": "$1.29",
+      "statColor": "#3e8e5a",
+      "text": "Net income rose 52% to $1.4B and GAAP EPS rose 61% to $1.29 (non-GAAP $1.48, up 19%), helped by about $0.25 from the Happy Returns sale gain and buybacks of $0.6B in the quarter.",
+      "title": "A sale gain flattered the bottom line"
+    }
+  ],
+  "ticker": "PYPL",
+  "verdict": "PayPal's revenue grew 9% to $8.0B while transaction margin stayed flat at $3.7B, but cost cuts plus a $311M restructuring credit from the Happy Returns sale lifted operating income 39% to $1.7B and net income 52% to $1.4B."
+}
