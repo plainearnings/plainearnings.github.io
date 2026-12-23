@@ -1,6 +1,6 @@
 {
   "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Variant names for the same company (Fireworks/Fireworks AI, Parallel/Parallel Web Systems, Higgsfield/Higgsfield AI, Saronic/Saronic Technologies) are merged via ALIASES in merge_startups.py (Dec 14, 2026); the long slugs serve redirect stubs. Raw collections live in startups-data/.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "startups": [
     {
       "name": "Anthropic",
@@ -1346,7 +1346,9 @@
       "blurb": "A sovereign enterprise AI platform.",
       "blurbShort": "A sovereign enterprise AI platform.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Completed its business combination with Germany's Aleph Alpha on Dec 23, 2026 after regulatory approvals; the combined company operates under the Cohere brand, anchored in Canada and Germany (company announcement; terms undisclosed)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -1892,7 +1894,9 @@
       "blurb": "A self-improving software development platform.",
       "blurbShort": "A self-improving software development platform.",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Acquired AutoComputer (post-training and evaluation infrastructure) on Dec 21, 2026 and Composite (browser computer-use agents) on Dec 23, 2026, terms undisclosed for both (company announcements)."
+      ],
       "lists": [
         {
           "id": "ai100",
@@ -4609,7 +4613,7 @@
       "blurbShort": "San Francisco startup using 3D printing to manufacture natural gas turbines.",
       "story": null,
       "facts": [
-        "Named in Fortune-derived coverage as one of the three energy technology companies on the 2026 list, alongside Voya Energy and Critical Loop."
+        "Ranked #4 in Deep Tech at a ~$500M valuation (Ashok Mehan's reconstruction of The Information's 50 Most Promising Startups of 2026). Independently corroborated: investor Greylock named Parallax among its portfolio companies on the 2026 list (Nov 11, 2026). $117M raised to date for data-center gas turbines, including a $42M seed and $75M Series A."
       ],
       "lists": [
         {
