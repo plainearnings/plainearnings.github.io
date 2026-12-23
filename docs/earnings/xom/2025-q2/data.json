@@ -1,0 +1,206 @@
+{
+  "ticker": "XOM",
+  "company": "Exxon Mobil",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "periodEnd": "2025-06-30",
+  "reportedDate": "2025-08-01",
+  "verdict": "ExxonMobil's profit fell 23% to $7.1 billion from a year ago as weaker crude prices cut Upstream earnings and chemical margins softened, even as production hit its highest second-quarter level since the Exxon-Mobil merger and refining earnings rose.",
+  "revenueYoY": "-12%",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "-12%",
+      "note": "Sales and other operating revenue of $79.5B, down from $90.0B a year ago; total revenue including other income was $81.5B"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "value": "$1.64",
+      "note": "Down from $2.14 a year ago; earnings excluding identified items were also $1.64, as there were no identified items"
+    },
+    {
+      "label": "Upstream earnings",
+      "value": "$5.4B",
+      "note": "Oil and gas production earnings (GAAP), down from $7.1B a year ago even as production rose to 4,630 thousand oil-equivalent barrels a day, with record Permian output of 1.6 million barrels a day"
+    },
+    {
+      "label": "Free cash flow",
+      "value": "$5.4B",
+      "note": "Cash flow from operations was $11.5B; $9.2B was returned to shareholders in dividends and buybacks"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Upstream",
+      "amountM": 9225,
+      "yoy": "-8%",
+      "note": "Oil and gas production \u2014 crude and gas sold to outside buyers. Most output goes to ExxonMobil's own refineries, so earnings are the better gauge: $5.4B, down from $7.1B a year ago on weaker crude prices, even as production reached 4,630 thousand oil-equivalent barrels a day."
+    },
+    {
+      "name": "Energy Products",
+      "amountM": 59989,
+      "yoy": "-14%",
+      "note": "Refining and fuels \u2014 gasoline, diesel and jet fuel sold worldwide, by far the largest sales line. Earnings rose to $1.4B from $946M a year ago on stronger refining margins and higher volumes."
+    },
+    {
+      "name": "Chemical Products",
+      "amountM": 5670,
+      "yoy": "-3%",
+      "compact": true,
+      "note": "Basic chemicals and plastics that go into packaging, cars and everyday goods. Earnings fell to $293M from $779M a year ago on weaker chemical margins."
+    },
+    {
+      "name": "Specialty Products",
+      "amountM": 4572,
+      "yoy": "-2%",
+      "compact": true,
+      "note": "Higher-value products \u2014 lubricants, basestocks and specialty fluids. Earnings were $780M, up from $751M a year ago, with record high-value product sales volumes."
+    },
+    {
+      "name": "Other",
+      "amountM": 21,
+      "yoy": "\u2014",
+      "note": "Sales and other operating revenue in Corporate and Financing that is not part of a reportable segment \u2014 the small remainder so the segments add up to the company total."
+    }
+  ],
+  "flow": {
+    "revenueM": 79477,
+    "costOfRevenueM": 55429,
+    "grossProfitM": 24048,
+    "opex": [
+      {
+        "name": "Selling, general and administrative expenses",
+        "amountM": 2528,
+        "note": "Sales teams, offices and running the company."
+      },
+      {
+        "name": "Depreciation and depletion",
+        "amountM": 6101,
+        "note": "The cost of wells, refineries and plants wearing out over time, including impairments."
+      },
+      {
+        "name": "Other taxes and duties",
+        "amountM": 6257,
+        "note": "Taxes and duties on products and operations \u2014 separate from income tax."
+      },
+      {
+        "name": "Exploration expenses",
+        "amountM": 251,
+        "note": "Searching for new oil and gas, including dry holes."
+      },
+      {
+        "name": "Interest expense",
+        "amountM": 145,
+        "note": "The cost of borrowing money."
+      },
+      {
+        "name": "Non-service pension and postretirement benefit expense",
+        "amountM": 90,
+        "note": "Pension and retiree-benefit costs outside service cost."
+      }
+    ],
+    "operatingIncomeM": 8676,
+    "otherIncomeM": 1757,
+    "taxM": 3351,
+    "netIncomeM": 7082
+  },
+  "otherDetail": "Income from equity affiliates of $1,462M plus other income of $567M, less the $272M of net income attributable to noncontrolling interests \u2014 outside partners' shares of joint ventures \u2014 leaving $1,757M.",
+  "footerNote": "Revenue is sales and other operating revenue; equity and other income are shown as other income in the flow. Cost of revenue is crude oil and product purchases ($45,327M) plus production and manufacturing expenses ($10,102M).",
+  "pngFooterNote": "Sales revenue only; equity/other income shown separately.",
+  "follow100Note": "Rows may not add exactly due to rounding.",
+  "takeaways": [
+    {
+      "stat": "4,630",
+      "statColor": "#3d7bc8",
+      "title": "Highest second-quarter output in 25+ years",
+      "text": "Production reached 4,630 thousand oil-equivalent barrels a day \u2014 the highest second-quarter output since the Exxon and Mobil merger more than 25 years ago \u2014 including record Permian production of 1.6 million barrels a day. Yet Upstream earnings still fell to $5.4B from $7.1B a year ago as crude prices weakened."
+    },
+    {
+      "stat": "$1.4B",
+      "statColor": "#3e8e5a",
+      "title": "Refining offset weaker chemicals",
+      "text": "Energy Products earned $1.4B, up from $946M a year ago, as stronger industry refining margins and higher volumes from lower scheduled maintenance lifted results. Chemical Products went the other way, earning $293M versus $779M a year ago on weaker margins."
+    },
+    {
+      "stat": "$9.2B",
+      "statColor": "#5b6b7c",
+      "title": "More returned than earned",
+      "text": "ExxonMobil returned $9.2B to shareholders in the quarter \u2014 $4.3B of dividends and $5.0B of share repurchases \u2014 more than its $7.1B of earnings, funded by $11.5B of cash flow from operations. It declared a third-quarter dividend of $0.99 a share, payable September 10, 2025."
+    }
+  ],
+  "oneTimers": [
+    "No identified items this quarter: GAAP earnings and earnings excluding identified items were both $7,082M, or $1.64 a share."
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408825000040/livef8k2q25991.htm"
+    },
+    {
+      "label": "Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408825000042/xom-20250630.htm"
+    }
+  ],
+  "follow100": [
+    {
+      "label": "Upstream",
+      "amount": 11.61
+    },
+    {
+      "label": "Energy Products",
+      "amount": 75.48
+    },
+    {
+      "label": "Chemical Products",
+      "amount": 7.13
+    },
+    {
+      "label": "Specialty Products",
+      "amount": 5.75
+    },
+    {
+      "label": "Other",
+      "amount": 0.03
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -69.74
+    },
+    {
+      "label": "SG&A",
+      "amount": -3.18
+    },
+    {
+      "label": "Depreciation & depletion",
+      "amount": -7.68
+    },
+    {
+      "label": "Other taxes & duties",
+      "amount": -7.87
+    },
+    {
+      "label": "Exploration",
+      "amount": -0.32
+    },
+    {
+      "label": "Interest",
+      "amount": -0.18
+    },
+    {
+      "label": "Pension",
+      "amount": -0.11
+    },
+    {
+      "label": "Other income",
+      "amount": 2.21
+    },
+    {
+      "label": "Tax",
+      "amount": -4.22
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 8.91
+    }
+  ]
+}

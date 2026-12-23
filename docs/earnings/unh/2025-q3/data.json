@@ -1,0 +1,155 @@
+{
+  "company": "UnitedHealth Group",
+  "flow": {
+    "costOfRevenueM": 92524,
+    "grossProfitM": 20637,
+    "netIncomeM": 2543,
+    "operatingIncomeM": 4315,
+    "opex": [
+      {
+        "amountM": 15223,
+        "name": "Operating costs",
+        "note": "The day-to-day cost of running the company \u2014 people, technology and offices. At 13.5% of revenue (the operating cost ratio, up from 13.2% a year ago), it reflects investments to support future growth."
+      },
+      {
+        "amountM": 1099,
+        "name": "Depreciation and amortization",
+        "note": "A non-cash charge spreading the cost of buildings, equipment, software and acquired businesses over their useful lives."
+      }
+    ],
+    "otherIncomeM": -1086,
+    "revenueM": 113161,
+    "taxM": 686
+  },
+  "follow100Note": "Rows may not add exactly due to rounding.",
+  "footerNote": "Net earnings of $2,543M include $195M belonging to noncontrolling interests; $2,348M is attributable to common shareholders \u2014 $2.59 per share. Cost of revenue is medical costs ($79,958M) plus cost of products sold ($12,566M).",
+  "pngFooterNote": "Net earnings include $195M for noncontrolling interests.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "$113.2B in revenue, vs $100.8B a year ago",
+      "value": "+12%"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "note": "vs $6.51 a year ago; adjusted EPS was $2.92",
+      "value": "$2.59"
+    },
+    {
+      "label": "Medical care ratio",
+      "note": "Share of premiums paid out as medical care \u2014 up from 85.2% a year ago",
+      "value": "89.9%"
+    },
+    {
+      "label": "Earnings from operations",
+      "note": "UnitedHealthcare $1.8B, Optum $2.5B \u2014 down from $8.7B a year ago",
+      "value": "$4.3B"
+    }
+  ],
+  "oneTimers": [
+    "An $83M loss on the sale of a subsidiary and subsidiaries held for sale, tied to the remaining South American businesses UnitedHealth is exiting as it refocuses on U.S. health care.",
+    "The quarter's adjusted EPS of $2.92 (versus $2.59 GAAP) excludes $401M of intangible amortization ($302M after tax, $0.33 per share). There were no cyberattack direct-response or South American adjustments this quarter."
+  ],
+  "otherDetail": "Other expense of $1,086M is $1,003M of interest expense plus an $83M loss on sale of subsidiary and subsidiaries held for sale (mainly the remaining South American businesses). Investment income is not in this line \u2014 it is already counted in revenue.",
+  "periodEnd": "2025-09-30",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "reportedDate": "2025-10-28",
+  "revenueYoY": "+12%",
+  "segments": [
+    {
+      "amountM": 88979,
+      "name": "Premiums",
+      "note": "Health-insurance premiums from members, employers and government programs \u2014 the money people pay for coverage. UnitedHealthcare served 50.1 million people domestically, and Medicare & Retirement revenue grew 24% on Inflation Reduction Act Part D changes.",
+      "yoy": "+15%"
+    },
+    {
+      "amountM": 13296,
+      "name": "Products",
+      "note": "Prescription drugs and other products sold, mainly through Optum Rx pharmacies.",
+      "yoy": "+5%"
+    },
+    {
+      "amountM": 9754,
+      "name": "Services",
+      "note": "Fees for delivering care and for health technology and data services, mainly from Optum Health clinics and Optum Insight.",
+      "yoy": "+7%"
+    },
+    {
+      "amountM": 1132,
+      "name": "Investment and other income",
+      "note": "Income from the company's investment portfolio and other small sources \u2014 down from $1.6B a year ago.",
+      "yoy": "-31%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000301/a2025q3exhibit991.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "89.9%",
+      "statColor": "#c25b4e",
+      "title": "Medical costs squeezed margins",
+      "text": "The medical care ratio \u2014 the share of premiums paid out as medical care \u2014 rose to 89.9%, from 85.2% a year ago, as elevated cost trends, Medicare funding reductions and Inflation Reduction Act Part D changes outran premium increases. Medical costs of $80.0B left $20.6B of gross profit on $113.2B of revenue, and operating earnings halved to $4.3B."
+    },
+    {
+      "stat": "$255M",
+      "statColor": "#3d7bc8",
+      "title": "Optum Health earnings collapsed",
+      "text": "Optum Health earned just $255M from operations, down from $2.2B a year ago, on reimbursement pressure from Medicare funding reductions and elevated utilization. UnitedHealthcare earnings also fell, to $1.8B from $4.2B, while Optum Rx held steady at $1.5B on 16% revenue growth."
+    },
+    {
+      "stat": "$14.90",
+      "statColor": "#5b6b7c",
+      "title": "Full-year outlook raised",
+      "text": "UnitedHealth raised its 2025 outlook to net earnings of at least $14.90 a share and adjusted earnings of at least $16.25 a share. Cash flow from operations was $5.9B in the quarter, 2.3 times net income."
+    }
+  ],
+  "ticker": "UNH",
+  "verdict": "UnitedHealth Group's revenue grew 12% to $113.2B, but an 89.9% medical care ratio halved operating earnings to $4.3B and cut earnings to $2.59 a share from $6.51 a year ago.",
+  "follow100": [
+    {
+      "label": "Premiums",
+      "amount": 78.63
+    },
+    {
+      "label": "Products",
+      "amount": 11.75
+    },
+    {
+      "label": "Services",
+      "amount": 8.62
+    },
+    {
+      "label": "Investment and other income",
+      "amount": 1.0
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -81.76
+    },
+    {
+      "label": "Operating costs",
+      "amount": -13.45
+    },
+    {
+      "label": "Depreciation",
+      "amount": -0.97
+    },
+    {
+      "label": "Other expense",
+      "amount": -0.96
+    },
+    {
+      "label": "Tax",
+      "amount": -0.61
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 2.25
+    }
+  ]
+}

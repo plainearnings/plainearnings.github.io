@@ -1,0 +1,177 @@
+{
+  "company": "Adobe",
+  "flow": {
+    "costOfRevenueM": 590,
+    "costPlain": "Running Adobe's cloud services \u2014 data centers, customer support and the cost of delivering its software.",
+    "grossProfitM": 4592,
+    "netIncomeM": 620,
+    "operatingIncomeM": 907,
+    "opex": [
+      {
+        "amountM": 939,
+        "name": "Research & development",
+        "note": "Building Photoshop, Acrobat, Firefly AI and the rest of the product line."
+      },
+      {
+        "amountM": 1352,
+        "name": "Sales & marketing",
+        "note": "Sales teams, advertising and marketing \u2014 Adobe's biggest regular running cost."
+      },
+      {
+        "amountM": 352,
+        "name": "General & administrative",
+        "note": "Running the company day to day: finance, legal, HR, offices."
+      },
+      {
+        "amountM": 1000,
+        "name": "Acquisition termination fee",
+        "note": "The one-time fee Adobe paid Figma after the planned acquisition was called off.",
+        "shortName": "Figma termination fee"
+      },
+      {
+        "amountM": 42,
+        "compact": true,
+        "name": "Amortization",
+        "note": "Spreading the cost of technology and customer relationships bought in past acquisitions."
+      }
+    ],
+    "otherIncomeM": 61,
+    "revenueM": 5182,
+    "taxM": 348
+  },
+  "follow100": [
+    {
+      "amount": 94.87,
+      "label": "Subscription"
+    },
+    {
+      "amount": 2.3,
+      "label": "Product"
+    },
+    {
+      "amount": 2.84,
+      "label": "Services & other"
+    },
+    {
+      "amount": -11.39,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -18.12,
+      "label": "R&D"
+    },
+    {
+      "amount": -26.09,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -6.79,
+      "label": "G&A"
+    },
+    {
+      "amount": -19.3,
+      "label": "Termination fee"
+    },
+    {
+      "amount": -0.81,
+      "label": "Amortization"
+    },
+    {
+      "amount": 1.18,
+      "label": "Other income"
+    },
+    {
+      "amount": -6.72,
+      "label": "Tax"
+    },
+    {
+      "amount": 11.96,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Adobe keeps about $11.96 of every $100 after the one-time Figma termination fee, which alone took $19.30 of every $100 \u2014 without it, the kept slice would have been far larger. Rows may not add exactly due to rounding.",
+  "footerNote": "Revenue is split by type, not by customer group.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+11% YoY \u2014 a record quarter",
+      "value": "$5.2B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $4.48 non-GAAP",
+      "value": "$1.36"
+    },
+    {
+      "label": "Remaining performance obligations",
+      "note": "work customers have committed to",
+      "value": "$17.58B"
+    },
+    {
+      "label": "Operating cash flow",
+      "note": "$1.17B for the quarter",
+      "value": "$1.2B"
+    }
+  ],
+  "oneTimers": [
+    "Adobe paid a $1,000M acquisition termination fee to Figma after the planned deal was called off \u2014 that single line is why GAAP operating income fell to $907M from $1,586M a year earlier despite record revenue. Total acquisition-related expenses in Adobe's non-GAAP reconciliation were $1,007M.",
+    "Adobe's non-GAAP net income of $2,046M (EPS $4.48) mainly excludes the $1,007M of acquisition-related expenses, $469M of stock-based and deferred compensation and $83M of intangible amortization, partly offset by $116M of income-tax adjustments."
+  ],
+  "otherDetail": "Non-operating items added $61M: $70M of other income and $18M of investment gains, less $27M of interest expense.",
+  "periodEnd": "2024-03-01",
+  "pngFooterNote": "Revenue is split by type, not by customer group.",
+  "quarterLabel": "Q1 FY24",
+  "quarterSlug": "2024-q1",
+  "reportedDate": "2024-03-14",
+  "revenueYoY": "+11%",
+  "segments": [
+    {
+      "amountM": 4916,
+      "name": "Subscription",
+      "note": "Creative Cloud, Document Cloud and Experience Cloud subscriptions \u2014 95 cents of every revenue dollar. By segment, Digital Media paid $3.82B (+12%) and Digital Experience $1.29B (+10%).",
+      "yoy": "+12%"
+    },
+    {
+      "amountM": 119,
+      "name": "Product",
+      "note": "One-time software licenses \u2014 a small legacy line from before Adobe moved to subscriptions.",
+      "shortName": "Product",
+      "yoy": "-1%"
+    },
+    {
+      "amountM": 147,
+      "name": "Services and other",
+      "note": "Consulting, training and support services sold alongside the software.",
+      "shortName": "Services & other",
+      "yoy": "-9%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000057/adbeex991q124.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$5.18B",
+      "statColor": "#3e8e5a",
+      "text": "Revenue hit a record $5,182M, up 11% as reported and 12% in constant currency. But a $1,000M acquisition termination fee pulled GAAP operating income down to $907M and net income to $620M, or $1.36 a share; excluding that and other items, non-GAAP EPS was $4.48.",
+      "title": "Record revenue, profit cut by the Figma fee"
+    },
+    {
+      "stat": "$15.76B",
+      "statColor": "#3d7bc8",
+      "text": "Subscription revenue grew 12% to $4.92B. Digital Media revenue rose 12% to $3.82B, with $432M of net new ARR taking Digital Media ARR to $15.76B; Document Cloud revenue jumped 18% to $750M and Digital Experience revenue rose 10% to $1.29B.",
+      "title": "Subscriptions keep compounding"
+    },
+    {
+      "stat": "$17.58B",
+      "statColor": "#5b6b7c",
+      "text": "Remaining performance obligations \u2014 work customers have already committed to \u2014 stood at $17.58B exiting the quarter, up 16% year over year. Operating cash flow was $1.17B, Adobe repurchased about 3.1 million shares, and it announced a new $25B share repurchase program.",
+      "title": "A deep committed backlog"
+    }
+  ],
+  "ticker": "ADBE",
+  "verdict": "Adobe reported record first-quarter revenue of $5.18B, up 11%, but GAAP profit fell to $620M after a $1.0B fee for ending the Figma acquisition."
+}

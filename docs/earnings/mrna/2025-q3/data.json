@@ -1,0 +1,143 @@
+{
+  "company": "Moderna",
+  "flow": {
+    "costOfRevenueM": 207,
+    "grossProfitM": 809,
+    "netIncomeM": -200,
+    "operatingIncomeM": -260,
+    "opex": [
+      {
+        "amountM": 801,
+        "name": "Research & development",
+        "note": "The labs: developing new vaccines and drugs. Down 30% \u2014 investment prioritization and efficiency gains in clinical trials; last year also included buying a priority review voucher."
+      },
+      {
+        "amountM": 268,
+        "name": "Selling, general & administrative",
+        "note": "Sales teams, offices, admin. Down 5% \u2014 consulting, outside services, digital and facility costs cut back."
+      }
+    ],
+    "otherIncomeM": 73,
+    "revenueM": 1016,
+    "taxM": 13
+  },
+  "follow100": [
+    {
+      "amount": 95.77,
+      "label": "Net product sales"
+    },
+    {
+      "amount": 4.23,
+      "label": "Other revenue"
+    },
+    {
+      "amount": -20.37,
+      "label": "Cost of sales"
+    },
+    {
+      "amount": -78.84,
+      "label": "R&D"
+    },
+    {
+      "amount": -26.38,
+      "label": "SG&A"
+    },
+    {
+      "amount": 7.19,
+      "label": "Interest income"
+    },
+    {
+      "amount": -1.28,
+      "label": "Tax"
+    },
+    {
+      "amount": -19.69,
+      "label": "Net loss"
+    }
+  ],
+  "follow100Note": "For every $100 of revenue, Moderna spent $79 on R&D and $26 on SG&A \u2014 $126 of running costs against $100 of sales. The $200 million loss was covered from its $6.6 billion cash and investments pile, not from this quarter's sales.",
+  "footerNote": "Loss quarter: the $200M shortfall is covered by cash on hand.",
+  "pngFooterNote": "Loss quarter: $200M shortfall covered by cash on hand.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "-45% YoY",
+      "value": "$1.0B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs +$0.03 a year ago",
+      "value": "\u2212$0.51"
+    },
+    {
+      "label": "Gross margin",
+      "note": "vs 72.4% a year ago",
+      "value": "79.6%"
+    },
+    {
+      "label": "Cash & investments",
+      "note": "vs $7.5B at Jun 30, 2025",
+      "value": "$6.6B"
+    }
+  ],
+  "oneTimers": [
+    "$67M of inventory write-downs sits inside Q3 cost of sales, alongside $43M of third-party royalties \u2014 unsold vaccine stock written off as demand shrinks. It is not a separate line item, but it is a big reason cost of sales stays as high as it does.",
+    "Last year's Q3 included an approximately $140M positive adjustment to prior-period sales provision estimates, which did not recur in 2025 \u2014 that flatters the year-ago comparison and makes this quarter's 45% revenue drop look steeper."
+  ],
+  "otherDetail": "Interest income of $73M; other income/expense was zero \u2014 net $73M.",
+  "periodEnd": "2025-09-30",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "reportedDate": "2025-11-06",
+  "revenueYoY": "-45%",
+  "segments": [
+    {
+      "amountM": 973,
+      "name": "Net product sales",
+      "note": "Selling vaccines \u2014 $971M of COVID shots ($781M in the U.S., $190M abroad) plus $2M of RSV vaccine. Down 47% as COVID vaccine demand keeps shrinking.",
+      "yoy": "-47%"
+    },
+    {
+      "amountM": 43,
+      "name": "Other revenue",
+      "note": "Grants, collaborations, licensing and royalties.",
+      "yoy": "+2%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000073/exhibit9912025q3pressrelea.htm"
+    },
+    {
+      "label": "8-K filing (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000073/mrna-20251106.htm"
+    },
+    {
+      "label": "Moderna investor relations",
+      "url": "https://investors.modernatx.com"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "-45%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue of $1,016M vs $1,862M a year ago, almost all of it lower COVID vaccine sales \u2014 reduced U.S. vaccination rates, completed government contracts abroad, and a $140M prior-year provision adjustment that did not recur. A year ago Moderna made $13M; this quarter it lost $200M.",
+      "title": "Revenue nearly halved \u2014 and the profit went with it"
+    },
+    {
+      "stat": "-30%",
+      "statColor": "#3e8e5a",
+      "text": "R&D fell 30% to $801M and cost of sales fell 60% to $207M. Management improved expected 2025 operating expenses by $0.7B to $5.2\u20135.4B and raised expected year-end cash by $0.5\u20131.0B to $6.5\u20137.0B, while narrowing 2025 revenue guidance to $1.6\u20132.0B.",
+      "title": "Cost cuts are doing the heavy lifting"
+    },
+    {
+      "stat": "$2M",
+      "statColor": "#5b6b7c",
+      "text": "The RSV vaccine mRESVIA sold just $2M against $971M of COVID sales, and the new mNEXSPIKE COVID vaccine only launched in the U.S. this quarter. The CMV program was discontinued after its Phase 3 trial missed; flu vaccine filings were targeted for completion by January 2026.",
+      "title": "Still a one-product company, for now"
+    }
+  ],
+  "ticker": "MRNA",
+  "verdict": "Moderna lost $200 million in Q3 as COVID vaccine sales drove revenue down 45% to $1.0 billion, swinging from a small profit a year ago even as R&D fell 30% and management raised its year-end cash outlook."
+}
