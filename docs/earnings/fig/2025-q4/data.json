@@ -1,0 +1,133 @@
+{
+  "ticker": "FIG",
+  "company": "Figma",
+  "quarterLabel": "Q4 2025",
+  "quarterSlug": "2025-q4",
+  "periodEnd": "2025-12-31",
+  "reportedDate": "2026-02-18",
+  "verdict": "Figma grew revenue 40% to $304M with net dollar retention of 136%, but $218M of post-IPO stock pay drove a $227M GAAP net loss; excluding stock pay and related items, operations earned $44M.",
+  "revenueYoY": "+40%",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "+40%",
+      "note": "vs a year ago \u2014 accelerating, and above Figma's own Q4 guidance range"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "\u2212$0.44",
+      "note": "net loss per share, basic and diluted"
+    },
+    {
+      "label": "Non-GAAP operating income",
+      "value": "$44M",
+      "note": "14% margin"
+    },
+    {
+      "label": "Paid customers >$10k ARR",
+      "value": "13,861",
+      "note": "plus 1,405 customers over $100k ARR"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Subscriptions & AI credits",
+      "amountM": 303.776,
+      "yoy": "+40%",
+      "note": "Design-tool subscriptions (per-seat plans for Figma and its platform products, including AI features like Figma Make). Figma reports one revenue stream."
+    }
+  ],
+  "flow": {
+    "revenueM": 303.776,
+    "costOfRevenueM": 54.302,
+    "grossProfitM": 249.474,
+    "opex": [
+      {
+        "name": "Research & development",
+        "amountM": 195.838,
+        "note": "Building the design platform and its AI features \u2014 includes $105.8M of stock pay."
+      },
+      {
+        "name": "Sales & marketing",
+        "amountM": 134.208,
+        "note": "Selling seats to design and product teams \u2014 includes $32.8M of stock pay."
+      },
+      {
+        "name": "General & administrative",
+        "amountM": 114.93,
+        "note": "Running the company day to day \u2014 includes $72.0M of stock pay."
+      }
+    ],
+    "operatingIncomeM": -195.502,
+    "otherIncomeM": -8.742,
+    "taxM": 22.313,
+    "netIncomeM": -226.557
+  },
+  "follow100": [
+    {
+      "label": "Subscriptions & AI credits",
+      "amount": 100.0
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -17.88
+    },
+    {
+      "label": "R&D",
+      "amount": -64.47
+    },
+    {
+      "label": "Sales & marketing",
+      "amount": -44.18
+    },
+    {
+      "label": "G&A",
+      "amount": -37.83
+    },
+    {
+      "label": "Other expense",
+      "amount": -2.88
+    },
+    {
+      "label": "Tax",
+      "amount": -7.35
+    },
+    {
+      "label": "Net loss",
+      "amount": -74.58
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference. Costs ran to about $175 per $100 of revenue \u2014 the extra is the loss, covered by cash the company already had.",
+  "takeaways": [
+    {
+      "stat": "+40%",
+      "statColor": "#3d7bc8",
+      "title": "Growth accelerated",
+      "text": "Revenue grew 40% YoY to $304M \u2014 Figma called it its best quarter yet, with record net new revenue \u2014 and net dollar retention rose to 136%, meaning existing customers spent 36% more than a year ago."
+    },
+    {
+      "stat": "13,861",
+      "statColor": "#3d7bc8",
+      "title": "Bigger customers",
+      "text": "Paid customers paying over $10k a year reached 13,861, including 1,405 over $100k and 67 over $1M, as platform and AI adoption spread through enterprises."
+    },
+    {
+      "stat": "$218M",
+      "statColor": "#b8443c",
+      "title": "Stock pay is the loss",
+      "text": "Stock-based compensation was $218M in the quarter, versus almost nothing a year ago before the IPO. Without it and related items, Figma earned $44M of operating income and $43M of net income (non-GAAP), and adjusted free cash flow was $39M."
+    }
+  ],
+  "oneTimers": [
+    "Figma listed on the NYSE in July 2025. Newly public companies often show large GAAP losses as employee stock awards vest: stock-based compensation was $218M this quarter, versus $0.2M in Q4 2024 before the IPO. (A separate one-time $976M IPO stock-compensation charge landed in Q3 2025, not this quarter.)"
+  ],
+  "otherDetail": "Other expense of $8.7M, net \u2014 a $22.4M unrealized loss on equity investments, partly offset by interest earned on Figma's cash and marketable securities ($1.7B at year end) and a small gain on digital assets.",
+  "footerNote": "GAAP figures include $218M of stock-based compensation.",
+  "pngFooterNote": "GAAP figures include $218M of stock-based compensation.",
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009024/fy25pressrelease.htm"
+    }
+  ]
+}
