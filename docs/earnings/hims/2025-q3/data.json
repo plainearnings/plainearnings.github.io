@@ -1,0 +1,153 @@
+{
+  "ticker": "HIMS",
+  "company": "Hims & Hers",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "periodEnd": "2025-09-30",
+  "reportedDate": "2025-11-03",
+  "verdict": "Hims & Hers grew revenue 49% to $599M and stayed profitable \u2014 $16M of net income with 2.5 million subscribers \u2014 though profit was well below last year's $76M, which had included a $61M one-time tax benefit.",
+  "revenueYoY": "+49%",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "+49%",
+      "note": "Revenue was $599M, vs $402M a year ago"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "value": "$0.06",
+      "note": "net income was $16M"
+    },
+    {
+      "label": "Subscribers",
+      "value": "2.5M",
+      "note": "Up 21% YoY \u2014 people on a recurring subscription plan at quarter end"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "value": "$78M",
+      "note": "13% margin (non-GAAP)"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Online revenue",
+      "amountM": 589.095,
+      "yoy": "+50%",
+      "note": "Sales through the website and apps \u2014 telehealth subscriptions for weight loss, hair, skin, sexual health and other treatments, plus the products that go with them."
+    },
+    {
+      "name": "Wholesale revenue",
+      "amountM": 9.881,
+      "yoy": "+10%",
+      "note": "Sales of products through retail stores and platform partners \u2014 a small side channel."
+    }
+  ],
+  "flow": {
+    "revenueM": 598.976,
+    "costOfRevenueM": 156.918,
+    "grossProfitM": 442.058,
+    "opex": [
+      {
+        "name": "Marketing",
+        "amountM": 232.15,
+        "note": "Ads and the cost of signing up new customers \u2014 the biggest running cost, at 39% of sales."
+      },
+      {
+        "name": "Operations and support",
+        "amountM": 76.848,
+        "note": "Fulfilling orders, running pharmacies and supporting customers."
+      },
+      {
+        "name": "Technology and development",
+        "amountM": 40.577,
+        "note": "Building the app, website and clinical tools, and paying the engineers behind them."
+      },
+      {
+        "name": "General and administrative",
+        "amountM": 80.676,
+        "note": "Running the company \u2014 finance, legal and admin; includes $27M of stock pay."
+      }
+    ],
+    "operatingIncomeM": 11.807,
+    "otherIncomeM": 0.416,
+    "taxM": -3.551,
+    "netIncomeM": 15.774
+  },
+  "follow100": [
+    {
+      "label": "Online revenue",
+      "amount": 98.35
+    },
+    {
+      "label": "Wholesale revenue",
+      "amount": 1.65
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -26.2
+    },
+    {
+      "label": "Marketing",
+      "amount": -38.76
+    },
+    {
+      "label": "Operations & support",
+      "amount": -12.83
+    },
+    {
+      "label": "Tech & development",
+      "amount": -6.77
+    },
+    {
+      "label": "General & admin",
+      "amount": -13.47
+    },
+    {
+      "label": "Other income",
+      "amount": 0.07
+    },
+    {
+      "label": "Tax benefit",
+      "amount": 0.59
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 2.63
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+49%",
+      "statColor": "#3d7bc8",
+      "title": "Growth stayed fast",
+      "text": "Revenue rose 49% to $599M as subscribers grew 21% to 2.5 million and monthly online revenue per subscriber rose 19% to $80. Adjusted EBITDA rose 53% to $78M."
+    },
+    {
+      "stat": "74%",
+      "statColor": "#b8443c",
+      "title": "Margins are thinner",
+      "text": "Gross margin was 74%, down from 79% a year ago, as the product mix shifted \u2014 and marketing still took 39% of sales, so profit stayed thin at $16M despite the growth."
+    },
+    {
+      "stat": "\u221279%",
+      "statColor": "#b8443c",
+      "title": "Profit comparison is skewed",
+      "text": "Net income fell from $76M a year ago to $16M, but last year's figure included a $61M tax benefit from releasing a tax valuation allowance. Operating income was $12M, down from $22M, as running costs grew faster than gross profit."
+    }
+  ],
+  "oneTimers": [],
+  "otherDetail": "Other income was $0.4M, net: $8.0M of other income was mostly offset by a $7.6M rise in the value of liabilities the company owes. A $3.6M tax benefit then lifted net income above operating income.",
+  "footerNote": "Filed in thousands; shown in $M to three decimals so the lines add up.",
+  "pngFooterNote": "Filed in thousands; shown in $M so lines add up.",
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000352/hims-20250930x8xkearningsr.htm"
+    },
+    {
+      "label": "Official shareholder letter \u2014 8-K Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000352/finalq32025shareholderle.htm"
+    }
+  ]
+}

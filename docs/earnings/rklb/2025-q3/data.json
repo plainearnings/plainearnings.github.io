@@ -1,0 +1,134 @@
+{
+  "ticker": "RKLB",
+  "company": "Rocket Lab",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "periodEnd": "2025-09-30",
+  "reportedDate": "2025-11-10",
+  "verdict": "Rocket Lab posted record quarterly revenue of $155M, up 48%, at a record 37% gross margin \u2014 but Neutron development still outran gross profit for a $59M operating loss, cut to an $18M net loss by a $41M tax benefit.",
+  "revenueYoY": "+48%",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "+48%",
+      "note": "Revenue was a record $155M, up from $105M in Q3 2024"
+    },
+    {
+      "label": "EPS (GAAP, diluted)",
+      "value": "\u2212$0.03",
+      "note": "Basic and diluted; net loss was $18M, vs $52M a year earlier"
+    },
+    {
+      "label": "Gross margin",
+      "value": "37.0%",
+      "note": "A record GAAP gross margin, up from 26.7% a year earlier"
+    },
+    {
+      "label": "Cash",
+      "value": "$808M",
+      "note": "Cash and equivalents at September 30, plus $215M in marketable securities; over $1B in liquidity"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Product revenues",
+      "amountM": 104.042,
+      "yoy": "+31%",
+      "note": "Spacecraft, satellite components and systems sold \u2014 reaction wheels, propulsion, solar power and the Photon spacecraft platform."
+    },
+    {
+      "name": "Service revenues",
+      "amountM": 51.038,
+      "yoy": "+101%",
+      "note": "Launch services (Electron and HASTE missions) and mission services \u2014 flying and operating things in space for customers. Revenue doubled year over year, and 17 Electron launch contracts were signed in the quarter."
+    }
+  ],
+  "flow": {
+    "revenueM": 155.08,
+    "costOfRevenueM": 97.766,
+    "grossProfitM": 57.314,
+    "opex": [
+      {
+        "name": "Research and development, net",
+        "amountM": 70.694,
+        "note": "Developing the Neutron rocket, Electron and spacecraft \u2014 up 48% from $48M a year earlier."
+      },
+      {
+        "name": "Selling, general and administrative",
+        "amountM": 45.589,
+        "note": "Running and selling the company \u2014 up 42% from $32M a year earlier."
+      }
+    ],
+    "operatingIncomeM": -58.969,
+    "otherIncomeM": -0.379,
+    "taxM": -41.091,
+    "netIncomeM": -18.257
+  },
+  "follow100": [
+    {
+      "label": "Product revenues",
+      "amount": 67.09
+    },
+    {
+      "label": "Service revenues",
+      "amount": 32.91
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -63.04
+    },
+    {
+      "label": "R&D",
+      "amount": -45.59
+    },
+    {
+      "label": "SG&A",
+      "amount": -29.4
+    },
+    {
+      "label": "Other expense",
+      "amount": -0.24
+    },
+    {
+      "label": "Tax benefit",
+      "amount": 26.5
+    },
+    {
+      "label": "Net loss",
+      "amount": -11.77
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "48%",
+      "statColor": "#3d7bc8",
+      "title": "Record revenue, services doubled",
+      "text": "Revenue hit a record $155M, up 48% year over year, as service revenues doubled to $51M. Rocket Lab signed 17 Electron launch contracts in the quarter and closed the Geost sensor acquisition for up to $325M in cash and equity."
+    },
+    {
+      "stat": "37.0%",
+      "statColor": "#3e8e5a",
+      "title": "Record gross margin",
+      "text": "GAAP gross margin reached a record 37.0%, up from 26.7% a year ago, as higher-margin space systems and launch work grows \u2014 gross profit more than doubled to $57M."
+    },
+    {
+      "stat": "$18M",
+      "statColor": "#b8443c",
+      "title": "A tax benefit shrank the loss",
+      "text": "The operating loss widened to $59M as R&D rose to $71M for Neutron, but a $41M income tax benefit cut the net loss to $18M, from $52M a year ago. Adjusted EBITDA loss was $26M."
+    }
+  ],
+  "oneTimers": [
+    "A $41.1M income tax benefit turned a $59.3M pre-tax loss into an $18.3M net loss \u2014 the main reason the bottom line improved so much versus a year ago.",
+    "The quarter included $5.1M of transaction costs (excluded from the company's non-GAAP figures) as the Geost acquisition closed."
+  ],
+  "otherDetail": "Other expense was $0.4M net: $0.6M of net interest expense and $0.2M of other expense, partly offset by a $0.4M foreign-exchange gain.",
+  "footerNote": "Net loss is the filed $18.3M after a $41.1M tax benefit; the loss per share was \u2212$0.03.",
+  "pngFooterNote": "Net loss $18.3M after a $41.1M tax benefit.",
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 Form 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999425000020/rklb-11102025ex991.htm"
+    }
+  ]
+}
