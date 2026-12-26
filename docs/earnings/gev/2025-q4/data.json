@@ -1,0 +1,158 @@
+{
+  "ticker": "GEV",
+  "company": "GE Vernova",
+  "quarterLabel": "Q4 2025",
+  "quarterSlug": "2025-q4",
+  "periodEnd": "2025-12-31",
+  "reportedDate": "2026-01-28",
+  "revenueYoY": "+4%",
+  "verdict": "GE Vernova's sales rose just 4% to $11.0B, but orders jumped to $22.2B and a $2.9B one-off tax benefit lifted reported profit to $3.7B \u2014 far above the $602M earned from operations.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$11.0B",
+      "note": "+4% YoY (+2% organically), from $10.6B a year ago"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "value": "$13.39",
+      "note": "Up from $1.73 a year ago \u2014 mostly a $2.9B tax benefit, not operations"
+    },
+    {
+      "label": "Orders",
+      "value": "$22.2B",
+      "note": "+65% organically, with growth in all three segments"
+    },
+    {
+      "label": "Backlog",
+      "value": "$150B",
+      "note": "Grew $15.0B in the quarter; gas equipment backlog plus slot reservations reached 83 GW"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Power",
+      "amountM": 5749,
+      "yoy": "+6%",
+      "note": "Gas turbines and other power-plant equipment and services \u2014 the biggest business. Revenue +6% on Nuclear and Gas Power growth; segment EBITDA margin rose to 16.9%."
+    },
+    {
+      "name": "Electrification",
+      "amountM": 2960,
+      "yoy": "+36%",
+      "note": "Grid equipment \u2014 substations, transformers and high-voltage gear that move electricity. Revenue +36% on switchgear and HVDC volume and price."
+    },
+    {
+      "name": "Wind",
+      "amountM": 2368,
+      "yoy": "-24%",
+      "note": "Wind turbines, onshore and offshore, plus servicing. Revenue fell 24% on fewer onshore equipment deliveries, and the segment lost $225M at EBITDA level."
+    },
+    {
+      "name": "Other/eliminations",
+      "amountM": -121,
+      "yoy": "\u2014",
+      "note": "Other revenues minus sales between GE Vernova's own segments, removed so the segments add up to the company total."
+    }
+  ],
+  "flow": {
+    "revenueM": 10956,
+    "costOfRevenueM": 8633,
+    "grossProfitM": 2323,
+    "opex": [
+      {
+        "name": "Selling, general and administrative",
+        "amountM": 1355,
+        "note": "Sales teams, offices and running the company \u2014 $1,355M vs $1,266M a year ago."
+      },
+      {
+        "name": "Research and development",
+        "amountM": 366,
+        "note": "Developing new turbines, grid and energy-transition technology \u2014 up from $265M a year ago."
+      }
+    ],
+    "operatingIncomeM": 602,
+    "otherIncomeM": 503,
+    "taxM": -2565,
+    "netIncomeM": 3670
+  },
+  "otherDetail": "Other income of $503M is made up of $44M of interest and other financial income, $119M of non-operating benefit income (pension and retiree-benefit plans), and $340M of other income \u2014 net.",
+  "takeaways": [
+    {
+      "stat": "$22.2B",
+      "statColor": "#3d7bc8",
+      "title": "Orders surged, backlog hit $150B",
+      "text": "Orders rose 65% organically to $22.2B, with Power orders up 78% to $11.7B and Electrification up 55% to $7.4B. Backlog grew $15.0B in one quarter to $150B, and gas equipment backlog plus slot reservation agreements jumped from 62 GW to 83 GW."
+    },
+    {
+      "stat": "+36%",
+      "statColor": "#3e8e5a",
+      "title": "Grid gear carried the growth",
+      "text": "Electrification revenue jumped 36% to $3.0B and its EBITDA margin widened to 17.1%, while Power grew 6% to $5.7B. Wind went the other way: revenue fell 24% to $2.4B and the segment posted a $225M EBITDA loss on offshore contract losses and lower onshore volume."
+    },
+    {
+      "stat": "$2.9B",
+      "statColor": "#5b6b7c",
+      "title": "A tax benefit made the profit",
+      "text": "Net income of $3,670M included a $2.9B tax benefit from releasing a U.S. valuation allowance \u2014 an accounting reserve against future tax credits \u2014 so the tax line added $2,565M instead of costing money. Operating income was $602M and adjusted EBITDA (non-GAAP) was $1,158M, a 10.6% margin."
+    }
+  ],
+  "oneTimers": [
+    "A $2.9B tax benefit from releasing a U.S. valuation allowance turned the tax line into a $2,565M benefit and is the main reason net income ($3,670M) far exceeds operating income ($602M); diluted EPS of $13.39 includes it.",
+    "Adjusted EBITDA of $1,158M (non-GAAP) excludes $85M of restructuring and other charges, $58M of separation costs from the spin-out from GE, and a $150M gain on purchases and sales of business interests."
+  ],
+  "footerNote": "Cost of revenue is shown as $8,633M (revenue less reported gross profit of $2,323M) so the lines add up exactly; the release's equipment ($5,413M) and services ($3,221M) cost lines sum to $8,634M \u2014 a $1M rounding difference in the filing. The Other/eliminations segment line is the residual that makes the three segments sum to total revenue.",
+  "pngFooterNote": "$1M filing rounding in cost of revenue; see notes.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000012/gevpressrelease4q25.htm"
+    },
+    {
+      "label": "10-K filing (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm"
+    }
+  ],
+  "follow100": [
+    {
+      "label": "Power",
+      "amount": 52.47
+    },
+    {
+      "label": "Electrification",
+      "amount": 27.02
+    },
+    {
+      "label": "Wind",
+      "amount": 21.61
+    },
+    {
+      "label": "Other / eliminations",
+      "amount": -1.1
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -78.8
+    },
+    {
+      "label": "SG&A",
+      "amount": -12.37
+    },
+    {
+      "label": "R&D",
+      "amount": -3.34
+    },
+    {
+      "label": "Other income",
+      "amount": 4.59
+    },
+    {
+      "label": "Tax benefit",
+      "amount": 23.41
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 33.5
+    }
+  ]
+}

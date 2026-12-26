@@ -1,0 +1,159 @@
+{
+  "ticker": "SPCX",
+  "company": "SpaceX",
+  "quarterLabel": "Q2 2026",
+  "quarterSlug": "2026-q2",
+  "periodEnd": "2026-06-30",
+  "reportedDate": "2026-08-04",
+  "revenueYoY": "+92%",
+  "verdict": "In its first report as a public company, SpaceX nearly doubled revenue to $7.8B as AI cloud deals took off, and cut its net loss to $541M \u2014 Starlink's profit nearly covering heavy Starship and AI spending.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$7.8B",
+      "note": "+92% YoY, from $4.1B"
+    },
+    {
+      "label": "EPS (diluted)",
+      "value": "-$0.09",
+      "note": "Net loss of $541M, improved from a $1,008M loss (-$0.34) a year ago"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "value": "$3.5B",
+      "note": "+191% YoY \u2014 the company's non-GAAP measure, before interest, tax, depreciation and share-based pay"
+    },
+    {
+      "label": "Capital spending",
+      "value": "$18.4B",
+      "note": "Capex \u2014 money spent on rockets, satellites and AI compute \u2014 was more than twice revenue; $15.8B was in AI"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Space",
+      "amountM": 962,
+      "yoy": "+29%",
+      "note": "Launch services and development \u2014 rockets carrying customer and Starlink payloads to orbit. 38 launches in the quarter; the segment lost $542M from operations as Starship R&D accelerated."
+    },
+    {
+      "name": "Connectivity",
+      "amountM": 4291,
+      "yoy": "+66%",
+      "note": "Starlink internet service: $2,485M from 12.0M consumer subscribers and $1,806M from enterprise and government customers. The profit engine, with $1,656M of operating income."
+    },
+    {
+      "name": "AI",
+      "amountM": 2561,
+      "yoy": "+247%",
+      "note": "AI compute and software (the business later reported as Super Intelligence): $2,194M of AI solutions and infrastructure, including new cloud services deals, plus $367M of advertising. Still lost $1,257M from operations."
+    }
+  ],
+  "flow": {
+    "revenueM": 7814,
+    "costOfRevenueM": 3495,
+    "grossProfitM": 4319,
+    "opex": [
+      {
+        "name": "Research and development",
+        "amountM": 3548,
+        "note": "Starship, Starlink satellites and AI models and compute. Up about 81% YoY, mostly AI infrastructure."
+      },
+      {
+        "name": "Selling, general and administrative",
+        "shortName": "General & admin",
+        "amountM": 912,
+        "note": "Running the company \u2014 sales, finance, legal and admin. Up from $606M a year ago."
+      },
+      {
+        "name": "Restructuring charges",
+        "amountM": 2,
+        "note": "Small restructuring charges in the AI segment."
+      }
+    ],
+    "operatingIncomeM": -143,
+    "otherIncomeM": -375,
+    "taxM": 23,
+    "netIncomeM": -541
+  },
+  "otherDetail": "Interest expense of $629M and other expense of $86M (mainly an unrealized loss on digital assets, partly offset by currency gains), less $340M of interest income, for net other expense of $375M.",
+  "takeaways": [
+    {
+      "stat": "+247%",
+      "statColor": "#3d7bc8",
+      "title": "AI cloud deals tripled that business",
+      "text": "AI revenue leapt from $737M to $2,561M in a year as new cloud services agreements \u2014 $14.1B of contracted sales signed in the quarter \u2014 added $1.6B of infrastructure revenue. The segment still lost $1,257M from operations, though its adjusted EBITDA turned positive at $1,146M; capex was $15.8B and nameplate compute reached 1.4 GW."
+    },
+    {
+      "stat": "12.0M",
+      "statColor": "#3e8e5a",
+      "title": "Starlink doubled its subscribers",
+      "text": "Connectivity revenue rose 66% to $4,291M and operating income rose 79% to $1,656M. Consumer subscribers doubled to 12.0M, though the average consumer paid $66 a month, down from $85 \u2014 cheaper plans and new markets are diluting the price. Enterprise and government revenue more than doubled to $1,806M."
+    },
+    {
+      "stat": "$100B",
+      "statColor": "#5b6b7c",
+      "title": "The IPO war chest",
+      "text": "SpaceX closed its IPO in June, raising about $85.7B net, plus a $25B bond issue, ending the quarter with $100B of cash and marketable securities and $47.5B of backlog. That funds capex of $18.4B in the quarter \u2014 more than twice revenue \u2014 while the GAAP net loss narrowed to $541M from $1,008M a year ago."
+    }
+  ],
+  "oneTimers": [
+    "This was SpaceX's first earnings report as a public company: the IPO closed June 15, 2026 (trading began June 12), bringing about $85.7B of net proceeds, followed by a $25B bond issue on June 26.",
+    "Other expense of $86M mainly reflects an unrealized loss on digital assets, partly offset by foreign-currency gains; interest expense jumped to $629M from $411M a year ago on new debt.",
+    "SpaceX announced an agreement to acquire Cursor for $60B, expected to close in Q3 2026 \u2014 no Cursor revenue or costs are in this quarter."
+  ],
+  "footerNote": "SpaceX reported three segments in Q2 2026 \u2014 Space, Connectivity and AI (the AI segment was later reported as Super Intelligence). Gross profit of $4,319M is revenue less the reported cost of revenue; the release does not print a gross-profit line. Segment operating figures are the company's own; the consolidated flow is from the release income statement.",
+  "pngFooterNote": "First public report; AI segment later renamed SI.",
+  "sources": [
+    {
+      "label": "Official earnings release, Form 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm"
+    },
+    {
+      "label": "Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm"
+    }
+  ],
+  "follow100": [
+    {
+      "label": "Space",
+      "amount": 12.31
+    },
+    {
+      "label": "Connectivity",
+      "amount": 54.91
+    },
+    {
+      "label": "AI",
+      "amount": 32.77
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -44.73
+    },
+    {
+      "label": "Research and development",
+      "amount": -45.41
+    },
+    {
+      "label": "General & admin",
+      "amount": -11.67
+    },
+    {
+      "label": "Restructuring charges",
+      "amount": -0.03
+    },
+    {
+      "label": "Other expense",
+      "amount": -4.8
+    },
+    {
+      "label": "Tax",
+      "amount": -0.29
+    },
+    {
+      "label": "Net loss",
+      "amount": -6.92
+    }
+  ]
+}

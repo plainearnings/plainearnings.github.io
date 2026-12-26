@@ -1,0 +1,130 @@
+{
+  "company": "Home Depot",
+  "flow": {
+    "costName": "Cost of sales",
+    "costOfRevenueM": 23278,
+    "costPlain": "What Home Depot paid suppliers for the merchandise it sold, plus the cost of getting it into stores.",
+    "grossProfitM": 11508,
+    "netIncomeM": 2801,
+    "operatingIncomeM": 4143,
+    "opex": [
+      {
+        "amountM": 6679,
+        "name": "Selling, general & administrative",
+        "note": "Store payroll, rent, advertising and running the head office.",
+        "shortName": "SG&A"
+      },
+      {
+        "amountM": 686,
+        "name": "Depreciation & amortization",
+        "note": "Spreading the cost of stores, warehouses and equipment over their useful lives.",
+        "shortName": "Depreciation & amort."
+      }
+    ],
+    "otherIncomeM": -458,
+    "revenueM": 34786,
+    "taxM": 884
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Net sales"
+    },
+    {
+      "amount": -66.92,
+      "label": "Cost of sales"
+    },
+    {
+      "amount": -19.2,
+      "label": "SG&A"
+    },
+    {
+      "amount": -1.97,
+      "label": "Depreciation & amortization"
+    },
+    {
+      "amount": -1.32,
+      "label": "Interest & other"
+    },
+    {
+      "amount": -2.54,
+      "label": "Tax"
+    },
+    {
+      "amount": 8.05,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Two-thirds of every $100 goes straight back out as the cost of the merchandise itself \u2014 retail keeps a much thinner slice than software does. Rows may not add exactly due to rounding.",
+  "footerNote": "Home Depot's fiscal 2023 ended January 28, 2024 and was a 52-week year, so this was a normal 13-week quarter with no 53rd week in it. The 53rd week falls in fiscal 2024 (ending February 2, 2025), where guidance expects it to add about $2.3B to sales and about $0.30 to diluted EPS.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "-2.9% YoY",
+      "value": "$34.8B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $3.30 a year earlier",
+      "value": "$2.82"
+    },
+    {
+      "label": "Comparable sales",
+      "note": "-4.0% in the U.S.",
+      "value": "-3.5%"
+    },
+    {
+      "label": "Customer transactions",
+      "note": "-1.7% YoY; average ticket $88.87, -1.3%",
+      "value": "372.0M"
+    }
+  ],
+  "oneTimers": [],
+  "otherDetail": "Interest and other, net was a $458M cost: $513M of interest expense on Home Depot's debt, partly offset by $55M of interest income and other, net.",
+  "periodEnd": "2024-01-28",
+  "pngFooterNote": "FY24 guidance: sales +~1% incl. 53rd week (~$2.3B).",
+  "quarterLabel": "Q4 FY23",
+  "quarterSlug": "2023-q4",
+  "reportedDate": "2024-02-20",
+  "revenueYoY": "-2.9%",
+  "segments": [
+    {
+      "amountM": 34786,
+      "name": "Net sales",
+      "note": "Everything sold through 2,335 Home Depot retail stores and its website, plus branches serving professional customers.",
+      "yoy": "-2.9%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495024000031/hd_exhibit991x1282024.htm"
+    },
+    {
+      "label": "Fiscal 2023 Form 10-K \u2014 fiscal calendar (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495024000062/hd-20240128.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "-3.5%",
+      "statColor": "#cf5f4e",
+      "text": "Sales fell 2.9% to $34.79B and comparable sales \u2014 stores open at least a year \u2014 fell 3.5% (down 4.0% in the U.S.). Customer transactions slipped 1.7% to 372.0M and the average ticket fell 1.3% to $88.87; those two figures exclude HD Supply. The company called fiscal 2023 a year of moderation after three years of exceptional growth: full-year sales fell 3.0% to $152.7B with comparable sales down 3.2%.",
+      "title": "Comparable sales fell as demand moderated"
+    },
+    {
+      "stat": "$2.80B",
+      "statColor": "#3d7bc8",
+      "text": "Gross profit fell 3.5% to $11.51B, a 33.1% margin, while SG&A rose 2.0% and depreciation and amortization rose 9.8%, so operating income fell 12.8% to $4.14B. After $458M of net interest and other costs and $884M of tax, net earnings fell 16.7% to $2.80B, or $2.82 a share versus $3.30 a year earlier. The board still raised the quarterly dividend 7.7% to $2.25 a share.",
+      "title": "Profit fell faster than sales"
+    },
+    {
+      "stat": "+~1%",
+      "statColor": "#5b6b7c",
+      "text": "This quarter had no extra week: fiscal 2023 was 52 weeks ending January 28, 2024. Fiscal 2024 has 53 weeks, and guidance is for total sales growth of about 1.0% including about $2.3B from that 53rd week, comparable sales down about 1.0% for the 52-week period, about 12 new stores, gross margin of about 33.9%, operating margin of about 14.1% and diluted EPS growth of about 1.0%, including about $0.30 from the 53rd week.",
+      "title": "Fiscal 2024 guidance \u2014 the 53rd week is next year"
+    }
+  ],
+  "ticker": "HD",
+  "verdict": "Home Depot's sales fell 2.9% to $34.8B and comparable sales dropped 3.5% in a normal 13-week quarter, with profit down 16.7% to $2.8B as demand moderated after three years of exceptional growth."
+}

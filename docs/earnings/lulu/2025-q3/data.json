@@ -1,0 +1,155 @@
+{
+  "ticker": "LULU",
+  "company": "Lululemon",
+  "quarterLabel": "Q3 Fiscal 2025",
+  "quarterSlug": "2025-q3",
+  "periodEnd": "2025-11-02",
+  "reportedDate": "2025-12-11",
+  "verdict": "Lululemon's revenue rose 7% to $2.6B as China Mainland surged 46% while the Americas shrank 2%, but profit fell 13% to $307M as tariffs and markdowns cut gross margin by 290 points.",
+  "revenueYoY": "+7%",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$2.6B",
+      "note": "+7% YoY; Americas -2%, international +33%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$2.59",
+      "note": "vs $2.87 a year ago"
+    },
+    {
+      "label": "Comparable sales",
+      "value": "+1%",
+      "note": "Americas -5%, China Mainland +24%, Rest of World +9%"
+    },
+    {
+      "label": "Gross margin",
+      "value": "55.6%",
+      "note": "down 290 basis points from 58.5%"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Americas",
+      "amountM": 1733.382,
+      "note": "Still more than two of every three dollars, but revenue fell 2% and comparable sales fell 5% on lower average order value, weaker conversion and less store traffic.",
+      "yoy": "-2%"
+    },
+    {
+      "name": "China Mainland",
+      "amountM": 465.362,
+      "note": "Revenue jumped 46% (47% in constant currency) and comparable sales rose 24%, helped by e-commerce traffic around Singles Day and 27 net new stores since a year ago.",
+      "shortName": "China Mainland",
+      "yoy": "+46%"
+    },
+    {
+      "name": "Rest of World",
+      "amountM": 367.176,
+      "note": "Europe, Asia-Pacific outside mainland China and elsewhere: revenue up 19% and comparable sales up 9%.",
+      "shortName": "Rest of World",
+      "yoy": "+19%"
+    }
+  ],
+  "flow": {
+    "costName": "Cost of goods sold",
+    "costOfRevenueM": 1140.004,
+    "costPlain": "Making and shipping the clothes \u2014 higher tariffs and heavier markdowns pushed it up much faster than sales.",
+    "grossProfitM": 1425.916,
+    "opex": [
+      {
+        "name": "Selling, general and administrative",
+        "amountM": 988.254,
+        "note": "Store payroll, marketing and head-office costs \u2014 38.5% of revenue, up from 38.0% a year ago.",
+        "shortName": "SG&A"
+      },
+      {
+        "name": "Amortization of intangible assets",
+        "amountM": 1.776,
+        "note": "Spreading the cost of acquired intangible assets, mainly from the September 2024 Mexico acquisition.",
+        "shortName": "Amortization"
+      }
+    ],
+    "operatingIncomeM": 435.886,
+    "otherIncomeM": 5.854,
+    "revenueM": 2565.92,
+    "taxM": 134.905,
+    "netIncomeM": 306.835
+  },
+  "follow100": [
+    {
+      "label": "Americas",
+      "amount": 67.55
+    },
+    {
+      "label": "China Mainland",
+      "amount": 18.14
+    },
+    {
+      "label": "Rest of World",
+      "amount": 14.31
+    },
+    {
+      "label": "Cost of goods sold",
+      "amount": -44.43
+    },
+    {
+      "label": "SG&A",
+      "amount": -38.51
+    },
+    {
+      "label": "Amortization",
+      "amount": -0.07
+    },
+    {
+      "label": "Other income",
+      "amount": 0.23
+    },
+    {
+      "label": "Tax",
+      "amount": -5.26
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 11.96
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+46%",
+      "statColor": "#3d7bc8",
+      "title": "China carried the growth",
+      "text": "China Mainland revenue rose 46% to $465M and Rest of World rose 19% to $367M, more than offsetting a 2% fall in the Americas to $1,733M. International revenue grew 33% overall."
+    },
+    {
+      "stat": "55.6%",
+      "statColor": "#5b6b7c",
+      "title": "Tariffs squeezed the margin",
+      "text": "Gross margin fell to 55.6% from 58.5%: product margin dropped 300 points, mostly higher tariffs, markdowns and credit-card affiliate programs, partly offset by higher pricing and lower product costs. Operating margin fell to 17.0% from 20.5%."
+    },
+    {
+      "stat": "$12.92\u201313.02",
+      "statColor": "#cf5f4e",
+      "title": "Full-year EPS guidance was raised",
+      "text": "Management raised fiscal 2025 EPS guidance to $12.92\u2013$13.02 on revenue of $10.962\u201311.047B, even though that guidance already assumes about a $210M hit to operating income from higher U.S. tariffs and the end of the de minimis exemption, net of mitigation."
+    }
+  ],
+  "oneTimers": [
+    "No large one-time charge this quarter: the profit drop is margin and cost pressure, not a write-off. Guidance assumes roughly a $210M full-year operating-income hit from tariffs and the removal of the de minimis exemption, net of vendor savings and pricing actions.",
+    "Lululemon repurchased 1.0 million shares for $189.0M in the quarter, the board added $1.0B to the buyback authorization (about $1.6B remained), and the company opened 12 net new stores to end with 796; inventories rose 11% to $2.0B.",
+    "The company also announced a CEO succession plan in a separate release the same day."
+  ],
+  "otherDetail": "Other income, net, was $5.9M, down from $13.7M a year ago, mainly on lower interest income from smaller cash balances and lower interest rates.",
+  "footerNote": "Region dollar figures are from the Form 10-Q for the quarter (the release gives only percentage changes by region) and sum exactly to revenue. Lululemon calls this fiscal year '2025' \u2014 it ends February 1, 2026. Comparable sales are on a one-week shifted basis because fiscal 2024 had a 53rd week.",
+  "pngFooterNote": "Region dollars are from the 10-Q; fiscal 2025 ends Feb 1, 2026.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000054/lulu-20251102xex991.htm"
+    },
+    {
+      "label": "Form 10-Q for region detail (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000055/lulu-20251102.htm"
+    }
+  ]
+}
