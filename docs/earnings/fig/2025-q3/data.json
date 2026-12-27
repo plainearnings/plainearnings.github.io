@@ -1,0 +1,137 @@
+{
+  "company": "Figma",
+  "flow": {
+    "costOfRevenueM": 83.884,
+    "grossProfitM": 190.289,
+    "netIncomeM": -1097.015,
+    "operatingIncomeM": -1136.78,
+    "opex": [
+      {
+        "amountM": 680.885,
+        "name": "Research & development",
+        "note": "Building the design platform and its AI features \u2014 includes $585.7M of stock pay."
+      },
+      {
+        "amountM": 274.759,
+        "name": "Sales & marketing",
+        "note": "Selling seats to design and product teams \u2014 includes $185.5M of stock pay."
+      },
+      {
+        "amountM": 371.425,
+        "name": "General & administrative",
+        "note": "Running the company day to day \u2014 includes $324.1M of stock pay."
+      }
+    ],
+    "otherIncomeM": 29.305,
+    "revenueM": 274.173,
+    "taxM": -10.46
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Subscriptions & AI credits"
+    },
+    {
+      "amount": -30.6,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -248.34,
+      "label": "R&D"
+    },
+    {
+      "amount": -100.21,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -135.47,
+      "label": "G&A"
+    },
+    {
+      "amount": 10.69,
+      "label": "Other income"
+    },
+    {
+      "amount": 3.82,
+      "label": "Tax benefit"
+    },
+    {
+      "amount": -400.12,
+      "label": "Net loss"
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference. Costs ran to about $515 per $100 of revenue, partly offset by other income and a tax benefit \u2014 the extra is the loss, mostly non-cash stock pay rather than cash spent.",
+  "footerNote": "GAAP figures include $1.14B of stock-based compensation, including a $976M one-time IPO charge.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago \u2014 a quarterly record, crossing a $1B annual revenue run rate",
+      "value": "+38%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "net loss per share, basic and diluted",
+      "value": "\u2212$2.72"
+    },
+    {
+      "label": "Non-GAAP operating income",
+      "note": "12% margin",
+      "value": "$34M"
+    },
+    {
+      "label": "Paid customers >$10k ARR",
+      "note": "plus 1,262 customers over $100k ARR",
+      "value": "12,910"
+    }
+  ],
+  "oneTimers": [
+    "Figma listed on the NYSE in July 2025, and the IPO triggered a one-time stock-based compensation charge of $975.7M recognized this quarter. Total stock-based compensation was $1,138M, versus $88M in Q3 2024 before the IPO; cost of revenue alone included $43.0M of it. Figma also paid $29.8M of employer payroll taxes on employee stock transactions, mainly tied to RSU releases."
+  ],
+  "otherDetail": "Other income of $29.3M, net \u2014 $15.7M of interest on Figma's cash and marketable securities ($1.6B at quarter end), a $7.7M unrealized gain on equity securities, and $6.4M of other income, partly offset by $0.5M of other expense.",
+  "periodEnd": "2025-09-30",
+  "pngFooterNote": "GAAP figures include $976M one-time IPO stock compensation.",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "reportedDate": "2025-11-05",
+  "revenueYoY": "+38%",
+  "segments": [
+    {
+      "amountM": 274.173,
+      "name": "Subscriptions & AI credits",
+      "note": "Design-tool subscriptions (per-seat plans for Figma and its platform products, including AI features like Figma Make). Figma reports one revenue stream.",
+      "yoy": "+38%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828025049555/q325pressrelease.htm"
+    },
+    {
+      "label": "Quarterly report \u2014 Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828025049683/fig-20250930.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+38%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue grew 38% YoY to $274M \u2014 a quarterly record that crossed a $1B annual revenue run rate \u2014 and net dollar retention rose to 131%, meaning existing customers spent 31% more than a year ago.",
+      "title": "Record revenue"
+    },
+    {
+      "stat": "12,910",
+      "statColor": "#3d7bc8",
+      "text": "Paid customers paying over $10k a year reached 12,910, up over 1,000 in the quarter, including 1,262 over $100k, as AI products like Figma Make spread to new teams.",
+      "title": "Bigger customers"
+    },
+    {
+      "stat": "$976M",
+      "statColor": "#b8443c",
+      "text": "A one-time $976M stock-compensation charge from Figma's July 2025 IPO made up most of the quarter's $1.14B total stock pay. Without stock pay and related items, Figma earned $34M of operating income and $62M of net income (non-GAAP), and adjusted free cash flow was $49M.",
+      "title": "IPO stock pay is the loss"
+    }
+  ],
+  "ticker": "FIG",
+  "verdict": "Figma grew revenue 38% to a record $274M with net dollar retention of 131%, but a $976M one-time IPO stock-compensation charge drove a $1.10B GAAP net loss; excluding stock pay and related items, operations earned $34M."
+}

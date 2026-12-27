@@ -1,0 +1,169 @@
+{
+  "ticker": "CRCL",
+  "company": "Circle",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "periodEnd": "2025-09-30",
+  "reportedDate": "2025-11-12",
+  "verdict": "Circle grew revenue 66% to $740M as USDC in circulation more than doubled to $73.7B, and net income tripled to $214M \u2014 helped by a $61M tax benefit and $72M of other income on top of $81M of operating income.",
+  "revenueYoY": "+66%",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "Total revenue and reserve income was $740M, up from $446M a year ago",
+      "value": "+66%"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "note": "net income was $214M",
+      "value": "$0.64"
+    },
+    {
+      "label": "USDC in circulation",
+      "note": "End of period, up 108% YoY; average USDC in circulation was $67.8B, up 97%",
+      "value": "$73.7B"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "note": "Up 78% YoY (non-GAAP \u2014 see one-time items)",
+      "value": "$166M"
+    }
+  ],
+  "segments": [
+    {
+      "amountM": 711.241,
+      "name": "Reserve income",
+      "note": "Interest earned on the cash and U.S. Treasuries backing USDC (a dollar-tracking crypto token). Average USDC in circulation rose 97%, partly offset by a 96-basis-point fall in the reserve return rate to 4.2%.",
+      "yoy": "+60%"
+    },
+    {
+      "amountM": 28.518,
+      "name": "Other revenue",
+      "note": "Transaction, subscription and services revenue \u2014 up $28M from just $0.5M a year ago as subscription, services and transaction revenue grew strongly.",
+      "yoy": "+5,114%"
+    }
+  ],
+  "flow": {
+    "costOfRevenueM": 447.612,
+    "grossProfitM": 292.147,
+    "netIncomeM": 214.385,
+    "operatingIncomeM": 81.02,
+    "opex": [
+      {
+        "amountM": 129.295,
+        "name": "Compensation",
+        "note": "Pay and benefits for staff, including stock-based compensation (total stock pay across the company was $59.1M)."
+      },
+      {
+        "amountM": 45.477,
+        "name": "General & administrative",
+        "note": "Running the company \u2014 offices, legal, finance and admin."
+      },
+      {
+        "amountM": 23.002,
+        "name": "Depreciation & amortization",
+        "note": "Spreading the cost of software, equipment and acquired assets over their useful lives."
+      },
+      {
+        "amountM": 9.401,
+        "name": "IT infrastructure",
+        "note": "The computing and systems that run the platform."
+      },
+      {
+        "amountM": 5.623,
+        "name": "Marketing",
+        "note": "Promoting USDC and Circle's platform."
+      },
+      {
+        "amountM": -1.671,
+        "name": "Digital asset gains",
+        "note": "A $1.7M gain \u2014 digital assets held in day-to-day operations rose slightly in value."
+      }
+    ],
+    "otherIncomeM": 72.071,
+    "revenueM": 739.759,
+    "taxM": -61.294
+  },
+  "follow100": [
+    {
+      "amount": 96.14,
+      "label": "Reserve income"
+    },
+    {
+      "amount": 3.86,
+      "label": "Other revenue"
+    },
+    {
+      "amount": -60.51,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -17.48,
+      "label": "Compensation"
+    },
+    {
+      "amount": -6.15,
+      "label": "G&A"
+    },
+    {
+      "amount": -3.11,
+      "label": "Depreciation & amort."
+    },
+    {
+      "amount": -1.27,
+      "label": "IT infrastructure"
+    },
+    {
+      "amount": -0.76,
+      "label": "Marketing"
+    },
+    {
+      "amount": 0.23,
+      "label": "Digital asset losses"
+    },
+    {
+      "amount": 9.74,
+      "label": "Other income"
+    },
+    {
+      "amount": 8.29,
+      "label": "Tax"
+    },
+    {
+      "amount": 28.98,
+      "label": "Kept as profit"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$73.7B",
+      "statColor": "#3d7bc8",
+      "text": "USDC in circulation ended the quarter at $73.7B, up 108% YoY, and average balances rose 97% to $67.8B \u2014 the main driver of the 60% rise in reserve income, even as the reserve return rate fell to 4.2%.",
+      "title": "USDC more than doubled"
+    },
+    {
+      "stat": "39%",
+      "statColor": "#3e8e5a",
+      "text": "After paying distribution partners, Circle kept $292M \u2014 39% of revenue, down about 3 percentage points from a year ago as distribution payments grew with USDC balances and Coinbase's on-platform holdings.",
+      "title": "About 39 cents kept per dollar"
+    },
+    {
+      "stat": "$214M",
+      "statColor": "#b8443c",
+      "text": "Operating income was $81M, but net income reached $214M thanks to $72M of other income and a $61M income-tax benefit tied to stock-based compensation, research tax credits and new U.S. tax legislation.",
+      "title": "Tax benefit lifted profit"
+    }
+  ],
+  "oneTimers": [
+    "Net income includes a $61.3M income-tax benefit (from stock-based compensation, research and development tax credits and recently enacted U.S. tax legislation) and a $48M benefit from the fall in fair value of convertible debt as Circle's share price fell. Stock-based compensation was $59.1M, up from $12.8M a year ago, and operating expenses include $3.0M of legal expenses Circle excludes from its non-GAAP Adjusted EBITDA of $166M."
+  ],
+  "otherDetail": "Other income of $72.1M, net \u2014 mainly a $56.2M gain from the fall in fair value of convertible debt, warrant liability and embedded derivatives as Circle's share price fell (including a $48M benefit on the convertible debt alone), plus $13.5M of interest earned on corporate cash and $2.3M of gains on digital-asset and strategic investments.",
+  "footerNote": "Circle's cost of revenue is mostly the cut of reserve income paid to USDC distribution partners like Coinbase.",
+  "pngFooterNote": "Cost of revenue is mostly paid to USDC distribution partners.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604225000045/nolivelinksversion_q3202.htm"
+    }
+  ]
+}

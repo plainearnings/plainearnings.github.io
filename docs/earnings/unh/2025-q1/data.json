@@ -1,0 +1,155 @@
+{
+  "company": "UnitedHealth Group",
+  "flow": {
+    "costOfRevenueM": 85801,
+    "grossProfitM": 23774,
+    "netIncomeM": 6474,
+    "operatingIncomeM": 9119,
+    "opex": [
+      {
+        "amountM": 13594,
+        "name": "Operating costs",
+        "note": "The day-to-day cost of running the company \u2014 people, technology and offices. At 12.4% of revenue (the operating cost ratio, down from 14.1% a year ago), it reflects revenue impacts from Medicare Part D program changes and increased technological and other operating efficiencies across UnitedHealthcare and Optum."
+      },
+      {
+        "amountM": 1061,
+        "name": "Depreciation and amortization",
+        "note": "A non-cash charge spreading the cost of buildings, equipment, software and acquired businesses over their useful lives."
+      }
+    ],
+    "otherIncomeM": -1013,
+    "revenueM": 109575,
+    "taxM": 1632
+  },
+  "follow100": [
+    {
+      "amount": 78.97,
+      "label": "Premiums"
+    },
+    {
+      "amount": 11.9,
+      "label": "Products"
+    },
+    {
+      "amount": 8.19,
+      "label": "Services"
+    },
+    {
+      "amount": 0.94,
+      "label": "Investment and other income"
+    },
+    {
+      "amount": -78.3,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -12.41,
+      "label": "Operating costs"
+    },
+    {
+      "amount": -0.97,
+      "label": "Depreciation"
+    },
+    {
+      "amount": -0.92,
+      "label": "Other expense"
+    },
+    {
+      "amount": -1.49,
+      "label": "Tax"
+    },
+    {
+      "amount": 5.91,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows may not add exactly due to rounding.",
+  "footerNote": "Net earnings of $6,474M include $182M belonging to noncontrolling interests; $6,292M is attributable to common shareholders \u2014 $6.85 per share. Cost of revenue is medical costs ($73,411M) plus cost of products sold ($12,390M).",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "$109.6B in revenue, vs $99.8B a year ago",
+      "value": "+10%"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "note": "vs a loss of $1.53 a year ago; adjusted EPS was $7.20",
+      "value": "$6.85"
+    },
+    {
+      "label": "Medical care ratio",
+      "note": "Share of premiums paid out as medical care \u2014 up from 84.3% a year ago",
+      "value": "84.8%"
+    },
+    {
+      "label": "Earnings from operations",
+      "note": "UnitedHealthcare $5.2B, Optum $3.9B \u2014 up from $7.9B a year ago",
+      "value": "$9.1B"
+    }
+  ],
+  "oneTimers": [
+    "A $15M loss on the sale of a subsidiary and subsidiaries held for sale, tied to the remaining South American businesses UnitedHealth is exiting.",
+    "The quarter's adjusted EPS of $7.20 (versus $6.85 GAAP) excludes $417M of intangible amortization ($315M after tax, $0.35 per share). There were no cyberattack direct-response or South American adjustments in adjusted EPS this quarter."
+  ],
+  "otherDetail": "Other expense of $1,013M is $998M of interest expense plus a $15M loss on sale of subsidiary and subsidiaries held for sale (mainly the remaining South American businesses). Investment income is not in this line \u2014 it is already counted in revenue.",
+  "periodEnd": "2025-03-31",
+  "pngFooterNote": "Net earnings include $182M for noncontrolling interests.",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2025-04-17",
+  "revenueYoY": "+10%",
+  "segments": [
+    {
+      "amountM": 86534,
+      "name": "Premiums",
+      "note": "Health-insurance premiums from members, employers and government programs \u2014 the money people pay for coverage. UnitedHealthcare served 50.1 million people with medical benefits, up 780,000 since year-end, and Medicare & Retirement revenue grew to $41.7B from $35.5B a year ago.",
+      "yoy": "+11%"
+    },
+    {
+      "amountM": 13036,
+      "name": "Products",
+      "note": "Prescription drugs and other products sold, mainly through Optum Rx pharmacies, where adjusted scripts grew to 408 million from 395 million a year ago.",
+      "yoy": "+9%"
+    },
+    {
+      "amountM": 8972,
+      "name": "Services",
+      "note": "Fees for delivering care and for health technology and data services, mainly from Optum Health clinics and Optum Insight.",
+      "yoy": "+1%"
+    },
+    {
+      "amountM": 1033,
+      "name": "Investment and other income",
+      "note": "Income from the company's investment portfolio and other small sources \u2014 up from $1,011M a year ago.",
+      "yoy": "+2%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000123/a2025q1exhibit991.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "84.8%",
+      "statColor": "#c25b4e",
+      "text": "The medical care ratio \u2014 the share of premiums paid out as medical care \u2014 rose to 84.8% from 84.3% a year ago, on ongoing Medicare funding reductions, member mix and higher senior care activity, partly offset by Medicare Part D program changes. UnitedHealthcare operating earnings still rose to $5.2B from $4.4B a year ago.",
+      "title": "Senior care activity ran hot"
+    },
+    {
+      "stat": "$3.9B",
+      "statColor": "#3d7bc8",
+      "text": "Optum earned $3.9B from operations, up from $3.5B a year ago, led by Optum Rx revenue growth to $35.1B and Optum Insight earnings of $961M. Optum Health earnings fell to $1.6B from $1.9B, as member-profile changes affected planned reimbursement.",
+      "title": "Optum grew, led by Optum Rx"
+    },
+    {
+      "stat": "$24.65",
+      "statColor": "#5b6b7c",
+      "text": "UnitedHealth revised its 2025 outlook to net earnings of $24.65 to $25.15 a share and adjusted earnings of $26.00 to $26.50, citing heightened Medicare Advantage care activity and Optum Health member-profile and Medicare funding pressures. Cash flow from operations was $5.5B in the quarter.",
+      "title": "Full-year outlook revised"
+    }
+  ],
+  "ticker": "UNH",
+  "verdict": "UnitedHealth Group's revenue grew 10% to $109.6B and operating earnings rose to $9.1B, or $6.85 a share, but higher Medicare Advantage care activity led it to revise its full-year outlook to $24.65 to $25.15 a share."
+}

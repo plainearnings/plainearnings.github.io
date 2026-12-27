@@ -1,0 +1,157 @@
+{
+  "company": "Roblox",
+  "flow": {
+    "costOfRevenueM": 236,
+    "grossProfitM": 845,
+    "netIncomeM": -280,
+    "operatingIncomeM": -322,
+    "opex": [
+      {
+        "amountM": 316,
+        "name": "Developer exchange fees",
+        "note": "The cut paid out to creators when players spend Robux in their games \u2014 up 52% as engagement surged, nearly double the payout of two years earlier."
+      },
+      {
+        "amountM": 261,
+        "name": "Infrastructure and trust & safety",
+        "note": "Servers and computing plus the safety operation that polices the platform \u2014 up 18%, largely third-party cloud costs to support far more concurrent players."
+      },
+      {
+        "amountM": 385,
+        "name": "Research & development",
+        "note": "Building the platform, tools and AI features \u2014 up 6%."
+      },
+      {
+        "amountM": 152,
+        "name": "General & administrative",
+        "note": "Running the company day to day \u2014 up 44%."
+      },
+      {
+        "amountM": 53,
+        "name": "Sales & marketing",
+        "note": "Winning new players and creators \u2014 up 46%."
+      }
+    ],
+    "otherIncomeM": 43,
+    "revenueM": 1081,
+    "taxM": 1
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Platform revenue"
+    },
+    {
+      "amount": -21.83,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -29.23,
+      "label": "Developer exchange fees"
+    },
+    {
+      "amount": -24.14,
+      "label": "Infrastructure and trust & safety"
+    },
+    {
+      "amount": -35.62,
+      "label": "R&D"
+    },
+    {
+      "amount": -14.06,
+      "label": "G&A"
+    },
+    {
+      "amount": -4.9,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": 3.98,
+      "label": "Other income"
+    },
+    {
+      "amount": -0.09,
+      "label": "Tax"
+    },
+    {
+      "amount": -25.9,
+      "label": "Net loss"
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference. Costs ran to about $130 per $100 of revenue \u2014 the extra is the loss, covered by cash the company already had.",
+  "footerNote": "Loss quarter: the $280M shortfall is covered by cash on hand.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+21%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "net loss per share, vs \u2212$0.32 a year ago",
+      "value": "\u2212$0.41"
+    },
+    {
+      "label": "Bookings",
+      "note": "+51% YoY \u2014 the cash players actually spent",
+      "value": "$1.44B"
+    },
+    {
+      "label": "Daily active users",
+      "note": "+41% YoY; hours engaged 27.4B, up 58%",
+      "value": "111.8M"
+    }
+  ],
+  "oneTimers": [
+    "Revenue is not the cash in: bookings were $1,438M but revenue was $1,081M. Roblox defers most bookings and recognizes them over the 27-month average paying-user lifetime, so reported revenue lags the cash by design \u2014 deferred revenue alone rose $363M in the quarter.",
+    "The year-ago comparison is flattered: Q2 2024 revenue included a $58.9M one-time acceleration when Roblox shortened its estimated paying-user lifetime from 28 to 27 months, which makes this quarter's 21% revenue growth look smaller than the underlying bookings growth.",
+    "GAAP expenses include $285M of stock-based compensation \u2014 pay in shares, not cash. Excluding it, the deferred-revenue build and other non-cash items, Adjusted EBITDA was $18M."
+  ],
+  "otherDetail": "Interest and other items netted about +$44M: $48.8M of interest earned on Roblox's investment pile and $5.1M of other income, minus $10.3M of interest expense.",
+  "periodEnd": "2025-06-30",
+  "pngFooterNote": "Loss quarter: $280M shortfall covered by cash on hand.",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "reportedDate": "2025-07-31",
+  "revenueYoY": "+21%",
+  "segments": [
+    {
+      "amountM": 1081,
+      "name": "Platform revenue",
+      "note": "Sales of Robux (the platform's virtual currency) and subscriptions, recognized gradually over the ~27 months players are expected to keep spending. The cash collected upfront ('bookings') was $1,438M.",
+      "yoy": "+21%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1315098/000131509825000261/rblx-20250630xexhibit991.htm"
+    },
+    {
+      "label": "Official shareholder letter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1315098/000131509825000261/q225shletterex992.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "111.8M",
+      "statColor": "#3d7bc8",
+      "text": "Daily active users rose 41% to 111.8 million and hours engaged jumped 58% to 27.4 billion, with monthly unique payers up 42% to a record 23.4 million \u2014 helped by viral hits like Grow a Garden.",
+      "title": "The audience jumped past 110 million"
+    },
+    {
+      "stat": "$1.44B",
+      "statColor": "#3d7bc8",
+      "text": "Bookings \u2014 Robux cash sales \u2014 reached $1,438M, operating cash flow was $199M and free cash flow $177M despite the accounting loss: players pay upfront, and $285M of costs were stock pay, not cash. Management raised its 2025 guidance.",
+      "title": "Bookings jumped 51%"
+    },
+    {
+      "stat": "$280M",
+      "statColor": "#b8443c",
+      "text": "The net loss grew from $207M a year ago to $280M as creator payouts rose 52% to $316M and cloud infrastructure spending climbed with traffic. Adjusted EBITDA was $18M, down from $67M a year ago.",
+      "title": "The loss widened anyway"
+    }
+  ],
+  "ticker": "RBLX",
+  "verdict": "Roblox grew revenue 21% to $1.08B and bookings 51% to $1.44B as daily users jumped 41% to 111.8 million, but paying creators 52% more widened its loss to $280M."
+}
