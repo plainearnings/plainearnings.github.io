@@ -1,0 +1,134 @@
+{
+  "company": "Rocket Lab",
+  "flow": {
+    "costOfRevenueM": 98.11,
+    "grossProfitM": 46.388,
+    "netIncomeM": -66.414,
+    "operatingIncomeM": -59.639,
+    "opex": [
+      {
+        "amountM": 66.134,
+        "name": "Research and development, net",
+        "note": "Developing the Neutron rocket, Electron and spacecraft \u2014 up 66% from $40M a year earlier."
+      },
+      {
+        "amountM": 39.893,
+        "name": "Selling, general and administrative",
+        "note": "Running and selling the company \u2014 up 31% from $31M a year earlier, including $5M of Geost deal costs."
+      }
+    ],
+    "otherIncomeM": -3.837,
+    "revenueM": 144.498,
+    "taxM": 2.938
+  },
+  "follow100": [
+    {
+      "amount": 64.17,
+      "label": "Product revenues"
+    },
+    {
+      "amount": 35.83,
+      "label": "Service revenues"
+    },
+    {
+      "amount": -67.9,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -45.77,
+      "label": "R&D"
+    },
+    {
+      "amount": -27.61,
+      "label": "SG&A"
+    },
+    {
+      "amount": -2.66,
+      "label": "Other expense"
+    },
+    {
+      "amount": -2.03,
+      "label": "Tax"
+    },
+    {
+      "amount": -45.96,
+      "label": "Net loss"
+    }
+  ],
+  "footerNote": "Net loss is the filed $66.4M; the loss per share was \u2212$0.13.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "Revenue was a record $144M, up from $106M in Q2 2024",
+      "value": "+36%"
+    },
+    {
+      "label": "EPS (GAAP, diluted)",
+      "note": "Basic and diluted; net loss was $66M, vs $42M a year earlier",
+      "value": "\u2212$0.13"
+    },
+    {
+      "label": "Gross margin",
+      "note": "GAAP gross margin expanded from 25.6% a year earlier; non-GAAP was 36.9%",
+      "value": "32.1%"
+    },
+    {
+      "label": "Cash",
+      "note": "Cash and equivalents at June 30, plus $185M in marketable securities",
+      "value": "$564M"
+    }
+  ],
+  "oneTimers": [
+    "The quarter included $5.0M of transaction costs (excluded from the company's non-GAAP figures) for the pending Geost acquisition, expected to close shortly for $275M in cash and equity plus up to $50M of earnout.",
+    "Despite the pre-tax loss, Rocket Lab recorded a $2.9M income tax provision, widening the net loss from $63.5M before tax to $66.4M."
+  ],
+  "otherDetail": "Other expense was $3.8M net: $2.4M of net interest expense, $1.0M of other expense and a $0.5M foreign-exchange loss.",
+  "periodEnd": "2025-06-30",
+  "pngFooterNote": "Net loss $66.4M; Neutron R&D drove the loss.",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "reportedDate": "2025-08-07",
+  "revenueYoY": "+36%",
+  "segments": [
+    {
+      "amountM": 92.725,
+      "name": "Product revenues",
+      "note": "Spacecraft, satellite components and systems sold \u2014 reaction wheels, propulsion, solar power and the Photon spacecraft platform.",
+      "yoy": "+28%"
+    },
+    {
+      "amountM": 51.773,
+      "name": "Service revenues",
+      "note": "Launch services (Electron and HASTE missions) and mission services \u2014 flying and operating things in space for customers. Five Electron missions flew in the quarter.",
+      "yoy": "+52%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 Form 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828025038900/rklb-08072025ex991.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "36%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue hit a record $144M, up 36% year over year, as service revenues rose 52% to $52M on five Electron launches. Rocket Lab also moved into production on its $515M Space Development Agency constellation build and progressed the Geost acquisition.",
+      "title": "Record revenue, services up 52%"
+    },
+    {
+      "stat": "32.1%",
+      "statColor": "#3e8e5a",
+      "text": "GAAP gross margin rose to 32.1%, up from 25.6% a year ago \u2014 gross profit jumped 71% to $46M as higher-margin space systems and launch work grows.",
+      "title": "Gross margin expanded sharply"
+    },
+    {
+      "stat": "$66M",
+      "statColor": "#b8443c",
+      "text": "R&D jumped 66% to $66M as the Neutron program ramps, so the operating loss widened to $60M and the net loss to $66M, from $42M a year ago. Adjusted EBITDA loss was $28M.",
+      "title": "Neutron spending widened the loss"
+    }
+  ],
+  "ticker": "RKLB",
+  "verdict": "Rocket Lab posted record quarterly revenue of $144M, up 36%, with gross margin expanding to 32.1% \u2014 but Neutron development still outran gross profit, widening the net loss to $66M."
+}

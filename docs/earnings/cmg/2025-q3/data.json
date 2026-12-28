@@ -1,0 +1,161 @@
+{
+  "company": "Chipotle",
+  "flow": {
+    "costName": "Restaurant operating costs",
+    "costOfRevenueM": 2267.861,
+    "costPlain": "Everything it costs to run the restaurants themselves: food, beverage and packaging ($902M), crew labor ($757M), occupancy ($158M) and other operating costs ($450M).",
+    "grossName": "Restaurant-level profit",
+    "grossProfitM": 735.583,
+    "netIncomeM": 382.103,
+    "operatingIncomeM": 477.172,
+    "opex": [
+      {
+        "amountM": 146.742,
+        "name": "General and administrative",
+        "note": "Running the company above the restaurant level \u2014 headquarters, marketing and support. It rose from $127M a year ago, when stock pay was cut by equity awards forfeited by the former CEO; excluding $8.1M of retention stock grants, adjusted G&A was $138.7M."
+      },
+      {
+        "amountM": 90.524,
+        "name": "Depreciation and amortization",
+        "note": "Spreading the cost of restaurant build-outs, equipment and technology.",
+        "shortName": "Depreciation & amort."
+      },
+      {
+        "amountM": 13.741,
+        "name": "Pre-opening costs",
+        "note": "Costs to open new restaurants before they serve their first burrito bowl.",
+        "shortName": "Pre-opening"
+      },
+      {
+        "amountM": 7.404,
+        "name": "Impairment and closure costs",
+        "note": "Writing down or closing underperforming locations, and disposing of assets.",
+        "shortName": "Impairment & closures"
+      }
+    ],
+    "otherIncomeM": 19.789,
+    "revenueM": 3003.444,
+    "taxM": 114.858
+  },
+  "follow100": [
+    {
+      "amount": 99.53,
+      "label": "Food & beverage revenue"
+    },
+    {
+      "amount": 0.47,
+      "label": "Delivery service revenue"
+    },
+    {
+      "amount": -75.51,
+      "label": "Restaurant operating costs"
+    },
+    {
+      "amount": -4.89,
+      "label": "G&A"
+    },
+    {
+      "amount": -3.01,
+      "label": "Depreciation & amort."
+    },
+    {
+      "amount": -0.46,
+      "label": "Pre-opening"
+    },
+    {
+      "amount": -0.25,
+      "label": "Impairment & closures"
+    },
+    {
+      "amount": 0.66,
+      "label": "Other income"
+    },
+    {
+      "amount": -3.82,
+      "label": "Tax"
+    },
+    {
+      "amount": 12.72,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Three-quarters of every $100 never leaves the restaurant \u2014 ingredients, crew and rent eat it on site. Rows may not add exactly due to rounding.",
+  "footerNote": "Chipotle doesn't report gross profit; the middle step is its own 'restaurant-level operating profit' \u2014 revenue minus the four costs of running the restaurants.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+7.5% YoY",
+      "value": "$3.0B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "adjusted EPS was also $0.29",
+      "value": "$0.29"
+    },
+    {
+      "label": "Comparable sales",
+      "note": "transactions -0.8%, check +1.1%",
+      "value": "+0.3%"
+    },
+    {
+      "label": "Restaurant-level margin",
+      "note": "of revenue, at the store level",
+      "value": "24.5%"
+    }
+  ],
+  "oneTimers": [
+    "Adjusted net income of $389.9M excludes $8.1M of stock-based compensation for retention grants to key executives in connection with the CEO transition ($7.8M after tax).",
+    "G&A comparisons are flattered a year ago: Q3 2024 G&A included a $27.9M expense reduction from equity awards forfeited by the former CEO, so adjusted G&A actually fell to $138.7M from $149.3M.",
+    "Chipotle repurchased $686.5M of its own stock in the quarter at an average of $42.39; about $652.3M of buyback authorization remained at September 30, including a new $500M approved September 3."
+  ],
+  "otherDetail": "Interest and other income, net, was $19.8M \u2014 mostly interest earned on Chipotle's cash and investments, down from $29.3M a year ago.",
+  "periodEnd": "2025-09-30",
+  "pngFooterNote": "The middle step is Chipotle's restaurant-level operating profit.",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "reportedDate": "2025-10-29",
+  "revenueYoY": "+7.5%",
+  "segments": [
+    {
+      "amountM": 2989.255,
+      "name": "Food and beverage revenue",
+      "note": "Burritos, bowls and drinks across 3,916 company-owned restaurants. Digital orders were 36.7% of this revenue, and 84 new company-owned restaurants opened in the quarter \u2014 64 of them with a Chipotlane drive-thru.",
+      "yoy": "+7.6%"
+    },
+    {
+      "amountM": 14.189,
+      "name": "Delivery service revenue",
+      "note": "Delivery fees Chipotle collects on orders placed through its own app and website \u2014 a sliver next to the food itself.",
+      "shortName": "Delivery",
+      "yoy": "-8.7%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR 8-K Ex 99.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000086/cmg-20251029xex991.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+0.3%",
+      "statColor": "#3d7bc8",
+      "text": "Comparable sales rose 0.3% \u2014 a 1.1% larger average check outweighing 0.8% fewer transactions. Revenue still grew 7.5% thanks to new restaurants, and digital sales were 36.7% of food and beverage revenue. Chipotle guided full-year 2025 comparable sales to a low-single-digit decline.",
+      "title": "Comparable sales barely turned positive"
+    },
+    {
+      "stat": "84",
+      "statColor": "#3e8e5a",
+      "text": "Chipotle opened 84 company-owned restaurants (64 with a Chipotlane) plus two international partner-operated locations, reaching 3,916 company-owned and seven partner-operated restaurants. It guided to 315\u2013345 openings in 2025 and 350\u2013370 in 2026.",
+      "title": "84 new restaurants opened"
+    },
+    {
+      "stat": "24.5%",
+      "statColor": "#5b6b7c",
+      "text": "Restaurant-level margin fell to 24.5% from 25.5% as labor rose to 25.2% of revenue and other operating costs to 15.0%, partly offset by food costs easing to 30.0% despite beef and chicken inflation and new tariffs. Operating margin fell to 15.9% from 16.9%.",
+      "title": "Restaurant margins narrowed"
+    }
+  ],
+  "ticker": "CMG",
+  "verdict": "Chipotle grew revenue 7.5% to $3.0B on new restaurants and a small 0.3% rise in comparable sales, but profit eased to $382M from $387M as restaurant margins narrowed and G&A rose."
+}

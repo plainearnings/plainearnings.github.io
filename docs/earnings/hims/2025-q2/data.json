@@ -1,0 +1,161 @@
+{
+  "company": "Hims & Hers",
+  "flow": {
+    "costOfRevenueM": 128.637,
+    "grossProfitM": 416.196,
+    "netIncomeM": 42.505,
+    "operatingIncomeM": 26.723,
+    "opex": [
+      {
+        "amountM": 217.862,
+        "name": "Marketing",
+        "note": "Ads and the cost of signing up new customers \u2014 the biggest running cost, at 40% of sales."
+      },
+      {
+        "amountM": 66.49,
+        "name": "Operations and support",
+        "note": "Fulfilling orders, running pharmacies and supporting customers."
+      },
+      {
+        "amountM": 37.848,
+        "name": "Technology and development",
+        "note": "Building the app, website and clinical tools, and paying the engineers behind them \u2014 roughly double a year ago."
+      },
+      {
+        "amountM": 67.273,
+        "name": "General and administrative",
+        "note": "Running the company \u2014 finance, legal and admin; includes $22M of stock pay."
+      }
+    ],
+    "otherIncomeM": 6.13,
+    "revenueM": 544.833,
+    "taxM": -9.652
+  },
+  "follow100": [
+    {
+      "amount": 98.54,
+      "label": "Online revenue"
+    },
+    {
+      "amount": 1.46,
+      "label": "Wholesale revenue"
+    },
+    {
+      "amount": -23.61,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -39.99,
+      "label": "Marketing"
+    },
+    {
+      "amount": -12.2,
+      "label": "Operations & support"
+    },
+    {
+      "amount": -6.95,
+      "label": "Tech & development"
+    },
+    {
+      "amount": -12.35,
+      "label": "General & admin"
+    },
+    {
+      "amount": 1.13,
+      "label": "Other income"
+    },
+    {
+      "amount": 1.77,
+      "label": "Tax benefit"
+    },
+    {
+      "amount": 7.8,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "Filed in thousands; shown in $M to three decimals so the lines add up.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "Revenue was $545M, vs $316M a year ago",
+      "value": "+73%"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "note": "net income was $43M, vs $13M a year ago",
+      "value": "$0.17"
+    },
+    {
+      "label": "Subscribers",
+      "note": "Up 31% YoY \u2014 people on a recurring subscription plan at quarter end",
+      "value": "2.4M"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "note": "15% margin (non-GAAP), more than double a year ago",
+      "value": "$82M"
+    }
+  ],
+  "oneTimers": [
+    "Tax benefit ($9.7M): the company recorded a benefit instead of a tax bill, mainly a windfall tax benefit on stock-compensation activity plus research credits (10-Q). It lifted net income from $32.9M before tax to $42.5M \u2014 not something to count on every quarter.",
+    "Acquisition and transaction-related costs ($6.2M): deal costs the company adds back in Adjusted EBITDA, vs just $0.6M a year ago \u2014 the quarter it agreed to buy European platform Zava, which closed in July 2025.",
+    "Stock-based compensation ($35.7M): a real, recurring cost of paying employees in shares \u2014 excluded from Adjusted EBITDA, but it dilutes shareholders."
+  ],
+  "otherDetail": "Other income was $6.1M, net \u2014 almost entirely $6.1M of net interest income, less a negligible $0.01M of other expense. A $9.7M tax benefit then lifted net income above both operating and pre-tax income.",
+  "periodEnd": "2025-06-30",
+  "pngFooterNote": "Filed in thousands; shown in $M so lines add up.",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "reportedDate": "2025-08-04",
+  "revenueYoY": "+73%",
+  "segments": [
+    {
+      "amountM": 536.88,
+      "name": "Online revenue",
+      "note": "Sales through the website and apps \u2014 telehealth subscriptions for weight loss, hair, skin, sexual health and other treatments, plus the products that go with them.",
+      "yoy": "+75%"
+    },
+    {
+      "amountM": 7.953,
+      "name": "Wholesale revenue",
+      "note": "Sales of products through retail stores and platform partners \u2014 a small side channel, and shrinking.",
+      "yoy": "-10%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000248/hims-20250630x8xkearningsr.htm"
+    },
+    {
+      "label": "Official shareholder letter \u2014 8-K Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000248/finalq22025shareholderle.htm"
+    },
+    {
+      "label": "Quarterly report \u2014 10-Q for Q2 2025 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000250/hims-20250630.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+73%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue rose 73% to $545M as subscribers grew 31% to 2.4 million and monthly online revenue per subscriber rose 30% to $74. Adjusted EBITDA more than doubled to $82M, a 15% margin.",
+      "title": "Growth was very fast"
+    },
+    {
+      "stat": "76%",
+      "statColor": "#b8443c",
+      "text": "Gross margin was 76%, down from 81% a year ago. The 10-Q blames newer offerings, including GLP-1 weight-loss products with higher product, packaging and shipping costs, priced to attract new customers. Marketing still took 40% of sales.",
+      "title": "Margins are thinner"
+    },
+    {
+      "stat": "$43M",
+      "statColor": "#3e8e5a",
+      "text": "Net income more than tripled from $13M a year ago to $43M, and operating income rose from $11M to $27M. A $9.7M tax benefit \u2014 mainly a windfall from stock-compensation activity, per the 10-Q \u2014 lifted net income well above the $32.9M earned before tax.",
+      "title": "Profit tripled, with help from tax"
+    }
+  ],
+  "ticker": "HIMS",
+  "verdict": "Hims & Hers grew revenue 73% to $545M and more than tripled net income to $43M with 2.4 million subscribers \u2014 though a $10M tax benefit flattered the bottom line and gross margin slipped to 76% as pricier GLP-1 weight-loss products became a bigger part of the mix."
+}

@@ -1,0 +1,153 @@
+{
+  "company": "MercadoLibre",
+  "flow": {
+    "costOfRevenueM": 4200,
+    "grossProfitM": 3209,
+    "netIncomeM": 421,
+    "operatingIncomeM": 724,
+    "opex": [
+      {
+        "amountM": 567,
+        "name": "Product and technology development",
+        "note": "Building and running the marketplace, payments platform and AI tools."
+      },
+      {
+        "amountM": 833,
+        "name": "Sales and marketing",
+        "note": "Advertising and customer acquisition across Latin America, including a push into social commerce and affiliates."
+      },
+      {
+        "amountM": 815,
+        "name": "Provision for doubtful accounts",
+        "note": "Money set aside for loans and credit-card balances that may not be repaid, as the credit book grows \u2014 up 61% YoY."
+      },
+      {
+        "amountM": 270,
+        "name": "General and administrative",
+        "note": "Staff and running the company."
+      }
+    ],
+    "otherIncomeM": -88,
+    "revenueM": 7409,
+    "taxM": 215
+  },
+  "follow100": [
+    {
+      "amount": 56.34,
+      "label": "Commerce"
+    },
+    {
+      "amount": 43.66,
+      "label": "Fintech"
+    },
+    {
+      "amount": -56.69,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -7.65,
+      "label": "Product & tech"
+    },
+    {
+      "amount": -11.24,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -11.0,
+      "label": "Bad-debt provision"
+    },
+    {
+      "amount": -3.64,
+      "label": "General & admin"
+    },
+    {
+      "amount": -1.19,
+      "label": "Other expense"
+    },
+    {
+      "amount": -2.9,
+      "label": "Tax"
+    },
+    {
+      "amount": 5.68,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "MercadoLibre reports 'net revenues and financial income' \u2014 marketplace sales plus Mercado Pago's financial income; its cost line includes financial expenses.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "Net revenues & financial income of $7.4B vs $5.3B in Q3 2024, in dollars; up 49% ignoring currency moves \u2014 the 27th straight quarter above 30%",
+      "value": "+39%"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "note": "Diluted earnings per share, vs $7.83 a year ago; net income was $421M",
+      "value": "$8.32"
+    },
+    {
+      "label": "Gross merchandise volume",
+      "note": "The total value of goods sold on the marketplace (GMV), up 28% in dollars; 77 million unique buyers bought 635 million items",
+      "value": "$16.5B"
+    },
+    {
+      "label": "Total payment volume",
+      "note": "The total value of payments processed by Mercado Pago (TPV), up 41% in dollars; 72 million monthly fintech users",
+      "value": "$71.2B"
+    }
+  ],
+  "oneTimers": [],
+  "otherDetail": "Below operating income, $49M of interest income and other financial gains were outweighed by $35M of interest expense and other financial losses and a $102M currency loss, for a net other expense of $88M.",
+  "periodEnd": "2025-09-30",
+  "pngFooterNote": "Revenue includes Mercado Pago financial income.",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "reportedDate": "2025-10-29",
+  "revenueYoY": "+39%",
+  "segments": [
+    {
+      "amountM": 4174,
+      "name": "Commerce",
+      "note": "Marketplace fees, shipping, first-party product sales, advertising and MELI+ subscriptions. Brazil alone brought in $4.0B of total company revenue.",
+      "yoy": "+33%"
+    },
+    {
+      "amountM": 3235,
+      "name": "Fintech",
+      "note": "Mercado Pago payment fees, financing fees and interest earned on consumer and merchant credit, plus point-of-sale devices. The credit portfolio reached $11.0B, up 83% YoY.",
+      "yoy": "+49%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000048/meli-20251029xex991.htm"
+    },
+    {
+      "label": "Form 10-Q for the quarter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000051/meli-20250930.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+39%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue grew 39% in dollars (49% ignoring currency moves). Cutting Brazil's free-shipping threshold from R$79 to R$19 drove the largest quarterly addition of unique buyers in the company's history there, with Brazil buyers up 29% and items sold up 42%.",
+      "title": "Free shipping bought record buyers"
+    },
+    {
+      "stat": "9.8%",
+      "statColor": "#b8443c",
+      "text": "Operating income rose 30% to $724M, but the margin slipped to 9.8% from 10.5% a year ago as cheaper free shipping, first-party sales, social-commerce marketing and credit expansion cost more. Net income rose only 6% to $421M on larger Argentine-peso currency losses and a higher tax rate.",
+      "title": "Margin spent on purpose"
+    },
+    {
+      "stat": "$11.0B",
+      "statColor": "#3d7bc8",
+      "text": "The loan and credit-card portfolio grew 83% YoY to $11.0B, serving more than 27 million credit users, with a record number of credit cards issued in Brazil. Late loans stayed contained \u2014 the 15\u201390 day non-performing ratio was stable at 6.8% \u2014 while the bad-debt provision reached $815M.",
+      "title": "The credit book keeps ballooning"
+    }
+  ],
+  "ticker": "MELI",
+  "verdict": "MercadoLibre grew revenue 39% to $7.4B as a cheaper free-shipping threshold in Brazil pulled in record numbers of buyers and Mercado Pago processed $71.2B of payments \u2014 but spending on that shipping, first-party sales, social commerce and credit held operating profit to $724M, and larger currency losses plus a higher tax rate limited net income growth to 6%, at $421M."
+}
