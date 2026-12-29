@@ -1,0 +1,183 @@
+{
+  "ticker": "BKNG",
+  "company": "Booking Holdings",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "periodEnd": "2025-09-30",
+  "reportedDate": "2025-10-28",
+  "verdict": "Booking grew revenue 13% to $9.0B on $49.7B of gross bookings, and net income rose 9% to $2.7B even after a $457M write-down of KAYAK, as merchant revenue jumped 23%.",
+  "revenueYoY": "+13%",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$9.0B",
+      "note": "+13% YoY, or +8% on a constant-currency basis"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "value": "$84.41",
+      "note": "Up 14% from $74.34 a year ago \u2014 pre-split; a 25-for-1 split took effect April 2, 2026"
+    },
+    {
+      "label": "Gross bookings",
+      "value": "$49.7B",
+      "note": "Up 14% from a year ago (10% constant currency); room nights rose 8% to 323 million"
+    },
+    {
+      "label": "Adjusted EPS",
+      "value": "$99.50",
+      "note": "Non-GAAP, up 19%; adjusted net income was $3,240M and adjusted EBITDA rose 15% to $4,231M"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Merchant revenues",
+      "amountM": 6131,
+      "note": "Booking collects the traveler's money itself and pays the hotel or airline \u2014 up 23% as Booking.com keeps shifting to this model",
+      "yoy": "+23%"
+    },
+    {
+      "name": "Agency revenues",
+      "amountM": 2569,
+      "note": "Hotels and other providers pay Booking a commission and collect the traveler's money themselves \u2014 down 7% in the shift to merchant",
+      "yoy": "-7%"
+    },
+    {
+      "name": "Advertising and other revenues",
+      "amountM": 308,
+      "note": "Advertising on Booking's sites and OpenTable restaurant revenue \u2014 up 14%",
+      "yoy": "+14%"
+    }
+  ],
+  "flow": {
+    "revenueM": 9008,
+    "costOfRevenueM": 0,
+    "grossProfitM": 9008,
+    "opex": [
+      {
+        "name": "Marketing expenses",
+        "amountM": 2340,
+        "note": "Ads and partner marketing to bring in travelers \u2014 4.7% of gross bookings, down from 5.0% a year ago"
+      },
+      {
+        "name": "Sales and other expenses",
+        "amountM": 1022,
+        "note": "Payment processing for merchant bookings and customer-service costs"
+      },
+      {
+        "name": "Personnel",
+        "amountM": 945,
+        "note": "Pay for the company's staff, including $150M of stock-based pay"
+      },
+      {
+        "name": "G&A + IT",
+        "amountM": 496,
+        "note": "Running the company ($254M, including a $45M indirect-tax charge; a year ago G&A was $575M with a $365M such charge) plus cloud, software and generative AI costs ($242M)",
+        "compact": true
+      },
+      {
+        "name": "Impairment",
+        "amountM": 457,
+        "note": "Write-down of KAYAK's goodwill and some intangible assets \u2014 its travel-search business now faces higher costs to win customers",
+        "compact": true
+      },
+      {
+        "name": "D&A + transformation",
+        "amountM": 265,
+        "note": "Wear and tear on buildings, equipment and software ($160M, including $53M of intangible amortization), plus $105M of transformation costs (restructuring-type charges Booking reports separately)",
+        "compact": true
+      }
+    ],
+    "operatingIncomeM": 3483,
+    "otherIncomeM": -14,
+    "taxM": 721,
+    "netIncomeM": 2748
+  },
+  "follow100": [
+    {
+      "label": "Merchant revenues",
+      "amount": 68.06
+    },
+    {
+      "label": "Agency revenues",
+      "amount": 28.52
+    },
+    {
+      "label": "Advertising and other",
+      "amount": 3.42
+    },
+    {
+      "label": "Marketing",
+      "amount": -25.98
+    },
+    {
+      "label": "Sales & other",
+      "amount": -11.35
+    },
+    {
+      "label": "Personnel",
+      "amount": -10.49
+    },
+    {
+      "label": "G&A + IT",
+      "amount": -5.51
+    },
+    {
+      "label": "Impairment",
+      "amount": -5.07
+    },
+    {
+      "label": "D&A + transformation",
+      "amount": -2.94
+    },
+    {
+      "label": "Other expense",
+      "amount": -0.16
+    },
+    {
+      "label": "Tax",
+      "amount": -8.0
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 30.51
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+23%",
+      "statColor": "#3d7bc8",
+      "title": "Merchant keeps taking share",
+      "text": "Merchant revenue rose 23% to $6.1B as Booking collects more travelers' payments itself, while agency revenue fell 7% to $2.6B \u2014 the ongoing shift from agency to merchant at Booking.com. Merchant is now 68% of revenue."
+    },
+    {
+      "stat": "323M",
+      "statColor": "#3e8e5a",
+      "title": "Peak-season travel stayed strong",
+      "text": "Room nights rose 8% to 323 million and gross bookings rose 14% to $49.7B (10% in constant currency); alternative-accommodation room nights at Booking.com rose about 10% and average daily rates rose about 1% in constant currency."
+    },
+    {
+      "stat": "$457M",
+      "statColor": "#5b6b7c",
+      "title": "KAYAK write-down dented GAAP profit",
+      "text": "GAAP net income rose only 9% to $2.7B after the $457M KAYAK impairment and $105M of transformation costs; excluding such items, adjusted net income rose 14% to $3,240M and adjusted EBITDA margin widened to 47.0%."
+    }
+  ],
+  "oneTimers": [
+    "Impairment: Booking wrote down KAYAK's goodwill and certain intangible assets by $457M, because KAYAK's meta-search business is expected to face higher customer-acquisition costs, cutting its forecast cash flows.",
+    "Transformation costs were $105M in the quarter; Booking raised its expected ultimate annual run-rate savings from the program to $500\u2013550M (from $400\u2013450M) versus its 2024 expense base.",
+    "G&A included a $45M charge for certain indirect tax matters, versus $365M a year ago \u2014 a big reason total operating expenses grew 15% despite the impairment, and G&A fell from $575M to $254M.",
+    "Tax expense was $721M versus $352M a year ago, when a $250M reduction in the one-time deemed-repatriation tax liability (after a U.S. Tax Court decision) lowered the bill.",
+    "Inside other income: $92M of net gains on equity securities, partly offset by a $25M loss on early extinguishment of debt and a $9M foreign-currency loss on euro-debt remeasurement.",
+    "Booking repurchased $0.7B of stock in the quarter, with $23.9B of authorization remaining, and declared a $9.60-per-share dividend payable December 31, 2025. Per-share figures are pre-split, as originally reported."
+  ],
+  "otherDetail": "Net other expense was $14M: interest expense of -$301M, interest and dividend income of +$248M, and other income of +$39M. That $39M was $92M of net gains on equity securities, partly offset by a $25M loss on early extinguishment of debt, a $9M foreign-currency loss on euro-debt remeasurement, and $19M of other net items.",
+  "footerNote": "Booking Holdings reports no cost of revenue \u2014 every cost is an operating expense, so gross profit equals revenue. Per-share figures are as originally reported, before the 25-for-1 stock split on April 2, 2026.",
+  "pngFooterNote": "No cost of revenue; EPS is pre-split (25-for-1 in April 2026).",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553125000050/q3-25bkngearningsrelease.htm"
+    }
+  ]
+}

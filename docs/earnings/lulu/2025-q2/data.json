@@ -1,0 +1,154 @@
+{
+  "ticker": "LULU",
+  "company": "Lululemon",
+  "quarterLabel": "Q2 Fiscal 2025",
+  "quarterSlug": "2025-q2",
+  "periodEnd": "2025-08-03",
+  "reportedDate": "2025-09-04",
+  "verdict": "Lululemon's revenue rose 7% to $2.5B as China Mainland grew 25% and Rest of World 19% while the Americas grew just 1%, but profit fell 5.6% to $371M as markdowns, tariffs and higher running costs squeezed margins.",
+  "revenueYoY": "+7%",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$2.5B",
+      "note": "+7% YoY; Americas +1%, international +22%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$3.10",
+      "note": "vs $3.15 a year ago"
+    },
+    {
+      "label": "Comparable sales",
+      "value": "+1%",
+      "note": "Americas -4%, China Mainland +17%, Rest of World +12%"
+    },
+    {
+      "label": "Gross margin",
+      "value": "58.5%",
+      "note": "down 110 basis points from 59.6%"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Americas",
+      "amountM": 1758.217,
+      "note": "Still nearly seven of every ten dollars, but revenue rose just 1% and comparable sales fell 4% on lower conversion and store traffic, partly offset by higher e-commerce traffic and average order value; new stores helped.",
+      "yoy": "+1%"
+    },
+    {
+      "name": "China Mainland",
+      "amountM": 392.898,
+      "note": "Revenue jumped 25% (24% in constant currency) and comparable sales rose 17%, helped by e-commerce traffic and 27 new stores since a year ago.",
+      "shortName": "China Mainland",
+      "yoy": "+25%"
+    },
+    {
+      "name": "Rest of World",
+      "amountM": 374.104,
+      "note": "Europe, Asia-Pacific outside mainland China and elsewhere: revenue up 19% and comparable sales up 12% on higher traffic.",
+      "shortName": "Rest of World",
+      "yoy": "+19%"
+    }
+  ],
+  "flow": {
+    "costName": "Cost of goods sold",
+    "costOfRevenueM": 1048.017,
+    "costPlain": "Making and shipping the clothes \u2014 higher markdowns, tariffs and other costs pushed it up faster than sales, partly offset by higher pricing and lower product costs.",
+    "grossProfitM": 1477.202,
+    "opex": [
+      {
+        "name": "Selling, general and administrative",
+        "amountM": 951.658,
+        "note": "Store payroll, marketing and head-office costs \u2014 37.7% of revenue, up from 36.8% a year ago.",
+        "shortName": "SG&A"
+      },
+      {
+        "name": "Amortization of intangible assets",
+        "amountM": 1.73,
+        "note": "Spreading the cost of acquired intangible assets, mainly from the September 2024 Mexico acquisition.",
+        "shortName": "Amortization"
+      }
+    ],
+    "operatingIncomeM": 523.814,
+    "otherIncomeM": 9.737,
+    "revenueM": 2525.219,
+    "taxM": 162.646,
+    "netIncomeM": 370.905
+  },
+  "follow100": [
+    {
+      "label": "Americas",
+      "amount": 69.63
+    },
+    {
+      "label": "China Mainland",
+      "amount": 15.56
+    },
+    {
+      "label": "Rest of World",
+      "amount": 14.81
+    },
+    {
+      "label": "Cost of goods sold",
+      "amount": -41.5
+    },
+    {
+      "label": "SG&A",
+      "amount": -37.69
+    },
+    {
+      "label": "Amortization",
+      "amount": -0.07
+    },
+    {
+      "label": "Other income",
+      "amount": 0.39
+    },
+    {
+      "label": "Tax",
+      "amount": -6.44
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 14.69
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+25%",
+      "statColor": "#3d7bc8",
+      "title": "International carried the growth",
+      "text": "China Mainland revenue rose 25% to $393M and Rest of World rose 19% to $374M, while the Americas rose just 1% to $1,758M with comparable sales down 4%. International revenue grew 22% overall."
+    },
+    {
+      "stat": "58.5%",
+      "statColor": "#5b6b7c",
+      "title": "Margins squeezed from both sides",
+      "text": "Gross margin fell to 58.5% from 59.6% \u2014 product margin dropped 70 points on markdowns, tariffs and other costs, partly offset by pricing and lower product costs \u2014 and SG&A rose to 37.7% of revenue from 36.8%. Operating margin fell to 20.7% from 22.8%."
+    },
+    {
+      "stat": "$12.77\u201312.97",
+      "statColor": "#cf5f4e",
+      "title": "Full-year guidance was cut",
+      "text": "Management lowered fiscal 2025 guidance to revenue of $10.850\u2013$11.000B and EPS of $12.77\u2013$12.97, citing a weaker U.S. business and higher tariffs; the outlook assumes about a $240M reduction in gross profit from tariffs and the end of the de minimis exemption, net of mitigation."
+    }
+  ],
+  "oneTimers": [
+    "No large one-time charge this quarter: the profit drop is margin and cost pressure, not a write-off. Guidance assumes roughly a $240M full-year gross-profit hit from higher U.S. tariffs and removal of the de minimis exemption, net of vendor savings and pricing actions.",
+    "Lululemon repurchased 1.1 million shares for $278.5M in the quarter and added 14 net new stores to end with 784; inventories rose 21% to $1.7B (up 13% in units) and cash was $1.2B."
+  ],
+  "otherDetail": "Other income, net, was $9.7M, down from $18.0M a year ago, mainly on lower interest income from smaller cash balances and lower interest rates. The tax rate rose to 30.5% from 29.6%.",
+  "footerNote": "Region dollar figures are from the Form 10-Q for the quarter (the release gives only percentage changes by region) and sum exactly to revenue. Lululemon calls this fiscal year '2025' \u2014 it ends February 1, 2026. Comparable sales are on a one-week shifted basis because fiscal 2024 had a 53rd week.",
+  "pngFooterNote": "Region dollars are from the 10-Q; fiscal 2025 ends Feb 1, 2026.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000038/lulu-20250803xex991.htm"
+    },
+    {
+      "label": "Form 10-Q for region detail (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000039/lulu-20250803.htm"
+    }
+  ]
+}

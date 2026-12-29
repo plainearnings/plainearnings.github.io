@@ -1,0 +1,158 @@
+{
+  "ticker": "GEV",
+  "company": "GE Vernova",
+  "quarterLabel": "Q3 2025",
+  "quarterSlug": "2025-q3",
+  "periodEnd": "2025-09-30",
+  "reportedDate": "2025-10-22",
+  "revenueYoY": "+12%",
+  "verdict": "GE Vernova's sales rose 12% to $10.0B and it swung to a $453M profit from a $99M loss a year ago, as grid-equipment and gas-turbine growth and wider margins in every segment outweighed weaker Wind revenue.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$10.0B",
+      "note": "+12% YoY (+10% organically), from $8.9B a year ago"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "value": "$1.64",
+      "note": "Up from a $0.35 loss per share a year ago"
+    },
+    {
+      "label": "Orders",
+      "value": "$14.6B",
+      "note": "+55% organically, led by equipment at Power and Electrification; backlog grew $6.6B in the quarter"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "value": "$811M",
+      "note": "8.1% margin (non-GAAP), up from $243M and 2.7% a year ago"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Power",
+      "amountM": 4838,
+      "yoy": "+15%",
+      "note": "Gas turbines and other power-plant equipment and services \u2014 the biggest business. Revenue +15% led by Gas Power; segment EBITDA margin rose to 13.3%."
+    },
+    {
+      "name": "Electrification",
+      "amountM": 2601,
+      "yoy": "+35%",
+      "note": "Grid equipment \u2014 substations, transformers and high-voltage gear that move electricity. Revenue +35% on volume and price; segment EBITDA margin rose to 15.1%."
+    },
+    {
+      "name": "Wind",
+      "amountM": 2647,
+      "yoy": "-8%",
+      "note": "Wind turbines, onshore and offshore, plus servicing. Revenue fell 8% as a prior-year offshore project settlement did not repeat, but the segment EBITDA loss narrowed to $61M."
+    },
+    {
+      "name": "Other/eliminations",
+      "amountM": -117,
+      "yoy": "\u2014",
+      "note": "Other revenues minus sales between GE Vernova's own segments, removed so the segments add up to the company total."
+    }
+  ],
+  "flow": {
+    "revenueM": 9969,
+    "costOfRevenueM": 8072,
+    "grossProfitM": 1897,
+    "opex": [
+      {
+        "name": "Selling, general and administrative",
+        "amountM": 1221,
+        "note": "Sales teams, offices and running the company \u2014 $1,221M vs $1,226M a year ago."
+      },
+      {
+        "name": "Research and development",
+        "amountM": 310,
+        "note": "Developing new turbines, grid and energy-transition technology \u2014 up from $243M a year ago."
+      }
+    ],
+    "operatingIncomeM": 366,
+    "otherIncomeM": 380,
+    "taxM": 293,
+    "netIncomeM": 453
+  },
+  "otherDetail": "Other income of $380M is made up of $44M of interest and other financial income, $115M of non-operating benefit income (pension and retiree-benefit plans), and $221M of other income \u2014 net, which includes equity-method investment income and a gain related to its China XD Electric stake.",
+  "takeaways": [
+    {
+      "stat": "$14.6B",
+      "statColor": "#3d7bc8",
+      "title": "Orders and backlog kept climbing",
+      "text": "Orders rose 55% organically to $14.6B, led by Power and Electrification equipment, and backlog grew $6.6B in the quarter. Gas Power equipment backlog plus slot reservation agreements rose from 55 GW to 62 GW."
+    },
+    {
+      "stat": "+35%",
+      "statColor": "#3e8e5a",
+      "title": "Grid gear and gas turbines drove growth",
+      "text": "Electrification revenue jumped 35% to $2.6B with a 15.1% segment EBITDA margin, and Power grew 15% to $4.8B at a 13.3% margin. Wind revenue fell 8% to $2.6B, but its EBITDA loss narrowed from $317M to $61M."
+    },
+    {
+      "stat": "$453M",
+      "statColor": "#5b6b7c",
+      "title": "Back to profit, margins wider",
+      "text": "Net income was $453M (4.5% of revenue) versus a $99M loss a year ago, and adjusted EBITDA (non-GAAP) more than tripled to $811M, an 8.1% margin. Free cash flow was $732M, down from $968M a year ago on lower working-capital benefits and higher capex."
+    }
+  ],
+  "oneTimers": [
+    "Adjusted EBITDA of $811M (non-GAAP) excludes $83M of restructuring and other charges and $43M of separation costs from the spin-out from GE.",
+    "It also excludes a $113M gain on purchases and sales of business interests, including unrealized gains on the China XD Electric stake; GE Vernova sold a 3% stake in China XD Electric in the quarter for about $0.1B of pre-tax proceeds."
+  ],
+  "footerNote": "Cost of revenue is shown as $8,072M (revenue less reported gross profit of $1,897M) so the lines add up exactly; the 10-Q reports cost of revenues of $8,071M \u2014 a $1M rounding difference in the filing. Net income of $453M is the company total including $1M attributable to noncontrolling interests; $452M was attributable to GE Vernova shareholders. The Other/eliminations segment line is the residual that makes the three segments sum to total revenue.",
+  "pngFooterNote": "$1M rounding; net incl. $1M noncontrolling interest.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681025000159/gevpressrelease3q25.htm"
+    },
+    {
+      "label": "10-Q filing (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681025000160/gev-20250930.htm"
+    }
+  ],
+  "follow100": [
+    {
+      "label": "Power",
+      "amount": 48.53
+    },
+    {
+      "label": "Electrification",
+      "amount": 26.09
+    },
+    {
+      "label": "Wind",
+      "amount": 26.55
+    },
+    {
+      "label": "Other / eliminations",
+      "amount": -1.17
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -80.97
+    },
+    {
+      "label": "SG&A",
+      "amount": -12.25
+    },
+    {
+      "label": "R&D",
+      "amount": -3.11
+    },
+    {
+      "label": "Other income",
+      "amount": 3.81
+    },
+    {
+      "label": "Tax",
+      "amount": -2.94
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 4.54
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "company": "SharkNinja",
+  "flow": {
+    "costName": "Cost of sales",
+    "costOfRevenueM": 717.838,
+    "costPlain": "Making the products \u2014 factories, materials, freight and tariffs on imported goods.",
+    "grossProfitM": 694.968,
+    "netIncomeM": 121.462,
+    "operatingIncomeM": 164.525,
+    "opex": [
+      {
+        "amountM": 98.883,
+        "name": "Research and development",
+        "note": "Designing new products \u2014 engineers and labs behind the next Shark and Ninja launches.",
+        "shortName": "Research & development"
+      },
+      {
+        "amountM": 315.338,
+        "name": "Sales and marketing",
+        "note": "Advertising, marketing and getting products onto store shelves and into homes.",
+        "shortName": "Sales & marketing"
+      },
+      {
+        "amountM": 116.222,
+        "name": "General and administrative",
+        "note": "The back office (G&A) \u2014 offices, legal, finance and head-office staff.",
+        "shortName": "General & administrative"
+      }
+    ],
+    "otherIncomeM": -16.943,
+    "revenueM": 1412.806,
+    "taxM": 26.12
+  },
+  "follow100": [
+    {
+      "amount": 50.3,
+      "label": "Shark brand"
+    },
+    {
+      "amount": 49.7,
+      "label": "Ninja brand"
+    },
+    {
+      "amount": -50.81,
+      "label": "Cost of sales"
+    },
+    {
+      "amount": -7.0,
+      "label": "Research & development"
+    },
+    {
+      "amount": -22.32,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -8.23,
+      "label": "General & administrative"
+    },
+    {
+      "amount": -1.2,
+      "label": "Other income (expense)"
+    },
+    {
+      "amount": -1.85,
+      "label": "Tax"
+    },
+    {
+      "amount": 8.6,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Sales and marketing is SharkNinja's biggest running cost at $22.32 of every $100, and the quarter keeps $8.60 as profit. The rows may not add exactly due to rounding.",
+  "footerNote": "SharkNinja reports a single operating segment; the chart splits revenue by brand \u2014 Shark and Ninja \u2014 from the Q1 2026 10-Q, and the two brands sum exactly to reported Q1 net sales. GAAP net income was $121.5M; Adjusted Net Income was $154.8M after excluding share-based compensation, foreign-currency losses, amortization of acquired intangibles, a voluntary product recall and their tax impact.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+16% YoY",
+      "value": "$1.4B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $0.83 a year ago; non-GAAP $1.09",
+      "value": "$0.85"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "note": "16.7% of net sales, up 18% YoY",
+      "value": "$235M"
+    },
+    {
+      "label": "Gross margin",
+      "note": "vs 49.3% a year ago; adjusted also 49.2%",
+      "value": "49.2%"
+    }
+  ],
+  "oneTimers": [
+    "Share-based compensation was $30.3M in Q1, up from $11.6M a year ago \u2014 the main reason GAAP profit grew only 3% while Adjusted profit rose 25%. It is excluded from Adjusted results.",
+    "Foreign currency losses, net were $11.3M in Q1, versus $13.0M of foreign currency gains a year ago \u2014 a swing of about $24.2M that also weighed on GAAP net income. Excluded from Adjusted results.",
+    "Amortization of acquired intangible assets was $4.9M in Q1 \u2014 also excluded from non-GAAP results.",
+    "A voluntary product recall cost $1.1M in Q1 ($0.6M in cost of sales and $0.5M in operating expenses) \u2014 excluded from Adjusted results, down from $4.3M a year ago."
+  ],
+  "otherDetail": "Interest expense, net of $6.607M, plus other expense, net of $10.336M \u2014 total other expense of $16.943M.",
+  "periodEnd": "2026-03-31",
+  "pngFooterNote": "Adjusted net income was $154.8M; GAAP net income $121.5M.",
+  "quarterLabel": "Q1 2026",
+  "quarterSlug": "2026-q1",
+  "reportedDate": "2026-05-06",
+  "revenueYoY": "+16%",
+  "segments": [
+    {
+      "amountM": 710.685,
+      "name": "Shark",
+      "note": "Vacuums and cleaning appliances; up 23% YoY from $579.3M.",
+      "yoy": "+23%"
+    },
+    {
+      "amountM": 702.121,
+      "name": "Ninja",
+      "note": "Kitchen, cooking and beauty appliances; up 9% YoY from $643.3M.",
+      "yoy": "+9%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000033/exhibit991pressreleaseofsh.htm"
+    },
+    {
+      "label": "Q1 2026 Form 10-Q \u2014 net sales by brand (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000035/sharkninja-20260331.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+16%",
+      "statColor": "#3d7bc8",
+      "text": "Net sales rose 15.6% to $1,412.8M from $1,222.6M a year ago (12.7% in constant currency). Shark grew 22.7% to $710.7M and Ninja 9.1% to $702.1M. By category, Beauty and Home Environment jumped 40.8% on skincare, Cooking and Beverage rose 19.8% on the Ninja Luxe Caf\u00e9 espresso machine and Ninja Crispi, and Cleaning rose 17.0%, while Food Preparation fell 3.3%. International sales grew 31.6% and Domestic 8.4%.",
+      "title": "Twelfth straight quarter of double-digit growth"
+    },
+    {
+      "stat": "$155M",
+      "statColor": "#3e8e5a",
+      "text": "Gross margin eased to 49.2% from 49.3% as U.S. tariff costs outweighed cost savings, favorable category and channel mix, and the end of the JS Global sourcing service fee. Operating income rose 13.5% to $164.5M, but GAAP net income rose only 3.1% to $121.5M ($0.85 a share) as share-based compensation jumped to $30.3M and currency swung from a $13.0M gain to an $11.3M loss. Excluding those items, Adjusted Net Income rose 25.1% to $154.8M ($1.09 a share) and Adjusted EBITDA rose 17.5% to $235.4M.",
+      "title": "GAAP profit barely grew; adjusted profit rose 25%"
+    },
+    {
+      "stat": "$6.00\u2013$6.10",
+      "statColor": "#3d7bc8",
+      "text": "SharkNinja raised its fiscal 2026 outlook: net sales now expected up 11.5% to 12.5% (was 10.0% to 11.0%), Adjusted Net Income per diluted share of $6.00 to $6.10, and Adjusted EBITDA of $1,290M to $1,300M. It also guided to a GAAP effective tax rate of about 22% to 23% and capital expenditures of $190M to $210M.",
+      "title": "Full-year outlook raised"
+    }
+  ],
+  "ticker": "SN",
+  "verdict": "SharkNinja grew sales 16% to $1.41 billion \u2014 its 12th straight quarter of double-digit growth \u2014 but GAAP net income rose only 3% to $121 million as share-based pay and a currency swing masked a 25% rise in adjusted profit to $155 million."
+}
