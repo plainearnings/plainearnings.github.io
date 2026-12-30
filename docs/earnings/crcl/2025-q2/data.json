@@ -1,0 +1,176 @@
+{
+  "ticker": "CRCL",
+  "company": "Circle",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "periodEnd": "2025-06-30",
+  "reportedDate": "2025-08-12",
+  "verdict": "Circle grew revenue 53% to $658M in its first quarter as a public company as USDC in circulation rose 90% to $61.3B, but $591M of IPO-related non-cash charges \u2014 $424M of stock compensation and a $167M rise in the fair value of convertible debt \u2014 drove a $482M net loss.",
+  "revenueYoY": "+53%",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "+53%",
+      "note": "Total revenue and reserve income was $658M, up from $430M a year ago"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "value": "\u2212$4.48",
+      "note": "net loss was $482M"
+    },
+    {
+      "label": "USDC in circulation",
+      "value": "$61.3B",
+      "note": "End of period, up 90% YoY; average USDC in circulation was $61.0B, up 86%"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "value": "$126M",
+      "note": "Up 52% YoY (non-GAAP \u2014 see one-time items)"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Reserve income",
+      "amountM": 634.274,
+      "yoy": "+50%",
+      "note": "Interest earned on the cash and U.S. Treasuries backing USDC (a dollar-tracking crypto token). Average USDC in circulation rose 86%, partly offset by a 103-basis-point fall in the reserve return rate to 4.1%."
+    },
+    {
+      "name": "Other revenue",
+      "amountM": 23.804,
+      "yoy": "+252%",
+      "note": "Transaction, subscription and services revenue \u2014 up from $6.8M a year ago as subscription, services and transaction revenue grew strongly."
+    }
+  ],
+  "flow": {
+    "revenueM": 658.078,
+    "costOfRevenueM": 406.942,
+    "grossProfitM": 251.136,
+    "opex": [
+      {
+        "name": "Compensation",
+        "amountM": 503.392,
+        "note": "Pay and benefits for staff, including $424M of stock compensation triggered when IPO vesting conditions were met (total stock pay across the company was $435.0M)."
+      },
+      {
+        "name": "General & administrative",
+        "amountM": 43.14,
+        "note": "Running the company \u2014 offices, legal, finance and admin."
+      },
+      {
+        "name": "Depreciation & amortization",
+        "amountM": 14.209,
+        "note": "Spreading the cost of software, equipment and acquired assets over their useful lives."
+      },
+      {
+        "name": "IT infrastructure",
+        "amountM": 8.76,
+        "note": "The computing and systems that run the platform.",
+        "compact": true
+      },
+      {
+        "name": "Marketing",
+        "amountM": 7.91,
+        "note": "Promoting USDC and Circle's platform.",
+        "compact": true
+      },
+      {
+        "name": "Digital asset gains",
+        "amountM": -0.693,
+        "note": "A $0.7M gain \u2014 digital assets held in day-to-day operations rose slightly in value."
+      }
+    ],
+    "operatingIncomeM": -325.582,
+    "otherIncomeM": -160.421,
+    "taxM": -3.903,
+    "netIncomeM": -482.1
+  },
+  "follow100": [
+    {
+      "label": "Reserve income",
+      "amount": 96.38
+    },
+    {
+      "label": "Other revenue",
+      "amount": 3.62
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -61.84
+    },
+    {
+      "label": "Compensation",
+      "amount": -76.49
+    },
+    {
+      "label": "G&A",
+      "amount": -6.56
+    },
+    {
+      "label": "Depreciation & amort.",
+      "amount": -2.16
+    },
+    {
+      "label": "IT infrastructure",
+      "amount": -1.33
+    },
+    {
+      "label": "Marketing",
+      "amount": -1.2
+    },
+    {
+      "label": "Digital asset gains",
+      "amount": 0.11
+    },
+    {
+      "label": "Other expense",
+      "amount": -24.38
+    },
+    {
+      "label": "Tax benefit",
+      "amount": 0.59
+    },
+    {
+      "label": "Net loss",
+      "amount": -73.26
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference. Costs and other expense ran to about $174 per $100 of revenue, partly offset by a small tax benefit \u2014 the extra is the loss, mostly non-cash IPO stock pay and the convertible-debt fair-value rise rather than cash spent.",
+  "takeaways": [
+    {
+      "title": "USDC nearly doubled",
+      "stat": "$61.3B",
+      "statColor": "#3d7bc8",
+      "text": "USDC in circulation ended the quarter at $61.3B, up 90% YoY, and average balances rose 86% to $61.0B \u2014 the main driver of the 50% rise in reserve income, even as the reserve return rate fell to 4.1%."
+    },
+    {
+      "title": "About 38 cents kept per dollar",
+      "stat": "38%",
+      "statColor": "#3e8e5a",
+      "text": "After paying distribution partners, Circle kept $251M \u2014 38% of revenue, down about 4 percentage points from a year ago as distribution payments grew with USDC balances, Coinbase's on-platform holdings and new strategic partnerships."
+    },
+    {
+      "title": "IPO charges are the loss",
+      "stat": "$591M",
+      "statColor": "#b8443c",
+      "text": "Two non-cash IPO-related charges totaled $591M: $424M of stock compensation from vesting conditions met by the June IPO, and a $167M rise in convertible-debt fair value as the share price rose. Excluding stock pay and similar items, Adjusted EBITDA was $126M, up 52% YoY (non-GAAP)."
+    }
+  ],
+  "oneTimers": [
+    "Circle completed its $1.2B IPO in June 2025, and the quarter includes $424M of stock-based compensation related to vesting conditions met by the IPO (total stock-based compensation was $435.0M, versus $16.7M a year ago) plus a $167.7M increase in the fair value of convertible debt, warrant liability and embedded derivatives caused by the rise in Circle's share price. Operating expenses also include $1.7M of legal expenses Circle excludes from its non-GAAP Adjusted EBITDA of $126M."
+  ],
+  "otherDetail": "Other expense of $160.4M, net \u2014 mainly a $167.7M loss from the rise in fair value of convertible debt, warrant liability and embedded derivatives as Circle's share price rose after the IPO, plus $7.5M of other net expense (including an $8.1M foreign-currency loss) and $0.3M of interest expense, partly offset by $10.0M of interest on corporate cash and $5.2M of gains on digital assets and other investments.",
+  "footerNote": "Circle's cost of revenue is mostly the cut of reserve income paid to USDC distribution partners like Coinbase.",
+  "pngFooterNote": "Cost of revenue is mostly paid to USDC distribution partners.",
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1876042/000162828025039749/q22025epr.htm"
+    },
+    {
+      "label": "Quarterly report \u2014 Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1876042/000162828025039781/crcl-20250630.htm"
+    }
+  ]
+}

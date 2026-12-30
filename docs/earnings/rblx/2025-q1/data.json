@@ -1,0 +1,157 @@
+{
+  "ticker": "RBLX",
+  "company": "Roblox",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "periodEnd": "2025-03-31",
+  "reportedDate": "2025-05-01",
+  "verdict": "Roblox grew revenue 29% to $1.04 billion and bookings 31% to $1.21 billion as daily users rose 26% to 97.8 million, and its loss narrowed to $215 million as revenue grew faster than creator payouts and other costs.",
+  "revenueYoY": "+29%",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "+29%",
+      "note": "vs a year ago"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "\u2212$0.32",
+      "note": "net loss per share, vs \u2212$0.43 a year ago"
+    },
+    {
+      "label": "Bookings",
+      "value": "$1.21B",
+      "note": "+31% YoY \u2014 the cash players actually spent"
+    },
+    {
+      "label": "Daily active users",
+      "value": "97.8M",
+      "note": "+26% YoY; hours engaged 21.7B, up 30%"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Platform revenue",
+      "amountM": 1035,
+      "yoy": "+29%",
+      "note": "Sales of Robux (the platform's virtual currency) and subscriptions, recognized gradually over the ~27 months players are expected to keep spending. The cash collected upfront ('bookings') was $1,207M."
+    }
+  ],
+  "flow": {
+    "revenueM": 1035,
+    "costOfRevenueM": 224,
+    "grossProfitM": 811,
+    "opex": [
+      {
+        "name": "Developer exchange fees",
+        "amountM": 282,
+        "note": "The cut paid out to creators when players spend Robux in their games \u2014 up 39% to a record $281.6M as engagement and monetization grew."
+      },
+      {
+        "name": "Infrastructure and trust & safety",
+        "amountM": 242,
+        "note": "Servers and computing plus the safety operation that polices the platform \u2014 up 7%, far slower than revenue."
+      },
+      {
+        "name": "Research & development",
+        "amountM": 375,
+        "note": "Building the platform, tools and AI features \u2014 up 3%."
+      },
+      {
+        "name": "General & administrative",
+        "amountM": 119,
+        "note": "Running the company day to day \u2014 up 22%."
+      },
+      {
+        "name": "Sales & marketing",
+        "amountM": 48,
+        "note": "Winning new players and creators \u2014 up 34%."
+      }
+    ],
+    "operatingIncomeM": -255,
+    "otherIncomeM": 41,
+    "taxM": 1,
+    "netIncomeM": -215
+  },
+  "otherDetail": "Interest income of $46.3M plus $3.3M of other income, minus $10.4M of interest expense, netted $39.2M; adding back the $1.3M net loss attributable to noncontrolling interests (folded in here) gives $40.5M, shown as $41M after rounding to whole $M, so the net loss is the $215M attributable to common stockholders.",
+  "follow100": [
+    {
+      "label": "Platform revenue",
+      "amount": 100.0
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -21.64
+    },
+    {
+      "label": "Developer exchange fees",
+      "amount": -27.25
+    },
+    {
+      "label": "Infrastructure and trust & safety",
+      "amount": -23.38
+    },
+    {
+      "label": "R&D",
+      "amount": -36.23
+    },
+    {
+      "label": "G&A",
+      "amount": -11.5
+    },
+    {
+      "label": "Sales & marketing",
+      "amount": -4.64
+    },
+    {
+      "label": "Other income",
+      "amount": 3.96
+    },
+    {
+      "label": "Tax",
+      "amount": -0.1
+    },
+    {
+      "label": "Net loss",
+      "amount": -20.77
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference. Costs ran to about $125 per $100 of revenue, leaving a $21 loss per $100 \u2014 but bookings cash was about $117 per $100 of revenue, since players pay upfront and revenue is recognized later, so operating cash flow was positive despite the accounting loss.",
+  "takeaways": [
+    {
+      "stat": "97.8M",
+      "statColor": "#3d7bc8",
+      "title": "Nearly 98 million daily users",
+      "text": "Daily active users rose 26% to 97.8 million and hours engaged jumped 30% to 21.7 billion. Monthly unique payers rose 29% to 20.2 million, and average bookings per daily user rose 4% to $12.34."
+    },
+    {
+      "stat": "$1.21B",
+      "statColor": "#3d7bc8",
+      "title": "Bookings jumped 31%",
+      "text": "Bookings \u2014 Robux cash sales \u2014 reached $1,207M, operating cash flow was $444M (up 86%) and free cash flow $427M (up 123%) despite the accounting loss: players pay upfront, and $259M of costs were stock pay, not cash. Adjusted EBITDA was $58M, versus a $7M loss a year ago."
+    },
+    {
+      "stat": "$215M",
+      "statColor": "#b8443c",
+      "title": "The loss narrowed",
+      "text": "The net loss attributable to common stockholders narrowed to $215M from $271M a year ago, even as creator payouts rose 39% to a record $281.6M. Revenue grew 29% while total cost and expenses grew about 17%, so margins improved."
+    }
+  ],
+  "oneTimers": [
+    "Revenue is not the cash in: bookings were $1,207M but revenue was $1,035M. Roblox defers most bookings and recognizes them over the 27-month average paying-user lifetime, so reported revenue lags the cash by design \u2014 deferred revenue rose $178M in the quarter.",
+    "GAAP expenses include $259M of stock-based compensation \u2014 pay in shares, not cash. Excluding it, the deferred-revenue build and other non-cash items, Adjusted EBITDA was $58M.",
+    "Operating cash flow and free cash flow were flattered by a delayed $30M payout to a developer, expected to be paid in Q2; without the delay they would have been $414M and $397M."
+  ],
+  "footerNote": "Loss quarter: the $215M shortfall is covered by cash on hand.",
+  "pngFooterNote": "Loss quarter: $215M shortfall covered by cash on hand.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1315098/000131509825000117/rblx-20250331xexhibit991.htm"
+    },
+    {
+      "label": "Official shareholder letter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1315098/000131509825000117/ex992-q12025shareholderl.htm"
+    }
+  ]
+}

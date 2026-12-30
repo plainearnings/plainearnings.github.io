@@ -1,0 +1,160 @@
+{
+  "company": "UnitedHealth Group",
+  "flow": {
+    "costName": "Cost of revenue",
+    "costOfRevenueM": 77791,
+    "costPlain": "Medical care paid for members, plus the cost of prescription drugs and other products sold.",
+    "grossProfitM": 23029,
+    "netIncomeM": 6258,
+    "operatingIncomeM": 8708,
+    "opex": [
+      {
+        "amountM": 13280,
+        "name": "Operating costs",
+        "note": "The day-to-day cost of running the company \u2014 people, technology and offices. At 13.2% of revenue (the operating cost ratio, down from 15.0% a year ago), it reflects continued operating cost efficiency.",
+        "shortName": "Operating costs"
+      },
+      {
+        "amountM": 1041,
+        "name": "Depreciation and amortization",
+        "note": "A non-cash charge spreading the cost of buildings, equipment, software and acquired businesses over their useful lives.",
+        "shortName": "Depreciation"
+      }
+    ],
+    "otherIncomeM": -1094,
+    "revenueM": 100820,
+    "taxM": 1356
+  },
+  "follow100": [
+    {
+      "amount": 76.81,
+      "label": "Premiums"
+    },
+    {
+      "amount": 12.53,
+      "label": "Products"
+    },
+    {
+      "amount": 9.03,
+      "label": "Services"
+    },
+    {
+      "amount": 1.63,
+      "label": "Investment and other income"
+    },
+    {
+      "amount": -77.16,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -13.17,
+      "label": "Operating costs"
+    },
+    {
+      "amount": -1.03,
+      "label": "Depreciation"
+    },
+    {
+      "amount": -1.09,
+      "label": "Other expense"
+    },
+    {
+      "amount": -1.34,
+      "label": "Tax"
+    },
+    {
+      "amount": 6.21,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Rows may not add exactly due to rounding.",
+  "footerNote": "Net earnings of $6,258M include $203M belonging to noncontrolling interests; $6,055M is attributable to common shareholders \u2014 $6.51 per share. Cost of revenue is medical costs ($65,957M) plus cost of products sold ($11,834M).",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "$100.8B in revenue, vs $92.4B a year ago",
+      "value": "+9%"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "note": "vs $6.24 a year ago; adjusted EPS was $7.15",
+      "value": "$6.51"
+    },
+    {
+      "label": "Medical care ratio",
+      "note": "Share of premiums paid out as medical care \u2014 up from 82.3% a year ago",
+      "value": "85.2%"
+    },
+    {
+      "label": "Earnings from operations",
+      "note": "UnitedHealthcare $4.2B, Optum $4.5B \u2014 up from $8.5B a year ago",
+      "value": "$8.7B"
+    }
+  ],
+  "oneTimers": [
+    "Cyberattack direct response costs were $341M in the quarter ($257M within operating earnings, the rest mainly at the parent, e.g. interest), plus $134M of reduced revenue from business disruption at Optum Insight \u2014 $475M of total cyberattack impacts. Adjusted EPS excludes the direct response costs but not the disruption.",
+    "A $20M loss on sale of subsidiary and subsidiaries held for sale, tied to the remaining South American businesses UnitedHealth is exiting; South American impacts excluded from adjusted EPS were $9M before their $4M tax effect.",
+    "The quarter's adjusted EPS of $7.15 (versus $6.51 GAAP) also excludes $426M of intangible amortization ($322M after tax, $0.35 per share)."
+  ],
+  "otherDetail": "Other expense of $1,094M is $1,074M of interest expense plus a $20M loss on sale of subsidiary and subsidiaries held for sale (mainly the remaining South American businesses). Investment income is not in this line \u2014 it is already counted in revenue.",
+  "periodEnd": "2024-09-30",
+  "pngFooterNote": "Net earnings include $203M for noncontrolling interests.",
+  "quarterLabel": "Q3 2024",
+  "quarterSlug": "2024-q3",
+  "reportedDate": "2024-10-15",
+  "revenueYoY": "+9%",
+  "segments": [
+    {
+      "amountM": 77442,
+      "name": "Premiums",
+      "note": "Health-insurance premiums from members, employers and government programs \u2014 the money people pay for coverage. UnitedHealthcare revenue was $74.9B and it served 49.3 million people with domestic medical benefits, up from 47.3 million a year ago.",
+      "yoy": "+7%"
+    },
+    {
+      "amountM": 12631,
+      "name": "Products",
+      "note": "Prescription drugs and other products sold, mainly through Optum Rx pharmacies, where adjusted scripts grew to 407 million from 383 million a year ago.",
+      "yoy": "+22%"
+    },
+    {
+      "amountM": 9104,
+      "name": "Services",
+      "note": "Fees for delivering care and for health technology and data services, mainly from Optum Health clinics ($25.9B of revenue) and Optum Insight ($4.9B).",
+      "yoy": "+5%"
+    },
+    {
+      "amountM": 1643,
+      "name": "Investment and other income",
+      "note": "Income from the company's investment portfolio and other small sources \u2014 up from $997M a year ago.",
+      "yoy": "+65%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000320/a2024q3exhibit991.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "85.2%",
+      "statColor": "#c25b4e",
+      "text": "The medical care ratio \u2014 the share of premiums paid out as medical care \u2014 rose to 85.2% from 82.3% a year ago, reflecting CMS Medicare funding reductions, medical reserve development effects and business and member mix, with no favorable reserve development in the quarter. UnitedHealthcare operating earnings fell to $4.2B from $4.6B a year ago.",
+      "title": "Medical costs outran premiums"
+    },
+    {
+      "stat": "$4.5B",
+      "statColor": "#3d7bc8",
+      "text": "Optum earned $4.5B from operations, up from $3.9B a year ago, led by Optum Health revenue of $25.9B and Optum Rx revenue of $34.2B. Optum Insight earnings of $791M included $257M of cyberattack direct response costs and $134M of business disruption.",
+      "title": "Optum grew despite the cyberattack"
+    },
+    {
+      "stat": "$14.0B",
+      "statColor": "#5b6b7c",
+      "text": "Cash flow from operations was $14.0B in the quarter, 2.2 times net income. UnitedHealth kept its full-year adjusted earnings outlook within the $27.50 to $28.00 range set nearly a year earlier, at $27.50 to $27.75, even after absorbing an estimated $0.75 a share of cyberattack business disruption.",
+      "title": "Strong cash flow, outlook held"
+    }
+  ],
+  "ticker": "UNH",
+  "verdict": "UnitedHealth Group's revenue grew 9% to $100.8B and earnings were $6.51 a share, but medical costs rose faster than premiums \u2014 pushing the medical care ratio to 85.2% \u2014 and the Change Healthcare cyberattack cost $475M in the quarter."
+}

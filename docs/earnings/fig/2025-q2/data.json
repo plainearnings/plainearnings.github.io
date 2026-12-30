@@ -1,0 +1,137 @@
+{
+  "ticker": "FIG",
+  "company": "Figma",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "periodEnd": "2025-06-30",
+  "reportedDate": "2025-09-03",
+  "verdict": "Figma grew revenue 41% to a record $250M with net dollar retention of 129% in the quarter just before its IPO, earning $2M of operating income and $28M of net income helped by a $22M unrealized gain on equity securities.",
+  "revenueYoY": "+41%",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "value": "+41%",
+      "note": "vs a year ago \u2014 a quarterly record"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$0.00",
+      "note": "net income was $28M, but $27M was allocated to participating securities before the IPO, leaving $0.8M for common stockholders"
+    },
+    {
+      "label": "Non-GAAP operating income",
+      "value": "$11M",
+      "note": "5% margin; GAAP operating income was $2M, a 1% margin"
+    },
+    {
+      "label": "Paid customers >$10k ARR",
+      "value": "11,906",
+      "note": "including 1,119 customers over $100k ARR"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Subscriptions & AI credits",
+      "amountM": 249.64,
+      "yoy": "+41%",
+      "note": "Design-tool subscriptions (per-seat plans for Figma and its platform products, including AI features like Figma Make). Figma reports one revenue stream."
+    }
+  ],
+  "flow": {
+    "revenueM": 249.64,
+    "costOfRevenueM": 27.889,
+    "grossProfitM": 221.751,
+    "opex": [
+      {
+        "name": "Research & development",
+        "amountM": 83.052,
+        "note": "Building the design platform and its AI features \u2014 includes $5.9M of stock pay."
+      },
+      {
+        "name": "Sales & marketing",
+        "amountM": 97.701,
+        "note": "Selling seats to design and product teams, including the annual Config conference \u2014 includes $0.5M of stock pay."
+      },
+      {
+        "name": "General & administrative",
+        "amountM": 38.922,
+        "note": "Running the company day to day \u2014 includes $0.6M of stock pay."
+      }
+    ],
+    "operatingIncomeM": 2.076,
+    "otherIncomeM": 36.978,
+    "taxM": 10.827,
+    "netIncomeM": 28.227
+  },
+  "follow100": [
+    {
+      "label": "Subscriptions & AI credits",
+      "amount": 100.0
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -11.17
+    },
+    {
+      "label": "R&D",
+      "amount": -33.27
+    },
+    {
+      "label": "Sales & marketing",
+      "amount": -39.14
+    },
+    {
+      "label": "G&A",
+      "amount": -15.59
+    },
+    {
+      "label": "Other income",
+      "amount": 14.81
+    },
+    {
+      "label": "Tax",
+      "amount": -4.34
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 11.31
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference. Of each $100 of revenue, about $11 went to direct costs and $88 to running the company, leaving about $1 of operating profit; other income added about $15 before tax.",
+  "takeaways": [
+    {
+      "title": "Record revenue",
+      "stat": "+41%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue grew 41% YoY to $250M \u2014 a quarterly record \u2014 and net dollar retention was 129%, meaning existing customers paying over $10k a year spent 29% more than a year ago."
+    },
+    {
+      "title": "Bigger customers",
+      "stat": "11,906",
+      "statColor": "#3d7bc8",
+      "text": "Paid customers paying over $10k a year reached 11,906, including 1,119 over $100k, and more than 80% of customers used two or more products as Figma launched Make, Draw, Sites and Buzz."
+    },
+    {
+      "title": "Thin operating profit",
+      "stat": "$2M",
+      "statColor": "#3e8e5a",
+      "text": "Gross profit was $222M (89% of revenue), but $220M of operating expenses \u2014 including elevated Config conference spending \u2014 left $2M of operating income. Net income reached $28M thanks to $37M of other income, mostly a $22M unrealized gain on equity securities; adjusted free cash flow was $61M."
+    }
+  ],
+  "oneTimers": [
+    "This quarter ended June 30, 2025, just before Figma's July 2025 IPO, so it carries none of the IPO stock-compensation charge that lands in Q3: total stock-based compensation was only $7.3M, versus $858M in Q2 2024 when a May 2024 RSU release triggered a large charge. Net income includes a $22.1M unrealized gain on equity securities (mainly a Bitcoin ETF investment), which Figma excludes from its non-GAAP net income of $19.8M, and $1.9M of amortization of acquired intangibles from the Modyfi and Payload acquisitions."
+  ],
+  "otherDetail": "Other income of $37.0M, net \u2014 a $22.1M unrealized gain on equity securities, mainly Figma's investment in a Bitcoin exchange-traded fund, plus $15.8M of interest on cash and marketable securities ($1.6B at quarter end), partly offset by $0.9M of other expense.",
+  "footerNote": "Quarter ended just before Figma's July 2025 IPO; stock-based compensation was $7.3M.",
+  "pngFooterNote": "Pre-IPO quarter: stock compensation was only $7.3M.",
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000157987825000026/q225pressrelease.htm"
+    },
+    {
+      "label": "Quarterly report \u2014 Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000157987825000027/fig-20250630.htm"
+    }
+  ]
+}
