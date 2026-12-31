@@ -1,0 +1,157 @@
+{
+  "company": "Nu Holdings",
+  "flow": {
+    "costOfRevenueM": 1928.236,
+    "grossProfitM": 1319.453,
+    "netIncomeM": 557.208,
+    "operatingIncomeM": 796.203,
+    "opex": [
+      {
+        "amountM": 151.475,
+        "name": "Customer support and operations",
+        "note": "Customer support and day-to-day operations for an app-only bank with no branches."
+      },
+      {
+        "amountM": 289.823,
+        "name": "General and administrative expenses",
+        "note": "Staff, technology and running the company \u2014 the biggest operating cost block."
+      },
+      {
+        "amountM": 44.097,
+        "name": "Marketing expenses",
+        "note": "Advertising and customer acquisition."
+      },
+      {
+        "amountM": 37.855,
+        "name": "Other expenses",
+        "note": "Other operating expenses as reported in the accounting P&L, net of a $47M one-off benefit (see one-time items)."
+      }
+    ],
+    "otherIncomeM": -1.13,
+    "revenueM": 3247.689,
+    "taxM": 237.865
+  },
+  "follow100": [
+    {
+      "amount": 84.13,
+      "label": "Interest income & gains"
+    },
+    {
+      "amount": 15.87,
+      "label": "Fees & commissions"
+    },
+    {
+      "amount": -59.37,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -4.66,
+      "label": "Customer support"
+    },
+    {
+      "amount": -8.92,
+      "label": "General & admin"
+    },
+    {
+      "amount": -1.36,
+      "label": "Marketing"
+    },
+    {
+      "amount": -1.17,
+      "label": "Other expenses"
+    },
+    {
+      "amount": -0.03,
+      "label": "Other income"
+    },
+    {
+      "amount": -7.32,
+      "label": "Tax"
+    },
+    {
+      "amount": 17.16,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "Nu is a digital bank; cost of revenue is interest and other financial expenses ($896.2M), transactional expenses ($58.5M) and credit-loss allowance expenses ($973.5M). Figures are the IFRS accounting P&L.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "Total revenue $3.2B vs $2.7B in Q1 2024, in dollars (+40% FX-neutral, IFRS basis)",
+      "value": "+19%"
+    },
+    {
+      "label": "EPS (IFRS diluted)",
+      "note": "Diluted earnings per share $0.1139, vs $0.0775 a year ago; basic EPS was $0.1157",
+      "value": "$0.11"
+    },
+    {
+      "label": "Customers",
+      "note": "118.6 million total, up 19% from 99.3 million a year ago; 4.3 million added in the quarter",
+      "value": "118.6M"
+    },
+    {
+      "label": "Deposits",
+      "note": "Customer deposits held with Nu, up 30% in dollars year over year; credit portfolio $24.1B, up 23%",
+      "value": "$31.6B"
+    }
+  ],
+  "oneTimers": [
+    "A one-off $47M benefit from remeasuring a deferred tax asset item, booked in Other income and expenses, reduced operating expenses; excluding it, the efficiency ratio would have been 26.7% instead of 24.7%.",
+    "Nu also reported adjusted net income of $606.5M, above the $557.2M IFRS net income used on this page.",
+    "Growth rates in the release are quoted FX-neutral: revenue rose 40% and net income 74% FX-neutral, versus 19% and 47% in reported dollars."
+  ],
+  "otherDetail": "A $1.1M share of losses from associates \u2014 net other income of -$1.1M.",
+  "periodEnd": "2025-03-31",
+  "pngFooterNote": "Nu is a digital bank; figures are the IFRS accounting P&L.",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2025-05-13",
+  "revenueYoY": "+19%",
+  "segments": [
+    {
+      "amountM": 2732.136,
+      "name": "Interest income & instrument gains",
+      "note": "Interest earned on loans, credit cards and investments, plus gains on financial instruments \u2014 the core money a bank makes from lending.",
+      "yoy": "+20%"
+    },
+    {
+      "amountM": 515.553,
+      "name": "Fee and commission income",
+      "note": "Fees and commissions from cards and other services customers use in the app.",
+      "yoy": "+13%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR 6-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281425002067/nupr1q25_6k.htm"
+    },
+    {
+      "label": "Interim financial statements \u2014 IFRS income statement (SEC EDGAR 6-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281425002063/nufs1q25_6k.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$557M",
+      "statColor": "#3e8e5a",
+      "text": "Net income reached $557.2M, up 47% in dollars from $378.8M a year ago (+74% FX-neutral), as profit before taxes rose to $795.1M. Adjusted net income was $606.5M.",
+      "title": "Profit up 47% in dollars"
+    },
+    {
+      "stat": "118.6M",
+      "statColor": "#3d7bc8",
+      "text": "Nu reached 118.6 million customers \u2014 104.6 million in Brazil, 11 million in Mexico and nearly 3 million in Colombia \u2014 with 98.7 million monthly active customers, an activity rate above 83% and monthly revenue per active customer of $11.2.",
+      "title": "4.3 million customers added in the quarter"
+    },
+    {
+      "stat": "4.7%",
+      "statColor": "#5b6b7c",
+      "text": "Brazil's 15\u201390 day delinquency ratio rose 60 basis points to 4.7%, slightly less than the usual seasonal increase, while the 90+ ratio fell 50 bps to 6.5%; gross margin narrowed to 41% from 43% a year ago on higher credit-loss allowances and deposit costs.",
+      "title": "Early delinquency rose seasonally, late delinquency fell"
+    }
+  ],
+  "ticker": "NU",
+  "verdict": "Nu grew revenue 19% in dollars to a record $3.2B and profit 47% to $557M, reaching 118.6 million customers as its efficiency ratio improved to 24.7%."
+}

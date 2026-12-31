@@ -1,0 +1,161 @@
+{
+  "company": "Hims & Hers",
+  "flow": {
+    "costOfRevenueM": 155.321,
+    "grossProfitM": 430.689,
+    "netIncomeM": 49.485,
+    "operatingIncomeM": 57.897,
+    "opex": [
+      {
+        "amountM": 231.235,
+        "name": "Marketing",
+        "note": "Ads and the cost of signing up new customers \u2014 the biggest running cost, at 39% of sales, including a Super Bowl campaign."
+      },
+      {
+        "amountM": 63.033,
+        "name": "Operations and support",
+        "note": "Fulfilling orders, running pharmacies and supporting customers."
+      },
+      {
+        "amountM": 29.914,
+        "name": "Technology and development",
+        "note": "Building the app, website and clinical tools, and paying the engineers behind them \u2014 roughly double a year ago."
+      },
+      {
+        "amountM": 48.61,
+        "name": "General and administrative",
+        "note": "Running the company \u2014 finance, legal and admin; includes $15M of stock pay."
+      }
+    ],
+    "otherIncomeM": 2.598,
+    "revenueM": 586.01,
+    "taxM": 11.01
+  },
+  "follow100": [
+    {
+      "amount": 98.35,
+      "label": "Online revenue"
+    },
+    {
+      "amount": 1.65,
+      "label": "Wholesale revenue"
+    },
+    {
+      "amount": -26.5,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -39.46,
+      "label": "Marketing"
+    },
+    {
+      "amount": -10.76,
+      "label": "Operations & support"
+    },
+    {
+      "amount": -5.1,
+      "label": "Tech & development"
+    },
+    {
+      "amount": -8.3,
+      "label": "General & admin"
+    },
+    {
+      "amount": 0.44,
+      "label": "Other income"
+    },
+    {
+      "amount": -1.88,
+      "label": "Income taxes"
+    },
+    {
+      "amount": 8.44,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "Filed in thousands; shown in $M to three decimals so the lines add up.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "Revenue was $586M, vs $278M a year ago",
+      "value": "+111%"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "note": "net income was $49M, vs $11M a year ago",
+      "value": "$0.20"
+    },
+    {
+      "label": "Subscribers",
+      "note": "Up 38% YoY \u2014 people on a recurring subscription plan at quarter end",
+      "value": "2.4M"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "note": "16% margin (non-GAAP), vs $32M a year ago",
+      "value": "$91M"
+    }
+  ],
+  "oneTimers": [
+    "Stock-based compensation ($24.9M): a real, recurring cost of paying employees in shares \u2014 excluded from Adjusted EBITDA, but it dilutes shareholders.",
+    "Super Bowl marketing campaign: part of the $231M marketing bill (customer-acquisition costs were $202M, per the 10-Q) \u2014 a one-off brand push in the quarter, though the company does not break out its separate cost.",
+    "GLP-1 regulatory shift: on February 21, 2025 the FDA resolved the semaglutide shortage, which the 10-Q says has constrained and is expected to keep constraining access to compounded semaglutide on the platform \u2014 the offerings behind about $230M of the quarter's online revenue."
+  ],
+  "otherDetail": "Other income was $2.6M, net \u2014 almost entirely $2.6M of net interest income, plus a negligible $0.002M of other income. An $11.0M tax provision (an 18.2% effective rate, per the 10-Q) then brought net income to $49.5M.",
+  "periodEnd": "2025-03-31",
+  "pngFooterNote": "Filed in thousands; shown in $M so lines add up.",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2025-05-05",
+  "revenueYoY": "+111%",
+  "segments": [
+    {
+      "amountM": 576.361,
+      "name": "Online revenue",
+      "note": "Sales through the website and apps \u2014 telehealth subscriptions for weight loss, hair, skin, sexual health and other treatments, plus the products that go with them; GLP-1 weight-loss offerings alone were about $230M.",
+      "yoy": "+115%"
+    },
+    {
+      "amountM": 9.649,
+      "name": "Wholesale revenue",
+      "note": "Sales of products through retail stores and platform partners \u2014 a small side channel, and shrinking.",
+      "yoy": "-7%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000152/hims-20250331x8xkearningsr.htm"
+    },
+    {
+      "label": "Official shareholder letter \u2014 8-K Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000152/finalq12025shareholderle.htm"
+    },
+    {
+      "label": "Quarterly report \u2014 10-Q for Q1 2025 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000154/hims-20250331.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+111%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue rose 111% to $586M as subscribers grew 38% to 2.4 million and monthly online revenue per subscriber rose 53% to $84. GLP-1 weight-loss offerings generated about $230M of online revenue, per the 10-Q; even without them, online revenue grew nearly 30%.",
+      "title": "Revenue more than doubled"
+    },
+    {
+      "stat": "73%",
+      "statColor": "#b8443c",
+      "text": "Gross margin was 73%, down from 82% a year ago. The 10-Q blames newer offerings, including GLP-1 weight-loss products launched in 2024 and priced to attract new customers, with much higher product, packaging and shipping costs. Marketing still took 39% of sales.",
+      "title": "Margins are thinner"
+    },
+    {
+      "stat": "$49M",
+      "statColor": "#3e8e5a",
+      "text": "Net income rose from $11M a year ago to $49M, and operating income from $10M to $58M. Adjusted EBITDA nearly tripled to $91M, a 16% margin, even after an $11.0M tax bill \u2014 up from just $1.3M a year ago as pre-tax profit grew.",
+      "title": "Profit jumped more than fourfold"
+    }
+  ],
+  "ticker": "HIMS",
+  "verdict": "Hims & Hers more than doubled revenue, up 111% to $586M, and net income jumped more than fourfold to $49M as subscribers reached 2.4 million and GLP-1 weight-loss offerings brought in about $230M \u2014 though gross margin fell to 73% from 82% as those newer, pricier-to-deliver offerings became a bigger part of the mix."
+}

@@ -1,0 +1,169 @@
+{
+  "adaptation": "Standard layout adapted: the chart anchors on total money in (software revenue $114.488M + Bitcoin fair-value gain $14047.514M = $14162.002M) because Strategy's official income statement places the gain inside operating income. Flow balance checks on the adapted model: total money in = left after direct costs + cost of revenue ($14162.002M = $14126.252M + $35.750M); left after direct costs = operating income + operating expenses ($14126.252M = $14031.990M + $94.262M); operating income + other income - tax = net income ($14031.990M - $26.168M - $3984.976M = $10020.846M). Reported figures are unchanged: revenue $114.488M, gross profit $78.738M (software only), operating income $14031.990M, net income $10020.846M.",
+  "adaptationBullets": [
+    "<strong>The chart starts from total money in \u2014 $14.2B \u2014 not revenue.</strong> Strategy's official revenue is $114M, but accounting rules place a $14.0B Bitcoin gain inside its operating profit. Starting from revenue would hide 99% of the story.",
+    "<strong>Follow the orange.</strong> Bitcoin money is orange; money customers paid is blue. The orange river is one paper gain flowing untouched through the chart to the bottom line \u2014 it is never cash.",
+    "<strong>The \u201cFollow $100\u201d table is per $100 of total money in</strong>, not per $100 of revenue, and chart percentages are shares of total money in.",
+    "<strong>Nothing is hidden:</strong> the official figures are revenue $114.5M, gross profit $78.7M, operating income $14,032.0M and net income $10,020.8M \u2014 and all three of our balance checks pass on the adapted flow."
+  ],
+  "adapted": true,
+  "company": "Strategy",
+  "flow": {
+    "btcGainM": 14047.514,
+    "costOfRevenueM": 35.75,
+    "grossAfterDirectCostsM": 14126.252,
+    "grossProfitM": 78.738,
+    "netAttributableM": 9971.736,
+    "netIncomeM": 10020.846,
+    "operatingIncomeM": 14031.99,
+    "opex": [
+      {
+        "amountM": 33.691,
+        "compact": true,
+        "name": "Sales & marketing",
+        "note": "Selling the software.",
+        "shortName": "S&M"
+      },
+      {
+        "amountM": 24.071,
+        "compact": true,
+        "name": "Research & development",
+        "note": "Building the software.",
+        "shortName": "R&D"
+      },
+      {
+        "amountM": 36.5,
+        "compact": true,
+        "name": "General & administrative",
+        "note": "Running the company \u2014 for Strategy this also covers the machinery of its Bitcoin treasury strategy.",
+        "shortName": "G&A"
+      }
+    ],
+    "otherIncomeM": -26.168,
+    "preferredDividendsM": 49.11,
+    "revenueM": 114.488,
+    "taxM": 3984.976,
+    "totalIncomeM": 14162.002
+  },
+  "follow100": [
+    {
+      "amount": 99.19,
+      "label": "Bitcoin value gain"
+    },
+    {
+      "amount": 0.81,
+      "label": "Software revenue"
+    },
+    {
+      "amount": -0.25,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -0.24,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -0.17,
+      "label": "R&D"
+    },
+    {
+      "amount": -0.26,
+      "label": "G&A"
+    },
+    {
+      "amount": -0.18,
+      "label": "Other expense"
+    },
+    {
+      "amount": -28.14,
+      "label": "Tax"
+    },
+    {
+      "amount": 70.76,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Adapted for Strategy: this table is per $100 of total money in (revenue + Bitcoin gain), not per $100 of revenue \u2014 per $100 of revenue alone, the Bitcoin gain would be about $12,270 and the table would be meaningless. Rows may not add exactly due to rounding.",
+  "footerNote": "Strategy is the company formerly known as MicroStrategy. This report adapts the standard layout for its Bitcoin accounting \u2014 see 'A different kind of report' on the page. Bitcoin flows are orange; real sales are blue.",
+  "kpis": [
+    {
+      "label": "Software revenue",
+      "note": "+2.7% YoY \u2014 the actual business",
+      "value": "$114M"
+    },
+    {
+      "label": "Bitcoin gain",
+      "note": "paper gain \u2014 no Bitcoin sold for this gain, no cash in",
+      "value": "$14.0B"
+    },
+    {
+      "label": "Net income",
+      "note": "$9.97B attributable to common stockholders",
+      "value": "$10.0B"
+    },
+    {
+      "label": "EPS (diluted, GAAP)",
+      "note": "per common share",
+      "value": "$32.60"
+    }
+  ],
+  "oneTimers": [
+    "The $14.0B Bitcoin gain is not a sale \u2014 it is a mark-to-market revaluation under accounting rule ASU 2023-08 (in force since January 1, 2025), which runs Bitcoin's price changes through earnings every quarter. It will be back next quarter, as a gain or a loss.",
+    "The gain generated a $4.0B income-tax provision \u2014 largely deferred taxes, which reverse if Bitcoin's price falls.",
+    "Between net income and what common shareholders 'got': $49.1M of dividends on Strategy's preferred stock \u2014 leaving $9,971.7M attributable to common stockholders."
+  ],
+  "otherDetail": "Net interest expense of $17.9M plus $8.3M of other expense \u2014 net \u2212$26.2M.",
+  "periodEnd": "2025-06-30",
+  "pngFooterNote": "Adapted layout: total money in, incl. Bitcoin gain.",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "reportedDate": "2025-07-31",
+  "revenueYoY": "+2.7%",
+  "segments": [
+    {
+      "amountM": 14047.514,
+      "color": "#e8930c",
+      "name": "Bitcoin fair-value gain",
+      "note": "Strategy holds Bitcoin and marks it to market price every quarter (accounting rule ASU 2023-08). Bitcoin's price rose in Q2, so the stash was written up by $14.0B. No Bitcoin was sold for this gain and no cash arrived \u2014 this is a paper gain that reverses if the price falls.",
+      "yoy": "paper gain"
+    },
+    {
+      "amountM": 114.488,
+      "name": "Software revenue",
+      "note": "The original business: analytics software \u2014 product support ($52.1M), subscriptions ($40.8M), other services ($14.4M) and licenses ($7.2M). Up just 2.7% YoY: subscriptions (+69.5%) grew fast, but support (\u221215.6%), other services (\u221211.8%) and licenses (\u221222.7%) all shrank.",
+      "yoy": "+2.7%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 Q2 2025 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017025100916/mstr-ex99_1.htm"
+    },
+    {
+      "label": "Form 10-Q for the quarter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017025102209/mstr-20250630.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "$14.0B",
+      "statColor": "#e8930c",
+      "text": "Bitcoin's rising price added $14.0B to the value of Strategy's stash this quarter \u2014 the second quarter under fair-value accounting. No Bitcoin was sold for this gain and no cash arrived. Strategy ended June holding 597,325 Bitcoin, carried on the books at $64.4B against a $42.4B cost, with Bitcoin at $107,752.",
+      "title": "A paper gain, not sales"
+    },
+    {
+      "stat": "$114M",
+      "statColor": "#3d7bc8",
+      "text": "Software revenue grew just 2.7% to $114M with a 68.8% gross margin \u2014 subscriptions ($41M, +69.5%) are closing on product support ($52M, \u221215.6%) as the biggest piece. Gross profit of $78.7M against $94.3M of running costs left the software business $15.5M in the red before the Bitcoin line.",
+      "title": "Software barely grew, and lost money"
+    },
+    {
+      "stat": "$32.60",
+      "statColor": "#3e8e5a",
+      "text": "Net income was a record $10.0B; after $49.1M of dividends on Strategy's preferred stock, $9.97B was attributable to common stockholders, or $32.60 per diluted share. A $4.0B tax provision \u2014 mostly deferred taxes on the paper gain \u2014 took a large bite out of the headline profit.",
+      "title": "A record quarter on paper"
+    }
+  ],
+  "ticker": "MSTR",
+  "verdict": "Strategy earned a record $10.0B in Q2 \u2014 almost all of it a $14.0B paper gain on its Bitcoin stash as the price rose \u2014 while the actual software business grew just 2.7% to $114M and lost $15.5M before the Bitcoin line."
+}
