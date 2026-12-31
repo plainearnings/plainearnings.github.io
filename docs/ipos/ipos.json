@@ -231,17 +231,25 @@
       "whatItDoes": "Nscale builds and runs data centres packed with Nvidia GPUs, renting AI computing power to companies that train and run AI models — the picks-and-shovels side of the AI boom."
     },
     {
-      "dealSize": "~$2.1B",
-      "exchange": null,
+      "dealSize": "~$2.1B (earlier terms; Dec 30 filing is blank)",
+      "exchange": "Nasdaq",
       "expectedDate": null,
-      "expectedNote": "Postponed Sep 29, 2026, citing uncertainty in the IPO market; no new date set",
+      "expectedNote": "Filed — revived Dec 30, 2026 with a blank filing removing the earlier $40–$44 terms; waiting for new terms and a listing date",
       "filedDate": "2026-09-03",
       "name": "Oura Inc.",
-      "priceRange": "$40–$44",
+      "priceRange": null,
       "sector": "Health tech",
-      "sharesOffered": "50M",
+      "sharesOffered": null,
       "slug": "oura",
       "sources": [
+        {
+          "label": "Renaissance Capital — Oura submits new blank filing ahead of $2.1B IPO (Dec 30, 2026)",
+          "url": "https://www.renaissancecapital.com/IPO-Center/News/123289/smart-ring-maker-oura-submits-new-blank-filing-ahead-of-2.1-billion-ipo"
+        },
+        {
+          "label": "StockAnalysis — Oura blanks out IPO price range in new filing as fiscal 2026 revenue nearly doubles to $1.75B",
+          "url": "https://stockanalysis.com/news/oura-ipo-filing-drops-price-range/"
+        },
         {
           "label": "StockAnalysis IPO filings — OURA filed Sep 3, 2026",
           "url": "https://stockanalysis.com/ipos/filings/"
@@ -256,13 +264,14 @@
         }
       ],
       "status": "filed",
-      "story": "Founded in 2013 in Finland, Oura created the smart-ring category and has sold millions of rings; it is one of the best-known consumer health-tech names to file in 2026.",
+      "story": "Founded in 2013 in Finland, Oura created the smart-ring category and has sold millions of rings; it is one of the best-known consumer health-tech names to file in 2026. It set terms in September (50M shares at $40–$44, about $2.1B) but postponed the listing on Sep 29, citing uncertainty in the IPO market despite reported strong demand. On Dec 30, 2026 it revived the IPO with an amended filing that blanked out the price range and share count and added audited fiscal 2026 results: revenue of $1.747B for the year ended Sep 30, 2026, up 92%, with net income of $136.5M and 5.85M paid members. It still plans to list on Nasdaq under OURA, with no new timetable yet.",
       "ticker": "OURA",
       "valuation": null,
       "watchNotes": [
-        "Postponed its planned Sep 30 listing on Sep 29, 2026, citing uncertainty in the IPO market — despite reported ~4× oversubscription; no new date announced",
-        "At ~$2.1B, one of the biggest consumer-tech deals in the current pipeline",
-        "Terms were already set in the filing ($40–$44), so a date could come quickly"
+        "Revived Dec 30, 2026: an amended S-1 removed the earlier 50M shares at $40–$44 — no price range, share count or listing date is set now, and the prospectus cover points to 2027",
+        "Fiscal 2026 revenue nearly doubled to $1.747B (+92%), with net income of $136.5M after roughly breaking even the year before; 5.85M paid members at Sep 30, 2026",
+        "In December it closed its acquisition of Counsel Health, an AI-based medical care service, borrowing $173M on its credit line to help pay for it",
+        "At ~$2.1B on the earlier terms, one of the biggest consumer-tech deals in the current pipeline; most of the earlier offering was shares sold by existing stockholders, not new money for the company"
       ],
       "whatItDoes": "Oura makes the Oura Ring, a finger-worn tracker that measures sleep, readiness, heart health and activity, paired with a subscription app."
     },
@@ -472,10 +481,10 @@
       "whatItDoes": "Entrata makes the software that runs apartment buildings: leasing, rent payments, maintenance requests and resident apps, used by property managers across the US."
     },
     {
-      "dealSize": null,
-      "exchange": null,
+      "dealSize": "~$5–$7B (reported; listing paused Dec 2026)",
+      "exchange": "Nasdaq (planned)",
       "expectedDate": null,
-      "expectedNote": "Filed — waiting for a listing date",
+      "expectedNote": "Filed — listing paused: Bloomberg reported Dec 25, 2026 that SoftBank has put the IPO on hold; the company says it still plans to list when market conditions suit",
       "filedDate": "2026-09-01",
       "name": "SB Energy",
       "priceRange": null,
@@ -484,15 +493,25 @@
       "slug": "sb-energy",
       "sources": [
         {
+          "label": "Bloomberg via The Japan Times — SoftBank pauses SB Energy IPO plan (Dec 25, 2026)",
+          "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/"
+        },
+        {
+          "label": "TheStreet — SoftBank's $500B Ohio plan has a money problem (Bloomberg report, Dec 25, 2026)",
+          "url": "https://www.thestreet.com/latest-news/softbank-paused-ipo-ohio-funding-gap"
+        },
+        {
           "label": "StockAnalysis IPO filings — SBE filed Sep 1, 2026",
           "url": "https://stockanalysis.com/ipos/filings/"
         }
       ],
       "status": "filed",
-      "story": "SB Energy is backed by SoftBank Group and Ares. It filed on Sep 1, 2026; no terms yet. Data-centre power demand has made utility-scale solar and storage a market favourite.",
+      "story": "SB Energy is backed by SoftBank Group and Ares. It filed on Sep 1, 2026; no terms yet. Data-centre power demand has made utility-scale solar and storage a market favourite. On Dec 25, 2026, Bloomberg reported that SoftBank has paused the listing; an SB Energy executive said the company still wants to go public when market conditions are right, and its first Ohio data-centre phase remains on track for 2028.",
       "ticker": "SBE",
       "valuation": null,
       "watchNotes": [
+        "Listing paused Dec 25, 2026 (Bloomberg, citing people familiar with the matter): SoftBank put the IPO on hold and declined to comment; SB Energy says it still plans to list when conditions suit — no new date, and nothing withdrawn at the SEC",
+        "The deal had been expected to raise a reported $5–$7B to help fund the planned $500B Ohio AI data-centre campus for OpenAI; investors had questioned a valuation above $50B",
         "SoftBank's name on the register will draw attention",
         "Power for AI data centres is the demand story"
       ],
@@ -527,5 +546,5 @@
     }
   ],
   "note": "Curated upcoming US IPOs for Plain Earnings: companies with a scheduled listing date, plus notable companies that have publicly filed and are waiting for a date. After a company lists, its status becomes 'listed' (with listedDate and finalPrice) and it stays on the page for 10 days before being removed. Terms come from SEC filings as summarised by StockAnalysis and press reports; dates and terms can change. Maintained alongside company-list.md.",
-  "updated": "2026-12-24"
+  "updated": "2026-12-31"
 }
