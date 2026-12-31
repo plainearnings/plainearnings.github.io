@@ -1,6 +1,6 @@
 {
   "note": "Source of truth for the Top Startups pages (build_startups_pages.py). Groups: wellrun = Bessemer AI 100 (2026); rising = LinkedIn Top Startups 2026 + The Information 50 (2026; full 50 recovered Dec 13, 2026 from a public reconstruction of the paywalled list) + Forbes Next Billion-Dollar Startups 2026. One entry per company; list memberships carry the source list id and rank where the list is ranked. Variant names for the same company (Fireworks/Fireworks AI, Parallel/Parallel Web Systems, Higgsfield/Higgsfield AI, Saronic/Saronic Technologies) are merged via ALIASES in merge_startups.py (Dec 14, 2026); the long slugs serve redirect stubs. Raw collections live in startups-data/.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "startups": [
     {
       "name": "Anthropic",
@@ -2906,7 +2906,9 @@
       "blurb": "A user-research platform that automates interviews with its 50 million participants so companies can test products, marketing and customer experiences at scale.",
       "blurbShort": "A user-research platform that automates interviews with its 50 million participants so companies can test products,…",
       "story": null,
-      "facts": [],
+      "facts": [
+        "Acquired by Salesforce — definitive agreement announced Sep 29, 2026 and acquisition completed Nov 2, 2026 (Salesforce announcement); price undisclosed, reported at about $2B. The team joined Salesforce AI Labs."
+      ],
       "lists": [
         {
           "id": "linkedin",
