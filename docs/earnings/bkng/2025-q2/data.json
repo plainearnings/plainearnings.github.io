@@ -1,0 +1,173 @@
+{
+  "ticker": "BKNG",
+  "company": "Booking Holdings",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "periodEnd": "2025-06-30",
+  "reportedDate": "2025-07-29",
+  "verdict": "Booking grew revenue 16% to $6.8B on $46.7B of gross bookings, but GAAP net income fell 41% to $895M after a $961M foreign-currency loss on remeasuring euro-denominated debt, even as merchant revenue jumped 29%.",
+  "revenueYoY": "+16%",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$6.8B",
+      "note": "+16% YoY, or +12% on a constant-currency basis"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "value": "$27.43",
+      "note": "Down 38% from $44.38 a year ago \u2014 pre-split; a 25-for-1 split took effect April 2, 2026"
+    },
+    {
+      "label": "Gross bookings",
+      "value": "$46.7B",
+      "note": "Up 13% from a year ago (9% constant currency); room nights rose 8% to 309 million"
+    },
+    {
+      "label": "Adjusted EPS",
+      "value": "$55.40",
+      "note": "Non-GAAP, up 32%; adjusted net income was $1,807M and adjusted EBITDA rose 28% to $2,423M"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Merchant revenues",
+      "amountM": 4457,
+      "note": "Booking collects the traveler's money itself and pays the hotel or airline \u2014 up 29% as Booking.com keeps shifting to this model",
+      "yoy": "+29%"
+    },
+    {
+      "name": "Agency revenues",
+      "amountM": 2044,
+      "note": "Hotels and other providers pay Booking a commission and collect the traveler's money themselves \u2014 down 5% in the shift to merchant",
+      "yoy": "-5%"
+    },
+    {
+      "name": "Advertising and other revenues",
+      "amountM": 297,
+      "note": "Advertising on Booking's sites and OpenTable restaurant revenue \u2014 up 10%",
+      "yoy": "+10%"
+    }
+  ],
+  "flow": {
+    "revenueM": 6798,
+    "costOfRevenueM": 0,
+    "grossProfitM": 6798,
+    "opex": [
+      {
+        "name": "Marketing expenses",
+        "amountM": 2139,
+        "note": "Ads and partner marketing to bring in travelers \u2014 4.6% of gross bookings, down from 4.7% a year ago"
+      },
+      {
+        "name": "Sales and other expenses",
+        "amountM": 899,
+        "note": "Payment processing for merchant bookings and customer-service costs"
+      },
+      {
+        "name": "Personnel",
+        "amountM": 896,
+        "note": "Pay for the company's staff, including $154M of stock-based pay"
+      },
+      {
+        "name": "G&A + IT",
+        "amountM": 418,
+        "note": "Running the company ($199M) plus cloud, software and other technology costs ($219M)",
+        "compact": true
+      },
+      {
+        "name": "D&A + transformation",
+        "amountM": 196,
+        "note": "Wear and tear on buildings, equipment and software ($158M, including $54M of intangible amortization), plus $38M of transformation costs (restructuring-type charges Booking reports separately)",
+        "compact": true
+      }
+    ],
+    "operatingIncomeM": 2250,
+    "otherIncomeM": -1146,
+    "taxM": 209,
+    "netIncomeM": 895
+  },
+  "follow100": [
+    {
+      "label": "Merchant revenues",
+      "amount": 65.56
+    },
+    {
+      "label": "Agency revenues",
+      "amount": 30.07
+    },
+    {
+      "label": "Advertising and other",
+      "amount": 4.37
+    },
+    {
+      "label": "Marketing",
+      "amount": -31.47
+    },
+    {
+      "label": "Sales & other",
+      "amount": -13.22
+    },
+    {
+      "label": "Personnel",
+      "amount": -13.18
+    },
+    {
+      "label": "G&A + IT",
+      "amount": -6.15
+    },
+    {
+      "label": "D&A + transformation",
+      "amount": -2.88
+    },
+    {
+      "label": "Other expense",
+      "amount": -16.86
+    },
+    {
+      "label": "Tax",
+      "amount": -3.07
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 13.17
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+29%",
+      "statColor": "#3d7bc8",
+      "title": "Merchant keeps taking share",
+      "text": "Merchant revenue rose 29% to $4.5B as Booking collects more travelers' payments itself, while agency revenue fell 5% to $2.0B \u2014 the ongoing shift from agency to merchant at Booking.com. Merchant is now 66% of revenue."
+    },
+    {
+      "stat": "309M",
+      "statColor": "#3e8e5a",
+      "title": "Travel demand stayed strong",
+      "text": "Room nights rose 8% to 309 million and gross bookings rose 13% to $46.7B (9% in constant currency); flight tickets rose 44%, and Connected Trip bookings of more than one travel vertical reached a low-double-digit share of Booking.com transactions, up over 30%."
+    },
+    {
+      "stat": "$961M",
+      "statColor": "#5b6b7c",
+      "title": "Euro-debt currency loss dented GAAP profit",
+      "text": "GAAP net income fell 41% to $895M after the $961M foreign-currency loss on remeasuring euro-denominated debt; excluding such items, adjusted net income rose 26% to $1,807M and adjusted EBITDA margin widened to 35.6% from 32.4%."
+    }
+  ],
+  "oneTimers": [
+    "Foreign-currency loss: remeasuring euro-denominated debt and accrued interest (and related derivatives) cost $961M in other expense, versus a $68M gain a year ago \u2014 the main reason GAAP net income fell 41% despite 16% revenue growth.",
+    "Convertible notes: interest expense included $131M of non-cash amortization of the debt discount on the convertible senior notes, partly offset by a $5M gain from the change in fair value of their conversion option in other income.",
+    "Transformation costs were $38M in the quarter under the program Booking announced in November 2024 to improve operating-expense efficiency.",
+    "Personnel expenses included a $6M adjustment related to the Netherlands pension fund matter.",
+    "Inside other income: $21M of net gains on equity securities, partly offsetting the currency loss.",
+    "Booking repurchased $1.3B of stock in the quarter, with $24.6B of authorization remaining, and declared a $9.60-per-share dividend payable September 30, 2025. Per-share figures are pre-split, as originally reported."
+  ],
+  "otherDetail": "Net other expense was $1,146M: interest expense of -$418M, interest and dividend income of +$234M, and other expense of -$962M. That $962M was a $961M foreign-currency loss on remeasuring euro-denominated debt, partly offset by $21M of net gains on equity securities and a $5M conversion-option gain, with $27M of other net items.",
+  "footerNote": "Booking Holdings reports no cost of revenue \u2014 every cost is an operating expense, so gross profit equals revenue. Per-share figures are as originally reported, before the 25-for-1 stock split on April 2, 2026.",
+  "pngFooterNote": "No cost of revenue; EPS is pre-split (25-for-1 in April 2026).",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553125000035/bkngq22025earningspressr.htm"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "company": "SharkNinja",
+  "flow": {
+    "costName": "Cost of sales",
+    "costOfRevenueM": 1093.806,
+    "costPlain": "Making the products \u2014 factories, materials, freight and tariffs on imported goods.",
+    "grossProfitM": 1007.628,
+    "netIncomeM": 255.212,
+    "operatingIncomeM": 343.797,
+    "opex": [
+      {
+        "amountM": 98.235,
+        "name": "Research and development",
+        "note": "Designing new products \u2014 engineers and labs behind the next Shark and Ninja launches.",
+        "shortName": "Research & development"
+      },
+      {
+        "amountM": 458.651,
+        "name": "Sales and marketing",
+        "note": "Advertising, marketing and getting products onto store shelves and into homes.",
+        "shortName": "Sales & marketing"
+      },
+      {
+        "amountM": 106.945,
+        "name": "General and administrative",
+        "note": "The back office (G&A) \u2014 offices, legal, finance and head-office staff.",
+        "shortName": "General & administrative"
+      }
+    ],
+    "otherIncomeM": -13.93,
+    "revenueM": 2101.434,
+    "taxM": 74.655
+  },
+  "follow100": [
+    {
+      "amount": 31.88,
+      "label": "Cleaning Appliances"
+    },
+    {
+      "amount": 31.75,
+      "label": "Cooking & Beverage"
+    },
+    {
+      "amount": 20.84,
+      "label": "Food Preparation"
+    },
+    {
+      "amount": 15.53,
+      "label": "Beauty & Home Environment"
+    },
+    {
+      "amount": -52.05,
+      "label": "Cost of sales"
+    },
+    {
+      "amount": -4.67,
+      "label": "Research & development"
+    },
+    {
+      "amount": -21.83,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -5.09,
+      "label": "General & administrative"
+    },
+    {
+      "amount": -0.66,
+      "label": "Other income (expense)"
+    },
+    {
+      "amount": -3.55,
+      "label": "Tax"
+    },
+    {
+      "amount": 12.15,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Cost of sales takes $52.05 of every $100 and sales and marketing another $21.83, leaving $12.15 kept as profit. The rows may not add exactly due to rounding.",
+  "footerNote": "SharkNinja reports a single operating segment; the chart splits revenue by the four product categories in the Q4 2025 release, which sum exactly to reported net sales. GAAP net income was $255.2M; Adjusted Net Income was $274.5M after excluding share-based compensation, foreign-currency gains, amortization of acquired intangibles, transaction costs, the Product Procurement Adjustment, a voluntary product recall and their tax impact.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+18% YoY",
+      "value": "$2.1B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $0.91 a year ago; non-GAAP $1.93",
+      "value": "$1.80"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "note": "18.8% of net sales, up 36% YoY",
+      "value": "$395M"
+    },
+    {
+      "label": "Gross margin",
+      "note": "vs 47.0% a year ago; adjusted 48.2%",
+      "value": "47.9%"
+    }
+  ],
+  "oneTimers": [
+    "Share-based compensation was $12.3M in Q4, down from $37.2M a year ago \u2014 a big reason GAAP net income nearly doubled. It is excluded from Adjusted results.",
+    "Foreign currency gains, net were $1.6M in Q4, versus $25.6M of foreign currency losses a year ago \u2014 a swing of about $27.2M that also lifted GAAP net income. Excluded from Adjusted results.",
+    "Amortization of acquired intangible assets was $4.9M in Q4 \u2014 also excluded from non-GAAP results.",
+    "The Product Procurement Adjustment added $4.2M to cost of sales in Q4 (down from $15.2M a year ago), a leftover of the separation from JS Global; a voluntary product recall cost $0.6M and transaction-related costs were $1.5M \u2014 all excluded from Adjusted results."
+  ],
+  "otherDetail": "Interest expense, net of $9.424M, plus other expense, net of $4.506M \u2014 total other expense of $13.930M.",
+  "periodEnd": "2025-12-31",
+  "pngFooterNote": "Adjusted net income was $274.5M; GAAP net income $255.2M.",
+  "quarterLabel": "Q4 2025",
+  "quarterSlug": "2025-q4",
+  "reportedDate": "2026-02-11",
+  "revenueYoY": "+18%",
+  "segments": [
+    {
+      "amountM": 669.935,
+      "name": "Cleaning",
+      "note": "Vacuums, carpet extractors and robot cleaners; up 3% YoY from $648.0M.",
+      "yoy": "+3%"
+    },
+    {
+      "amountM": 667.255,
+      "name": "Cooking & Beverage",
+      "note": "Espresso machines, grills and kitchenware; up 12% YoY from $597.3M.",
+      "yoy": "+12%"
+    },
+    {
+      "amountM": 438.023,
+      "name": "Food Preparation",
+      "note": "Blenders and frozen-drink makers; up 28% YoY from $342.0M.",
+      "yoy": "+28%"
+    },
+    {
+      "amountM": 326.221,
+      "name": "Beauty & Home",
+      "note": "Hair and skincare devices, fans and air purifiers; up 63% YoY from $199.9M.",
+      "yoy": "+63%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/exhibit991pressreleaseofsh.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+18%",
+      "statColor": "#3d7bc8",
+      "text": "Net sales rose 17.6% to $2,101.4M from $1,787.2M a year ago (16.2% in constant currency), with all four categories growing: Beauty and Home Environment jumped 63.2% to $326.2M on fans, air purifiers and the 2025 face-mask launch, Food Preparation rose 28.1% on frozen drinks, Cooking and Beverage 11.7% on the Ninja Luxe Caf\u00e9 espresso machine, and Cleaning 3.4%. International sales grew 21.4% and Domestic 15.7%.",
+      "title": "Growth across every category"
+    },
+    {
+      "stat": "$255M",
+      "statColor": "#3e8e5a",
+      "text": "Gross margin widened to 47.9% from 47.0% as cost optimization and favorable channel mix outweighed tariffs, and operating income jumped 67.6% to $343.8M as sales and marketing grew only 8.0% and general and administrative costs fell 13.0%. GAAP net income rose 98.3% to $255.2M ($1.80 a share), helped by share-based pay falling to $12.3M from $37.2M and currency swinging from a $25.6M loss to a $1.6M gain; Adjusted Net Income rose 38.9% to $274.5M ($1.93 a share) and Adjusted EBITDA 36.0% to $395.3M.",
+      "title": "Profit nearly doubled as costs grew slower than sales"
+    },
+    {
+      "stat": "$5.90\u2013$6.00",
+      "statColor": "#3d7bc8",
+      "text": "For fiscal 2026 SharkNinja expects net sales up 10.0% to 11.0%, Adjusted Net Income per diluted share of $5.90 to $6.00, and Adjusted EBITDA of $1,270M to $1,280M, with a GAAP effective tax rate of about 22% to 23% and capital expenditures of $190M to $210M. It also announced its first share repurchase program, authorizing up to $750M with no expiration date.",
+      "title": "2026 outlook and a first buyback"
+    }
+  ],
+  "ticker": "SN",
+  "verdict": "SharkNinja grew Q4 sales 18% to $2.10 billion with every category up \u2014 Beauty and Home Environment surged 63% \u2014 and GAAP net income nearly doubled to $255 million as margins widened and share-based pay and currency headwinds faded."
+}

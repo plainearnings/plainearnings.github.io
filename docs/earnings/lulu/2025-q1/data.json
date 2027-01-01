@@ -1,0 +1,154 @@
+{
+  "company": "Lululemon",
+  "flow": {
+    "costName": "Cost of goods sold",
+    "costOfRevenueM": 987.534,
+    "costPlain": "Making and shipping the clothes \u2014 lower product costs and higher average prices widened the margin, partly offset by higher freight, occupancy and product-department costs.",
+    "grossProfitM": 1383.126,
+    "netIncomeM": 314.572,
+    "operatingIncomeM": 438.625,
+    "opex": [
+      {
+        "amountM": 942.871,
+        "name": "Selling, general and administrative",
+        "note": "Store payroll, marketing and head-office costs \u2014 39.8% of revenue, up from 38.1% a year ago, on higher head-office, store and digital-marketing spending.",
+        "shortName": "SG&A"
+      },
+      {
+        "amountM": 1.63,
+        "name": "Amortization of intangible assets",
+        "note": "Spreading the cost of acquired intangible assets, mainly from the September 2024 Mexico acquisition.",
+        "shortName": "Amortization"
+      }
+    ],
+    "otherIncomeM": 11.786,
+    "revenueM": 2370.66,
+    "taxM": 135.839
+  },
+  "follow100": [
+    {
+      "amount": 70.63,
+      "label": "Americas"
+    },
+    {
+      "amount": 15.53,
+      "label": "China Mainland"
+    },
+    {
+      "amount": 13.84,
+      "label": "Rest of World"
+    },
+    {
+      "amount": -41.66,
+      "label": "Cost of goods sold"
+    },
+    {
+      "amount": -39.77,
+      "label": "SG&A"
+    },
+    {
+      "amount": -0.07,
+      "label": "Amortization"
+    },
+    {
+      "amount": 0.5,
+      "label": "Other income"
+    },
+    {
+      "amount": -5.73,
+      "label": "Tax"
+    },
+    {
+      "amount": 13.27,
+      "label": "Kept as profit"
+    }
+  ],
+  "footerNote": "Region dollar figures are from the Form 10-Q for the quarter (the release gives only percentage changes by region) and sum exactly to revenue. Lululemon calls this fiscal year '2025' \u2014 it ends February 1, 2026. Comparable sales are on a one-week shifted basis because fiscal 2024 had a 53rd week.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "note": "+7% YoY; Americas +3%, international +19%",
+      "value": "$2.4B"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "vs $2.54 a year ago",
+      "value": "$2.60"
+    },
+    {
+      "label": "Comparable sales",
+      "note": "Americas -2%, China Mainland +7%, Rest of World +6%",
+      "value": "+1%"
+    },
+    {
+      "label": "Gross margin",
+      "note": "up 60 basis points from 57.7%",
+      "value": "58.3%"
+    }
+  ],
+  "oneTimers": [
+    "No large one-time charge this quarter: profit fell because SG&A rose $100.4M and other income halved, not because of a write-off. Tariffs imposed since April 2025 had raised U.S. inventory costs and could significantly reduce gross margin, the company warned.",
+    "Lululemon repurchased 1.4 million shares for $430.4M in the quarter and added 3 net new stores to end with 770; inventories rose 23% to $1.7B (up 16% in units) and cash was $1.3B."
+  ],
+  "otherDetail": "Other income, net, was $11.8M, down from $23.3M a year ago, mainly on lower interest income from smaller cash balances and lower interest rates. The tax rate rose to 30.2% from 29.5%.",
+  "periodEnd": "2025-05-04",
+  "pngFooterNote": "Region dollars are from the 10-Q; fiscal 2025 ends Feb 1, 2026.",
+  "quarterLabel": "Q1 Fiscal 2025",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2025-06-05",
+  "revenueYoY": "+7%",
+  "segments": [
+    {
+      "amountM": 1674.558,
+      "name": "Americas",
+      "note": "Still more than seven of every ten dollars, but revenue rose just 3% and comparable sales fell 2% on lower store traffic; new or expanded stores and other channels added $57.1M.",
+      "yoy": "+3%"
+    },
+    {
+      "amountM": 368.101,
+      "name": "China Mainland",
+      "note": "Revenue jumped 21% (22% in constant currency) and comparable sales rose 7%, the largest dollar gain of any region at $64.3M.",
+      "shortName": "China Mainland",
+      "yoy": "+21%"
+    },
+    {
+      "amountM": 328.001,
+      "name": "Rest of World",
+      "note": "Europe, Asia-Pacific outside mainland China and elsewhere: revenue up 16% and comparable sales up 6%.",
+      "shortName": "Rest of World",
+      "yoy": "+16%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000026/lulu-20250504xex991.htm"
+    },
+    {
+      "label": "Form 10-Q for region detail (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000027/lulu-20250504.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+21%",
+      "statColor": "#3d7bc8",
+      "text": "China Mainland revenue rose 21% to $368M and Rest of World rose 16% to $328M, while the Americas rose just 3% to $1,675M with comparable sales down 2% on lower store traffic. International revenue grew 19% overall.",
+      "title": "International carried the growth"
+    },
+    {
+      "stat": "58.3%",
+      "statColor": "#5b6b7c",
+      "text": "Gross margin rose to 58.3% from 57.7% on lower product costs and higher average prices, but SG&A jumped 11.9% to $943M \u2014 39.8% of revenue, up from 38.1% \u2014 so operating margin fell to 18.5% from 19.6% and net income slipped 2.1% to $315M.",
+      "title": "Better product margin, higher running costs"
+    },
+    {
+      "stat": "$14.58\u201314.78",
+      "statColor": "#cf5f4e",
+      "text": "Management kept fiscal 2025 revenue guidance at $11.150\u2013$11.300B and raised EPS guidance to $14.58\u2013$14.78; the outlook did not include future unknown impacts, including tariffs, which the company said had already raised the cost of U.S. inventory.",
+      "title": "Full-year EPS guidance raised"
+    }
+  ],
+  "ticker": "LULU",
+  "verdict": "Lululemon's revenue rose 7% to $2.4B as China Mainland grew 21% and Rest of World 16% while the Americas grew just 3%, but profit fell 2.1% to $315M as running costs grew faster than sales despite a wider gross margin."
+}

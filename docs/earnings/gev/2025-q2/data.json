@@ -1,0 +1,158 @@
+{
+  "ticker": "GEV",
+  "company": "GE Vernova",
+  "quarterLabel": "Q2 2025",
+  "quarterSlug": "2025-q2",
+  "periodEnd": "2025-06-30",
+  "reportedDate": "2025-07-23",
+  "revenueYoY": "+11%",
+  "verdict": "GE Vernova's sales rose 11% to $9.1B and adjusted EBITDA margin widened to 8.5% on Power and Electrification strength, while reported profit fell to $492M from $1.28B a year ago when one-time gains flattered the result.",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$9.1B",
+      "note": "+11% YoY (+12% organically), from $8.2B a year ago"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "value": "$1.86",
+      "note": "Down from $4.65 a year ago, when large one-time gains lifted profit"
+    },
+    {
+      "label": "Orders",
+      "value": "$12.4B",
+      "note": "+4% organically; backlog grew $5.2B in the quarter"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "value": "$770M",
+      "note": "8.5% margin (non-GAAP), up from $524M and 6.4% a year ago"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Power",
+      "amountM": 4758,
+      "yoy": "+7%",
+      "note": "Gas turbines and other power-plant equipment and services \u2014 the biggest business. Revenue +7% led by Gas Power; segment EBITDA margin rose to 16.4%."
+    },
+    {
+      "name": "Electrification",
+      "amountM": 2201,
+      "yoy": "+23%",
+      "note": "Grid equipment \u2014 substations, transformers and high-voltage gear that move electricity. Revenue +23% led by Grid Solutions; segment EBITDA margin rose to 14.6%."
+    },
+    {
+      "name": "Wind",
+      "amountM": 2245,
+      "yoy": "+9%",
+      "note": "Wind turbines, onshore and offshore, plus servicing. Revenue rose 9% on higher Onshore Wind deliveries, but the segment EBITDA loss widened to $165M on services costs and Offshore Wind tariffs."
+    },
+    {
+      "name": "Other/eliminations",
+      "amountM": -93,
+      "yoy": "\u2014",
+      "note": "Other revenues minus sales between GE Vernova's own segments, removed so the segments add up to the company total."
+    }
+  ],
+  "flow": {
+    "revenueM": 9111,
+    "costOfRevenueM": 7265,
+    "grossProfitM": 1846,
+    "opex": [
+      {
+        "name": "Selling, general and administrative",
+        "amountM": 1186,
+        "note": "Sales teams, offices and running the company \u2014 $1,186M shown (filing reports $1,185M; $1M rounding plug, see footer) vs $938M a year ago."
+      },
+      {
+        "name": "Research and development",
+        "amountM": 282,
+        "note": "Developing new turbines, grid and energy-transition technology \u2014 up from $237M a year ago."
+      }
+    ],
+    "operatingIncomeM": 378,
+    "otherIncomeM": 267,
+    "taxM": 153,
+    "netIncomeM": 492
+  },
+  "otherDetail": "Other income of $267M is made up of $42M of interest and other financial income, $110M of non-operating benefit income (pension and retiree-benefit plans), and $115M of other income \u2014 net, which includes equity-method investment income.",
+  "takeaways": [
+    {
+      "stat": "$12.4B",
+      "statColor": "#3d7bc8",
+      "title": "Orders and backlog kept climbing",
+      "text": "Orders rose 4% organically to $12.4B and backlog grew $5.2B in the quarter. Gas Power equipment backlog plus slot reservation agreements rose from 50 GW to 55 GW."
+    },
+    {
+      "stat": "+23%",
+      "statColor": "#3e8e5a",
+      "title": "Grid gear led, Wind still losing money",
+      "text": "Electrification revenue jumped 23% to $2.2B with a 14.6% segment EBITDA margin, and Power grew 7% to $4.8B at a 16.4% margin. Wind revenue rose 9% to $2.2B, but its EBITDA loss widened from $117M to $165M."
+    },
+    {
+      "stat": "$492M",
+      "statColor": "#5b6b7c",
+      "title": "Profit down vs a gain-flattered year ago",
+      "text": "Net income was $492M (5.4% of revenue) versus $1,280M a year ago, which included an $847M gain on business interests and a $254M arbitration refund. Adjusted EBITDA (non-GAAP) rose to $770M, an 8.5% margin; free cash flow was $194M, down from $821M a year ago."
+    }
+  ],
+  "oneTimers": [
+    "Adjusted EBITDA of $770M (non-GAAP) excludes $42M of restructuring and other charges and $34M of separation costs from the spin-out from GE.",
+    "The year-ago comparison is flattered by one-time items in Q2 2024: an $847M gain on purchases and sales of business interests and a $254M arbitration refund, neither of which repeated this quarter."
+  ],
+  "footerNote": "GE Vernova reports in whole $ millions; SG&A is shown as $1,186M (filing: $1,185M) carrying a $1M rounding plug so gross profit less operating expenses equals reported operating income exactly. Net income of $492M is the company total; after a $22M loss attributable to noncontrolling interests, $514M was attributable to GE Vernova shareholders. The Other/eliminations segment line is the residual that makes the three segments sum to total revenue.",
+  "pngFooterNote": "Net $492M total; $514M attributable after NCI loss.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681025000132/gevpressrelease2q25.htm"
+    },
+    {
+      "label": "10-Q filing (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681025000133/gev-20250630.htm"
+    }
+  ],
+  "follow100": [
+    {
+      "label": "Power",
+      "amount": 52.22
+    },
+    {
+      "label": "Electrification",
+      "amount": 24.16
+    },
+    {
+      "label": "Wind",
+      "amount": 24.64
+    },
+    {
+      "label": "Other / eliminations",
+      "amount": -1.02
+    },
+    {
+      "label": "Cost of revenue",
+      "amount": -79.74
+    },
+    {
+      "label": "SG&A",
+      "amount": -13.02
+    },
+    {
+      "label": "R&D",
+      "amount": -3.1
+    },
+    {
+      "label": "Other income",
+      "amount": 2.93
+    },
+    {
+      "label": "Tax",
+      "amount": -1.68
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 5.4
+    }
+  ]
+}
