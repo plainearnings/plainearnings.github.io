@@ -1,0 +1,151 @@
+{
+  "company": "Strategy",
+  "flow": {
+    "btcLossM": -5906.005,
+    "costOfRevenueM": 33.971,
+    "grossProfitM": 77.095,
+    "netAttributableM": -4228.018,
+    "netIncomeM": -4217.37,
+    "operatingIncomeM": -5921.412,
+    "opex": [
+      {
+        "amountM": 27.532,
+        "name": "Sales & marketing",
+        "note": "Selling the software."
+      },
+      {
+        "amountM": 24.423,
+        "name": "Research & development",
+        "note": "Building the software."
+      },
+      {
+        "amountM": 40.547,
+        "name": "General & administrative",
+        "note": "Running the company \u2014 for Strategy this also covers the machinery of its Bitcoin treasury strategy."
+      },
+      {
+        "amountM": 5906.005,
+        "name": "Unrealized Bitcoin loss",
+        "note": "Strategy holds Bitcoin and marks it to market price every quarter (accounting rule ASU 2023-08, adopted January 1, 2025 \u2014 this is its first quarter in force). Bitcoin ended March at $82,445, so the stash was written down by $5.9B. This is a paper loss \u2014 it reverses if the price recovers \u2014 and the filing puts it inside operating expenses."
+      }
+    ],
+    "otherIncomeM": -21.042,
+    "preferredDividendsM": 10.648,
+    "revenueM": 111.066,
+    "taxM": -1725.084
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Software revenue"
+    },
+    {
+      "amount": -30.59,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -24.79,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -21.99,
+      "label": "R&D"
+    },
+    {
+      "amount": -36.51,
+      "label": "G&A"
+    },
+    {
+      "amount": -5317.56,
+      "label": "Unrealized Bitcoin loss"
+    },
+    {
+      "amount": -18.95,
+      "label": "Other expense"
+    },
+    {
+      "amount": 1553.21,
+      "label": "Tax benefit"
+    },
+    {
+      "amount": -3797.17,
+      "label": "Net loss"
+    }
+  ],
+  "follow100Note": "Shrunk to $100 of software revenue, the Bitcoin writedown is about $5,318 \u2014 it dwarfs the software business, which is the story of this company.",
+  "footerNote": "Formerly MicroStrategy. First quarter under Bitcoin fair-value accounting (ASU 2023-08); the writedown sits in operating expenses, as filed.",
+  "kpis": [
+    {
+      "label": "Software revenue",
+      "note": "\u22123.6% YoY \u2014 the actual business",
+      "value": "$111M"
+    },
+    {
+      "label": "Bitcoin loss",
+      "note": "paper writedown \u2014 no Bitcoin sold for this loss, no cash out",
+      "value": "\u2212$5.9B"
+    },
+    {
+      "label": "Net loss",
+      "note": "$4.23B attributable to common stockholders",
+      "value": "$4.2B"
+    },
+    {
+      "label": "EPS (diluted, GAAP)",
+      "note": "per common share",
+      "value": "\u2212$16.49"
+    }
+  ],
+  "oneTimers": [
+    "The $5.9B Bitcoin loss is not a sale \u2014 it is a mark-to-market revaluation under accounting rule ASU 2023-08, adopted January 1, 2025, which runs Bitcoin's price changes through earnings every quarter. This is the first quarter under the new rule; adopting it also added a $12.7B uplift to the opening balance of retained earnings on January 1, which does not pass through this quarter's income. The writedown will be back next quarter, as a gain or a loss.",
+    "The writedown generated a $1.7B income-tax benefit \u2014 largely deferred taxes, which reverse if Bitcoin's price recovers.",
+    "Between net loss and what common shareholders 'got': $10.6M of dividends on Strategy's new preferred stock (the January Strike and March Strife issues) \u2014 leaving \u2212$4,228.0M attributable to common stockholders."
+  ],
+  "otherDetail": "Net interest expense of $17.1M plus $3.9M of other expense \u2014 net \u2212$21.0M.",
+  "periodEnd": "2025-03-31",
+  "pngFooterNote": "Bitcoin writedown sits in operating expenses.",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2025-05-01",
+  "revenueYoY": "-3.6%",
+  "segments": [
+    {
+      "amountM": 111.066,
+      "name": "Software revenue",
+      "note": "The original business: analytics software \u2014 product support ($52.5M, \u221216.2%), subscriptions ($37.1M, +61.6%), other services ($14.2M, \u221215.0%) and licenses ($7.3M). Down 3.6% YoY as subscriptions keep replacing licenses and support.",
+      "yoy": "-3.6%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 Q1 2025 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017025061806/mstr-ex99_1.htm"
+    },
+    {
+      "label": "Form 10-Q for the quarter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017025063536/mstr-20250331.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "\u2212$5.9B",
+      "statColor": "#b8443c",
+      "text": "This was the first quarter under fair-value Bitcoin accounting (ASU 2023-08): with Bitcoin at $82,445 on March 31, accounting rules wrote the stash down by $5.9B. Strategy ended March holding 528,185 Bitcoin, carried at $43.5B against a $35.6B cost, and its BTC Yield KPI rose 11.0% in the quarter as it kept buying.",
+      "title": "A paper loss, not a cash loss"
+    },
+    {
+      "stat": "$111M",
+      "statColor": "#3d7bc8",
+      "text": "Software revenue fell 3.6% to $111M with a 69.4% gross margin \u2014 subscriptions ($37M, +61.6%) are growing fast but product support ($53M, \u221216.2%) is still the biggest piece and shrinking. Before the Bitcoin line, the software business lost about $15M.",
+      "title": "Software shrank a little"
+    },
+    {
+      "stat": "\u2212$16.49",
+      "statColor": "#b8443c",
+      "text": "After $10.6M of dividends on Strategy's new preferred stock, the loss attributable to common stockholders was $4.23B, or $16.49 per share. A $1.7B tax benefit softened the headline loss.",
+      "title": "Common holders bear it all"
+    }
+  ],
+  "ticker": "MSTR",
+  "verdict": "Strategy lost $4.2B in Q1 \u2014 almost all of it a $5.9B paper writedown of its Bitcoin stash in the first quarter under fair-value accounting \u2014 while the actual software business shrank 3.6% to $111M and lost only about $15M before the Bitcoin line."
+}

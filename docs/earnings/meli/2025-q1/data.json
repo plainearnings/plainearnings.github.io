@@ -1,0 +1,154 @@
+{
+  "company": "MercadoLibre",
+  "flow": {
+    "costOfRevenueM": 3164,
+    "grossProfitM": 2771,
+    "netIncomeM": 494,
+    "operatingIncomeM": 763,
+    "opex": [
+      {
+        "amountM": 551,
+        "name": "Product and technology development",
+        "note": "Building and running the marketplace, payments platform and AI tools."
+      },
+      {
+        "amountM": 599,
+        "name": "Sales and marketing",
+        "note": "Advertising and customer acquisition across Latin America, including campaigns for shipping and Mercado Pago."
+      },
+      {
+        "amountM": 603,
+        "name": "Provision for doubtful accounts",
+        "note": "Money set aside for loans and credit-card balances that may not be repaid, as the credit book grows \u2014 up 61% YoY."
+      },
+      {
+        "amountM": 255,
+        "name": "General and administrative",
+        "note": "Staff and running the company."
+      }
+    ],
+    "otherIncomeM": -57,
+    "revenueM": 5935,
+    "taxM": 212
+  },
+  "follow100": [
+    {
+      "amount": 55.65,
+      "label": "Commerce"
+    },
+    {
+      "amount": 44.35,
+      "label": "Fintech"
+    },
+    {
+      "amount": -53.31,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -9.28,
+      "label": "Product & tech"
+    },
+    {
+      "amount": -10.09,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": -10.16,
+      "label": "Bad-debt provision"
+    },
+    {
+      "amount": -4.3,
+      "label": "General & admin"
+    },
+    {
+      "amount": -0.96,
+      "label": "Other expense"
+    },
+    {
+      "amount": -3.57,
+      "label": "Tax"
+    },
+    {
+      "amount": 8.32,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Commerce is $55.65 of every $100 MercadoLibre takes in and Fintech adds $44.35; after all costs and tax it kept $8.32. Rows may not add exactly due to rounding.",
+  "footerNote": "MercadoLibre reports 'net revenues and financial income' \u2014 marketplace sales plus Mercado Pago's financial income; its cost line includes financial expenses.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "Net revenues & financial income of $5.9B vs $4.3B in Q1 2024, in dollars; up 64% ignoring currency moves",
+      "value": "+37%"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "note": "Diluted earnings per share, vs $6.78 a year ago; net income was $494M",
+      "value": "$9.74"
+    },
+    {
+      "label": "Gross merchandise volume",
+      "note": "The total value of goods sold on the marketplace (GMV), up 17% in dollars; 67 million unique buyers bought 492 million items",
+      "value": "$13.3B"
+    },
+    {
+      "label": "Total payment volume",
+      "note": "The total value of payments processed by Mercado Pago (TPV), up 43% in dollars; 64 million monthly fintech users",
+      "value": "$58.3B"
+    }
+  ],
+  "oneTimers": [],
+  "otherDetail": "Below operating income, $37M of interest income and other financial gains were outweighed by $39M of interest expense and other financial losses and a $55M currency loss, for a net other expense of $57M.",
+  "periodEnd": "2025-03-31",
+  "pngFooterNote": "Revenue includes Mercado Pago financial income.",
+  "quarterLabel": "Q1 2025",
+  "quarterSlug": "2025-q1",
+  "reportedDate": "2025-05-07",
+  "revenueYoY": "+37%",
+  "segments": [
+    {
+      "amountM": 3303,
+      "name": "Commerce",
+      "note": "Marketplace fees, shipping, first-party product sales, advertising and classifieds. Brazil alone brought in $3.1B of total company revenue.",
+      "yoy": "+32%"
+    },
+    {
+      "amountM": 2632,
+      "name": "Fintech",
+      "note": "Mercado Pago payment fees, financing fees and interest earned on consumer and merchant credit, plus point-of-sale devices. The credit portfolio reached $7.8B, up 75% YoY.",
+      "yoy": "+43%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000025/meli-20250507xex991.htm"
+    },
+    {
+      "label": "Form 10-Q for the quarter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000028/meli-20250331.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+37%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue grew 37% in dollars (64% ignoring currency moves). Argentina was the standout \u2014 revenue there more than doubled in dollars to $1.4B as demand recovered in a stabilizing economy, with items sold up 52% YoY \u2014 while unique buyers across the region rose 25% to 67 million.",
+      "title": "Argentina carries the growth"
+    },
+    {
+      "stat": "12.9%",
+      "statColor": "#3d9970",
+      "text": "Operating income rose 45% to $763M, a 12.9% margin, up from 12.2% a year ago. Argentina's rebound more than covered deliberate spending on shipping in Brazil and Mexico and on scaling the credit card, and net income rose 44% to $494M.",
+      "title": "Profit grows through the investment"
+    },
+    {
+      "stat": "$7.8B",
+      "statColor": "#3d7bc8",
+      "text": "The loan and credit-card portfolio grew 75% YoY to $7.8B, with Brazil adding more than $800M in the quarter alone. Late loans stayed in their recent range \u2014 the 15\u201390 day non-performing ratio was 8.2% \u2014 while the bad-debt provision reached $603M as the book expands.",
+      "title": "Credit book grows 75%"
+    }
+  ],
+  "ticker": "MELI",
+  "verdict": "MercadoLibre grew revenue 37% to $5.9B as Argentina surged and Mercado Pago reached 64 million monthly users \u2014 and even while investing in Brazil and Mexico shipping and credit cards, operating income rose 45% to $763M and net income climbed 44% to $494M."
+}

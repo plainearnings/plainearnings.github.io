@@ -1,0 +1,149 @@
+{
+  "ticker": "MRNA",
+  "company": "Moderna",
+  "quarterLabel": "Q3 2024",
+  "quarterSlug": "2024-q3",
+  "periodEnd": "2024-09-30",
+  "reportedDate": "2024-11-07",
+  "verdict": "Moderna eked out a $13 million profit in Q3 as an earlier U.S. COVID vaccine launch lifted product sales 4% to $1,820 million and cost of sales collapsed 77% from a year ago, even though R&D and SG&A still left it with a $70 million operating loss.",
+  "revenueYoY": "+2%",
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": "$1.86B",
+      "note": "+2% YoY"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "value": "$0.03",
+      "note": "vs \u2212$9.53 a year ago"
+    },
+    {
+      "label": "Gross margin",
+      "value": "72.4%",
+      "note": "vs \u221222.4% a year ago"
+    },
+    {
+      "label": "Cash & investments",
+      "value": "$9.2B",
+      "note": "down from $10.8B at Jun 30, 2024"
+    }
+  ],
+  "segments": [
+    {
+      "name": "Net product sales",
+      "amountM": 1820,
+      "yoy": "+4%",
+      "note": "Selling vaccines \u2014 $1,810M of COVID shots ($1,215M in the U.S., $605M abroad: $281M Europe, $324M rest of world) plus $10M of its new RSV vaccine. Up 4% as FDA approval three weeks earlier than last year pulled U.S. sales into Q3, partly offset by lower international sales."
+    },
+    {
+      "name": "Other revenue",
+      "amountM": 42,
+      "yoy": "-43%",
+      "note": "Grants, collaborations, licensing and royalties \u2014 $42M this quarter, down from $74M a year ago as BARDA grant revenue for the COVID vaccine fell, partly offset by more licensing and royalty revenue."
+    }
+  ],
+  "flow": {
+    "revenueM": 1862,
+    "costOfRevenueM": 514,
+    "grossProfitM": 1348,
+    "opex": [
+      {
+        "name": "Research & development",
+        "amountM": 1137,
+        "note": "The labs: developing new vaccines and drugs. Down 2% \u2014 $182M less on clinical trials and $92M less on clinical manufacturing, mainly COVID and RSV, partly offset by buying a priority review voucher and $38M more in personnel and stock pay."
+      },
+      {
+        "name": "Selling, general & administrative",
+        "amountM": 281,
+        "note": "Sales teams, offices, admin. Down 36% \u2014 $105M less on consulting and outside services and $36M less on commercial and marketing as Moderna cuts costs and brings work in-house."
+      }
+    ],
+    "operatingIncomeM": -70,
+    "otherIncomeM": 91,
+    "taxM": 8,
+    "netIncomeM": 13
+  },
+  "otherDetail": "Interest income of $103M minus $12M of other expense \u2014 net $91M. That interest is what turned the $70M operating loss into a small profit.",
+  "follow100": [
+    {
+      "label": "Net product sales",
+      "amount": 97.74
+    },
+    {
+      "label": "Other revenue",
+      "amount": 2.26
+    },
+    {
+      "label": "Cost of sales",
+      "amount": -27.6
+    },
+    {
+      "label": "R&D",
+      "amount": -61.06
+    },
+    {
+      "label": "SG&A",
+      "amount": -15.09
+    },
+    {
+      "label": "Interest & other income",
+      "amount": 4.89
+    },
+    {
+      "label": "Tax",
+      "amount": -0.43
+    },
+    {
+      "label": "Kept as profit",
+      "amount": 0.7
+    }
+  ],
+  "follow100Note": "For every $100 of revenue, Moderna spent $28 making vaccines and $76 on R&D and SG&A \u2014 $104 of costs against $100 of sales, a $4 operating loss. Interest income added about $5, leaving 70 cents kept as profit per $100 of revenue.",
+  "takeaways": [
+    {
+      "stat": "+4%",
+      "statColor": "#3d7bc8",
+      "title": "An earlier launch pulled sales into Q3",
+      "text": "Net product sales rose to $1,820M \u2014 $1,810M of COVID vaccine ($1,215M U.S., $605M international) and $10M of RSV vaccine in its first quarter \u2014 as FDA approval came three weeks earlier than last year. Total revenue was $1,862M, up 2% from $1,831M; other revenue fell 43% to $42M."
+    },
+    {
+      "stat": "28%",
+      "statColor": "#b8443c",
+      "title": "Making vaccines got far cheaper",
+      "text": "Cost of sales fell 77% to $514M, or 28% of net product sales versus 128% a year ago, as inventory write-downs and idle-capacity costs shrank after last year's manufacturing resize. It still included $214M of inventory write-downs, $92M of third-party royalties and $27M of unutilized capacity and wind-down costs."
+    },
+    {
+      "stat": "$13M",
+      "statColor": "#3e8e5a",
+      "title": "A small profit, powered by interest",
+      "text": "R&D fell 2% to $1,137M and SG&A fell 36% to $281M, but operations still lost $70M. Net interest and other income of $91M, less $8M of tax, left net income of $13M ($0.03 a share) versus a $3,630M loss a year ago, when a $1.7 billion tax valuation allowance hit. Cash and investments were $9.2B."
+    }
+  ],
+  "oneTimers": [
+    "Cost of sales includes $214M of inventory write-downs, $92M of third-party royalties and $27M of unutilized manufacturing capacity and wind-down costs.",
+    "Net product sales include an approximately $140M benefit from reducing prior-period sales provision estimates \u2014 without it, product sales would have fallen year over year instead of rising 4%.",
+    "R&D includes the purchase of a priority review voucher (amount not disclosed in the release), which partly offset lower clinical trial and manufacturing spending.",
+    "The year-ago comparison is dominated by one-offs: Q3 2023 carried $1.4 billion of manufacturing-resize charges in cost of sales and a $1.7 billion valuation allowance against deferred tax assets in its $1,672M tax expense."
+  ],
+  "footerNote": "Operating loss of $70M, but $91M of net interest and other income left a $13M net profit.",
+  "pngFooterNote": "$70M operating loss; interest left a $13M profit.",
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000057/exhibit9912024q3pressrelea.htm"
+    },
+    {
+      "label": "8-K filing (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000057/mrna-20241107.htm"
+    },
+    {
+      "label": "10-Q filing (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000060/mrna-20240930.htm"
+    },
+    {
+      "label": "Moderna investor relations",
+      "url": "https://investors.modernatx.com"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "company": "Hims & Hers",
+  "flow": {
+    "costOfRevenueM": 111.598,
+    "grossProfitM": 369.541,
+    "netIncomeM": 26.025,
+    "operatingIncomeM": 18.596,
+    "opex": [
+      {
+        "amountM": 221.085,
+        "name": "Marketing",
+        "note": "Ads and the cost of signing up new customers \u2014 by far the biggest running cost, at 46% of sales."
+      },
+      {
+        "amountM": 58.083,
+        "name": "Operations and support",
+        "note": "Fulfilling orders, running pharmacies and supporting customers."
+      },
+      {
+        "amountM": 23.749,
+        "name": "Technology and development",
+        "note": "Building the app, website and clinical tools, and paying the engineers behind them."
+      },
+      {
+        "amountM": 48.028,
+        "name": "General and administrative",
+        "note": "Running the company \u2014 finance, legal and admin; includes $15M of stock pay."
+      }
+    ],
+    "otherIncomeM": 3.695,
+    "revenueM": 481.139,
+    "taxM": -3.734
+  },
+  "follow100": [
+    {
+      "amount": 97.84,
+      "label": "Online revenue"
+    },
+    {
+      "amount": 2.16,
+      "label": "Wholesale revenue"
+    },
+    {
+      "amount": -23.19,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -45.95,
+      "label": "Marketing"
+    },
+    {
+      "amount": -12.07,
+      "label": "Operations & support"
+    },
+    {
+      "amount": -4.94,
+      "label": "Tech & development"
+    },
+    {
+      "amount": -9.98,
+      "label": "General & admin"
+    },
+    {
+      "amount": 0.77,
+      "label": "Other income"
+    },
+    {
+      "amount": 0.78,
+      "label": "Income tax benefit"
+    },
+    {
+      "amount": 5.41,
+      "label": "Kept as profit"
+    }
+  ],
+  "follow100Note": "Per $100 of revenue. The tax line is a benefit this quarter, so it adds to profit rather than subtracting; figures may not add exactly due to rounding.",
+  "footerNote": "Filed in thousands; shown in $M to three decimals so the lines add up.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "Revenue was $481M, vs $247M a year ago",
+      "value": "+95%"
+    },
+    {
+      "label": "EPS (GAAP diluted)",
+      "note": "net income was $26M, vs $1.2M a year ago",
+      "value": "$0.11"
+    },
+    {
+      "label": "Subscribers",
+      "note": "Up 45% YoY \u2014 people on a recurring subscription plan at quarter end",
+      "value": "2.2M"
+    },
+    {
+      "label": "Adjusted EBITDA",
+      "note": "11% margin (non-GAAP), vs $21M a year ago",
+      "value": "$54M"
+    }
+  ],
+  "oneTimers": [
+    "Stock-based compensation ($24.3M): a real, recurring cost of paying employees in shares \u2014 excluded from Adjusted EBITDA, but it dilutes shareholders.",
+    "Legal settlement ($2.0M) and acquisition and transaction-related costs ($2.2M): both sit inside operating expenses and are added back in Adjusted EBITDA as non-recurring.",
+    "Income-tax benefit ($3.7M): instead of a tax bill, taxes added to profit this quarter. For 2024 as a whole the company recorded a $54.3M tax benefit, driven by the $68.0M full release of the valuation allowance on its domestic deferred tax assets, partly offset by current-period tax activity."
+  ],
+  "otherDetail": "Other income was $3.7M, net \u2014 $2.7M of interest income (per the Adjusted EBITDA reconciliation) plus about $1.0M of other income, with no change in fair value of liabilities this quarter. A $3.7M income-tax benefit then lifted net income to $26.0M, above the $22.3M of pre-tax income.",
+  "periodEnd": "2024-12-31",
+  "pngFooterNote": "Filed in thousands; shown in $M so lines add up.",
+  "quarterLabel": "Q4 2024",
+  "quarterSlug": "2024-q4",
+  "reportedDate": "2025-02-24",
+  "revenueYoY": "+95%",
+  "segments": [
+    {
+      "amountM": 470.76,
+      "name": "Online revenue",
+      "note": "Sales through the website and apps \u2014 telehealth subscriptions for weight loss, hair, skin, sexual health and other treatments, plus the products that go with them; nearly all of the company's sales.",
+      "yoy": "+98%"
+    },
+    {
+      "amountM": 10.379,
+      "name": "Wholesale revenue",
+      "note": "Sales of products through retail stores and platform partners \u2014 a small side channel, just 2% of sales.",
+      "yoy": "+12%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release \u2014 8-K Exhibit 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000059/hims-20241231x8xkearningsr.htm"
+    },
+    {
+      "label": "Official shareholder letter \u2014 8-K Exhibit 99.2 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000059/finalq42024shareholderle.htm"
+    },
+    {
+      "label": "Annual report \u2014 10-K for 2024 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375125000062/hims-20241231.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "+95%",
+      "statColor": "#3d7bc8",
+      "text": "Revenue rose 95% to $481M, almost all of it online (up 98% to $471M), as subscribers grew 45% to 2.2 million and monthly online revenue per subscriber rose 38% to $73. For the full year, revenue excluding the GLP-1 weight-loss offering still grew 43% to over $1.2B, per the release.",
+      "title": "Revenue nearly doubled"
+    },
+    {
+      "stat": "77%",
+      "statColor": "#b8443c",
+      "text": "Gross margin was 77%, down from 83% a year ago, as cost of revenue more than doubled to $112M. Marketing remained the dominant running cost at $221M \u2014 46% of every sales dollar \u2014 leaving operating income of just $19M on $481M of revenue.",
+      "title": "Margins are thinner"
+    },
+    {
+      "stat": "$26M",
+      "statColor": "#3e8e5a",
+      "text": "Net income rose from $1.2M a year ago to $26M, and Adjusted EBITDA more than doubled to $54M, an 11% margin. A $3.7M income-tax benefit \u2014 the company released the valuation allowance on its domestic deferred tax assets during 2024 \u2014 lifted net income above the $22M of pre-tax profit.",
+      "title": "Profit, helped by a tax benefit"
+    }
+  ],
+  "ticker": "HIMS",
+  "verdict": "Hims & Hers nearly doubled revenue, up 95% to $481M, and net income rose to $26M from $1.2M a year ago as subscribers grew 45% to 2.2 million \u2014 though gross margin slipped to 77% from 83% and marketing alone took 46% of sales."
+}

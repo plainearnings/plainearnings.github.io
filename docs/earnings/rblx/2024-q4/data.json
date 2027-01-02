@@ -1,0 +1,157 @@
+{
+  "company": "Roblox",
+  "flow": {
+    "costOfRevenueM": 218.741,
+    "grossProfitM": 769.442,
+    "netIncomeM": -219.573,
+    "operatingIncomeM": -244.112,
+    "opex": [
+      {
+        "amountM": 280.61,
+        "name": "Developer exchange fees",
+        "note": "The cut paid out to creators when players spend Robux in their games \u2014 up 27% to $280.6M as engagement and monetization grew."
+      },
+      {
+        "amountM": 222.822,
+        "name": "Infrastructure and trust & safety",
+        "note": "Servers and computing plus the safety operation that polices the platform \u2014 essentially flat versus a year ago, far slower than revenue."
+      },
+      {
+        "amountM": 355.034,
+        "name": "Research & development",
+        "note": "Building the platform, tools and AI features \u2014 up 4%."
+      },
+      {
+        "amountM": 105.323,
+        "name": "General & administrative",
+        "note": "Running the company day to day \u2014 up 7%."
+      },
+      {
+        "amountM": 49.765,
+        "name": "Sales & marketing",
+        "note": "Winning new players and creators \u2014 up 3%."
+      }
+    ],
+    "otherIncomeM": 27.187,
+    "revenueM": 988.183,
+    "taxM": 2.648
+  },
+  "follow100": [
+    {
+      "amount": 100.0,
+      "label": "Platform revenue"
+    },
+    {
+      "amount": -22.14,
+      "label": "Cost of revenue"
+    },
+    {
+      "amount": -28.4,
+      "label": "Developer exchange fees"
+    },
+    {
+      "amount": -22.55,
+      "label": "Infrastructure and trust & safety"
+    },
+    {
+      "amount": -35.93,
+      "label": "R&D"
+    },
+    {
+      "amount": -10.66,
+      "label": "G&A"
+    },
+    {
+      "amount": -5.04,
+      "label": "Sales & marketing"
+    },
+    {
+      "amount": 2.75,
+      "label": "Other income"
+    },
+    {
+      "amount": -0.27,
+      "label": "Tax"
+    },
+    {
+      "amount": -22.22,
+      "label": "Net loss"
+    }
+  ],
+  "follow100Note": "Rows add up with a small rounding difference. Costs ran to about $125 per $100 of revenue, leaving a $22 loss per $100 \u2014 but bookings cash was about $138 per $100 of revenue, since players pay upfront and revenue is recognized later, so operating cash flow was positive despite the accounting loss.",
+  "footerNote": "Loss quarter: the $220M shortfall is covered by cash on hand.",
+  "kpis": [
+    {
+      "label": "Revenue growth",
+      "note": "vs a year ago",
+      "value": "+32%"
+    },
+    {
+      "label": "EPS (GAAP)",
+      "note": "net loss per share, vs \u2212$0.52 a year ago",
+      "value": "\u2212$0.33"
+    },
+    {
+      "label": "Bookings",
+      "note": "+21% YoY \u2014 the cash players actually spent",
+      "value": "$1.36B"
+    },
+    {
+      "label": "Daily active users",
+      "note": "+19% YoY; hours engaged 18.7B, up 21%",
+      "value": "85.3M"
+    }
+  ],
+  "oneTimers": [
+    "Revenue is not the cash in: bookings were $1,362M but revenue was $988M. Roblox defers most bookings and recognizes them over the 27-month average paying-user lifetime, so reported revenue lags the cash by design \u2014 deferred revenue rose $386M in the quarter.",
+    "GAAP expenses include $258M of stock-based compensation \u2014 pay in shares, not cash. Excluding it, the deferred-revenue build and other non-cash items, Adjusted EBITDA was $66M.",
+    "A change in the estimated average paying-user lifetime from 28 to 27 months (from April 1, 2024) added $12.7M to revenue and $2.6M to cost of revenue in the quarter versus the old estimate."
+  ],
+  "otherDetail": "Interest income of $46.3M, minus $10.3M of interest expense and a $10.2M other expense, netted $25.7M; adding back the $1.5M net loss attributable to noncontrolling interests (folded in here) gives $27.2M, so the net loss is the $219.6M attributable to common stockholders.",
+  "periodEnd": "2024-12-31",
+  "pngFooterNote": "Loss quarter: $220M shortfall covered by cash on hand.",
+  "quarterLabel": "Q4 2024",
+  "quarterSlug": "2024-q4",
+  "reportedDate": "2025-02-06",
+  "revenueYoY": "+32%",
+  "segments": [
+    {
+      "amountM": 988.183,
+      "name": "Platform revenue",
+      "note": "Sales of Robux (the platform's virtual currency) and subscriptions, recognized gradually over the ~27 months players are expected to keep spending. The cash collected upfront ('bookings') was $1,362M.",
+      "yoy": "+32%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official earnings release (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1315098/000131509825000021/rblx-20250206xexhibit991.htm"
+    },
+    {
+      "label": "Official shareholder letter (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1315098/000131509825000021/ex992-q42024shareholderl.htm"
+    }
+  ],
+  "takeaways": [
+    {
+      "stat": "85.3M",
+      "statColor": "#3d7bc8",
+      "text": "Daily active users rose 19% to 85.3 million and hours engaged jumped 21% to 18.7 billion. Monthly unique payers rose 19% to 18.9 million, and average bookings per daily user rose 1% to $15.97.",
+      "title": "85 million daily users"
+    },
+    {
+      "stat": "$1.36B",
+      "statColor": "#3d7bc8",
+      "text": "Bookings \u2014 Robux cash sales \u2014 reached $1,362M, operating cash flow was $185M (up 29%) and free cash flow $121M (up 54%) despite the accounting loss: players pay upfront, and $258M of costs were stock pay, not cash. Adjusted EBITDA was $66M.",
+      "title": "Bookings jumped 21%"
+    },
+    {
+      "stat": "$220M",
+      "statColor": "#b8443c",
+      "text": "The net loss attributable to common stockholders narrowed to $220M from $324M a year ago. Revenue grew 32% while infrastructure and trust & safety costs were flat and R&D grew just 4%, so margins improved even as creator payouts rose 27%.",
+      "title": "The loss narrowed sharply"
+    }
+  ],
+  "ticker": "RBLX",
+  "verdict": "Roblox grew revenue 32% to $988 million and bookings 21% to $1.36 billion as daily users rose 19% to 85.3 million, and its loss narrowed to $220 million as infrastructure costs stayed flat while revenue surged."
+}
